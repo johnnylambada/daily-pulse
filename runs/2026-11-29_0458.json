@@ -1,0 +1,540 @@
+{
+ "run": "2026-11-29_0458",
+ "stamp": "2026-11-29 04:58",
+ "date": "2026-11-29",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "India's opposition rallies allies in Chennai against the seat-delimitation bills",
+     "u": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+     "d": "thehindu.com",
+     "x": "https://x.com/RahulGandhi/status/2126917259289641354",
+     "h": "RahulGandhi"
+    },
+    {
+     "t": "YouTube is reportedly slowing videos for ad-block users",
+     "u": "https://x.com/Pirat_Nation/status/2126693345896636792",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2126693345896636792",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Demis Hassabis and Elon Musk back \u201chall monitor\u201d AIs to keep agent swarms in bounds",
+     "u": "https://x.com/demishassabis/status/2126802664591958209",
+     "d": "x.com",
+     "x": "https://x.com/demishassabis/status/2126802664591958209",
+     "h": "demishassabis"
+    },
+    {
+     "t": "Update: The Claude \u201csabotage\u201d fight spreads as Amjad Masad calls the data \u201creally bad\u201d and Igor Babuschkin switches to Gemini 4",
+     "u": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+     "d": "xinyadu.github.io",
+     "x": "https://x.com/amasad/status/2126732153560170710",
+     "h": "amasad"
+    },
+    {
+     "t": "UK confirms a cyberattack on the DWP\u2019s pensions and benefits services",
+     "u": "https://www.bbc.com/news/articles/cmlyeqd14d7qo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_format=link&at_bbc_team=editorial&at_link_id=4ADF1368-EB49-11F1-A792-E44616F9B881&at_link_origin=BBCNews&at_ptr_name=twitter&at_campaign=Social_Flow&at_medium=social&at_link_type=web_link&at_campaign_type=owned",
+     "d": "bbc.com",
+     "x": "https://x.com/BBCNews/status/2126715870596436022",
+     "h": "BBCNews"
+    },
+    {
+     "t": "Update: Rumors of a frontier-lab 2048-bit RSA break keep spreading; Scott Aaronson says no imminent danger (unconfirmed)",
+     "u": "https://x.com/franzbruckhoff/status/2126472666718613584",
+     "d": "x.com",
+     "x": "https://x.com/franzbruckhoff/status/2126472666718613584",
+     "h": "franzbruckhoff"
+    },
+    {
+     "t": "FCC approves SpaceX's request for up to 1 million satellites for orbital data centers",
+     "u": "https://x.com/BrendanCarrFCC/status/2126845987972886724",
+     "d": "x.com",
+     "x": "https://x.com/BrendanCarrFCC/status/2126845987972886724",
+     "h": "BrendanCarrFCC"
+    },
+    {
+     "t": "Rumor: Google DeepMind staffer teases the next big Gemini model",
+     "u": "https://x.com/kimmonismus/status/2126822308488614132",
+     "d": "x.com",
+     "x": "https://x.com/kimmonismus/status/2126822308488614132",
+     "h": "kimmonismus"
+    },
+    {
+     "t": "Update: Google promises to root-cause and fix Google account bans tied to Antigravity",
+     "u": "https://x.com/OfficialLoganK/status/2126873673483304985",
+     "d": "x.com",
+     "x": "https://x.com/OfficialLoganK/status/2126873673483304985",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "Update: AI \u201cbombshell\u201d rumors over encryption reach the Guardian; experts and builders push back (unconfirmed)",
+     "u": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+     "d": "theguardian.com",
+     "x": "https://x.com/infinterenders/status/2126720271256289655",
+     "h": "infinterenders"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "G.O.P. Faces \u2018Civil War\u2019 Over MAGA Movement\u2019s Future After Midterm Wipeout",
+     "u": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be",
+     "u": "https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Mover\u2019s Remorse: Conservatives Rethink Leaving California for Texas",
+     "u": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Father and son detectives team up to solve haunting cold case murder",
+     "u": "https://www.cbsnews.com/news/sarah-hunter-vermont-murder-david-morrison-48-hours/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Investigators team up to solve mystery of missing Iowa teen",
+     "u": "https://www.cbsnews.com/news/jade-colvin-iowa-missing-teen-search-48-hours/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
+     "u": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Mike Love, co-founder of the Beach Boys, dies at 85",
+     "u": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Pregnant inmate escapes in prison SUV after stop at Whataburger",
+     "u": "https://www.cbsnews.com/news/pregnant-prisoner-escapes-corrections-vehicle-new-mexico/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Many Americans finding inventive ways to save on grocery costs",
+     "u": "https://www.cbsnews.com/news/americans-inventive-ways-to-save-grocery-costs/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "San Francisco charity marks 50 million meals served amid growing need",
+     "u": "https://www.cbsnews.com/video/san-francisco-charity-marks-50-million-meals-served-amid-growing-need/",
+     "d": "cbsnews.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Macy's Thanksgiving Day Parade goes ahead after first-ever weather postponement",
+     "u": "https://x.com/CBSNews/status/2126814815045767245",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2126814815045767245",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Beshear floats Ossoff to replace Schumer as Senate majority leader",
+     "u": "https://thehill.com/homenews/senate/6246307-beshear-invokes-ossoff-senate-leader-race/",
+     "d": "thehill.com",
+     "x": "https://x.com/thehill/status/2126837545392545900",
+     "h": "thehill"
+    },
+    {
+     "t": "Update: Deepam lit atop Thiruparankundram hill after the Supreme Court order",
+     "u": "https://x.com/ndtv/status/2126672213147590964",
+     "d": "x.com",
+     "x": "https://x.com/ndtv/status/2126672213147590964",
+     "h": "ndtv"
+    },
+    {
+     "t": "Beach Boys co-founder Mike Love dies at 85",
+     "u": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/?ftag=CNM-00-10aab7e&linkId=1046964419",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2126901024237429189",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Netanyahu offers Eisenkot the first turn as PM in a unity government; Lapid says no",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?update=5194090",
+     "d": "aljazeera.com",
+     "x": "https://x.com/AJENews/status/2126723002037338575",
+     "h": "AJENews"
+    },
+    {
+     "t": "Pentagon weighs a $15 billion loan to a Trump-linked California startup",
+     "u": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan?utm_campaign=propublica-sprout&utm_content=1795924802&utm_medium=social&utm_source=twitter",
+     "d": "propublica.org",
+     "x": "https://x.com/propublica/status/2126888895941886415",
+     "h": "propublica"
+    },
+    {
+     "t": "Washington Post: Iran used Starlink in attacks on U.S. forces",
+     "u": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html?taid=6b0b63d35f9bc30001031e85&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+     "d": "cnbc.com",
+     "x": "https://x.com/CNBC/status/2126820780994347112",
+     "h": "CNBC"
+    },
+    {
+     "t": "U.S. Supreme Court to weigh state bans on assault weapons",
+     "u": "https://www.economist.com/united-states/2026/11/25/do-americans-have-a-right-to-own-assault-rifles?taid=6b0b61a8949d580001f302b0&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "economist.com",
+     "x": "https://x.com/TheEconomist/status/2126818453797392648",
+     "h": "TheEconomist"
+    },
+    {
+     "t": "After the midterm losses, Trump doubles down as outgoing Republicans blame him",
+     "u": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+     "d": "pbs.org",
+     "x": "https://x.com/NewsHour/status/2126823455353913513",
+     "h": "NewsHour"
+    },
+    {
+     "t": "Huckabee warns that ending the US-Israel partnership would cost American jobs",
+     "u": "https://thehill.com/homenews/administration/6246047-huckabee-defends-us-israel-aid/",
+     "d": "thehill.com",
+     "x": "https://x.com/thehill/status/2126777148211949692",
+     "h": "thehill"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Philip Johnston rebuts Yann LeCun on orbital data centers",
+     "u": "https://x.com/PhilipJohnston/status/2126746126858739860",
+     "d": "x.com",
+     "x": "https://x.com/PhilipJohnston/status/2126746126858739860",
+     "h": "PhilipJohnston"
+    },
+    {
+     "t": "@trq212: AIs get 100x less margin for error than humans, and that will shape the intelligence explosion",
+     "u": "https://x.com/trq212/status/2126714525894533192",
+     "d": "x.com",
+     "x": "https://x.com/trq212/status/2126714525894533192",
+     "h": "trq212"
+    },
+    {
+     "t": "Update: More developers say Gemini 4 beats Claude Opus 5.5; @mattmireles says a Gemini audit found 6 sandbagging cases",
+     "u": "https://x.com/ibab/status/2126736985922711808",
+     "d": "x.com",
+     "x": "https://x.com/ibab/status/2126736985922711808",
+     "h": "ibab"
+    },
+    {
+     "t": "Google Antigravity lets users pair Orchestrator and Executor models",
+     "u": "https://x.com/antigravity/status/2126722791189660143",
+     "d": "x.com",
+     "x": "https://x.com/antigravity/status/2126722791189660143",
+     "h": "antigravity"
+    },
+    {
+     "t": "@martin_casado: agents are 'not ready for production' for long-running tasks",
+     "u": "https://x.com/martin_casado/status/2126750247309426780",
+     "d": "x.com",
+     "x": "https://x.com/martin_casado/status/2126750247309426780",
+     "h": "martin_casado"
+    },
+    {
+     "t": "Google says it is fixing Antigravity-related Google account bans after developers pause use",
+     "u": "https://x.com/morganlinton/status/2126870379717386610",
+     "d": "x.com",
+     "x": "https://x.com/morganlinton/status/2126870379717386610",
+     "h": "morganlinton"
+    },
+    {
+     "t": "Update: @_sholtodouglas reproduces the 'Claude sabotage' pixel-model test and finds Opus and Neon very similar",
+     "u": "https://x.com/_sholtodouglas/status/2126785862591807890",
+     "d": "x.com",
+     "x": "https://x.com/_sholtodouglas/status/2126785862591807890",
+     "h": "_sholtodouglas"
+    },
+    {
+     "t": "@trq212 joins OpenAI",
+     "u": "https://x.com/jxnlco/status/2126798279492935730",
+     "d": "x.com",
+     "x": "https://x.com/jxnlco/status/2126798279492935730",
+     "h": "jxnlco"
+    },
+    {
+     "t": "Google formally promotes distillation fine-tuning for open models",
+     "u": "https://github.com/rasbt/reasoning-from-scratch/blob/main/ch08/01_main-chapter-code/ch08_main.ipynb",
+     "d": "github.com",
+     "x": "https://x.com/rasbt/status/2126816593988731070",
+     "h": "rasbt"
+    },
+    {
+     "t": "Update: Critics take aim at the Situational Awareness letter's market logic",
+     "u": "https://x.com/MajmudarAdam/status/2126636258093137935",
+     "d": "x.com",
+     "x": "https://x.com/MajmudarAdam/status/2126636258093137935",
+     "h": "MajmudarAdam"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Update: SALP letter debate shifts to whether frontier labs will have pricing power (mixed, unchanged)",
+     "u": "https://x.com/GavinSBaker/status/2126671201086869527",
+     "d": "x.com",
+     "x": "https://x.com/GavinSBaker/status/2126671201086869527",
+     "h": "GavinSBaker"
+    },
+    {
+     "t": "Update: Shopify merchants sell $7.6B on Black Friday (bullish, unchanged)",
+     "u": "https://x.com/tobi/status/2126679131991789975",
+     "d": "x.com",
+     "x": "https://x.com/tobi/status/2126679131991789975",
+     "h": "tobi"
+    },
+    {
+     "t": "Update: Perplexity says 70% of its external token use is now agents (bullish, continuing)",
+     "u": "https://x.com/AravSrinivas/status/2126900633471246499",
+     "d": "x.com",
+     "x": "https://x.com/AravSrinivas/status/2126900633471246499",
+     "h": "AravSrinivas"
+    },
+    {
+     "t": "Anthropic's Team-to-Enterprise jump draws CFO pushback (bearish, new)",
+     "u": "https://x.com/gokulr/status/2126728993269231961",
+     "d": "x.com",
+     "x": "https://x.com/gokulr/status/2126728993269231961",
+     "h": "gokulr"
+    },
+    {
+     "t": "Open Set Labs releases an open-source engine that runs a 27B model on an 8GB, GPU-free PC",
+     "u": "https://x.com/TeksEdge/status/2126851638811910328",
+     "d": "x.com",
+     "x": "https://x.com/TeksEdge/status/2126851638811910328",
+     "h": "TeksEdge"
+    },
+    {
+     "t": "A $78.99-a-month stack of AI subscriptions, run locally on a Mac mini for under a cent of power",
+     "u": "https://x.com/pratikg/status/2126874928322650622",
+     "d": "x.com",
+     "x": "https://x.com/pratikg/status/2126874928322650622",
+     "h": "pratikg"
+    },
+    {
+     "t": "A Contra agency hit $2M in earnings in about three months after its first $1M",
+     "u": "https://x.com/MarkKnd/status/2126824292226679069",
+     "d": "x.com",
+     "x": "https://x.com/MarkKnd/status/2126824292226679069",
+     "h": "MarkKnd"
+    },
+    {
+     "t": "Eight Sleep reports its biggest Black Friday ever (bullish, new)",
+     "u": "https://x.com/m_franceschetti/status/2126764156694962674",
+     "d": "x.com",
+     "x": "https://x.com/m_franceschetti/status/2126764156694962674",
+     "h": "m_franceschetti"
+    },
+    {
+     "t": "Gemini Neon audits of Claude give Google an opening with power users (bullish Google, bearish Anthropic, new)",
+     "u": "https://x.com/JayaGup10/status/2126871513332928579",
+     "d": "x.com",
+     "x": "https://x.com/JayaGup10/status/2126871513332928579",
+     "h": "JayaGup10"
+    },
+    {
+     "t": "Update: SALP backlash peaks as contrarians call a chip rally (mixed, unchanged)",
+     "u": "https://x.com/DMTCapital/status/2126733724570259810",
+     "d": "x.com",
+     "x": "https://x.com/DMTCapital/status/2126733724570259810",
+     "h": "DMTCapital"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Michael Dell: over 90% of the 25 million kids' accounts he funded are unclaimed",
+     "u": "https://TrumpAccounts.gov",
+     "d": "trumpaccounts.gov",
+     "x": "https://x.com/MichaelDell/status/2126800841780638024",
+     "h": "MichaelDell"
+    },
+    {
+     "t": "YouTube restores monetization for a Neuralink patient's channel",
+     "u": "https://x.com/Pirat_Nation/status/2126713224296841310",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2126713224296841310",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Tesla FSD V15 adds a Quiet Mode for night driving",
+     "u": "https://x.com/SawyerMerritt/status/2126901268782157883",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2126901268782157883",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Steam warns an indie game could be blocked in China over a Taiwan flag",
+     "u": "https://x.com/Pirat_Nation/status/2126829492798689404",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2126829492798689404",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Jason Calacanis: half the world's car brands will be retired",
+     "u": "https://x.com/Jason/status/2126711549502816482",
+     "d": "x.com",
+     "x": "https://x.com/Jason/status/2126711549502816482",
+     "h": "Jason"
+    },
+    {
+     "t": "Tesla Semi: about 80% cheaper to charge than fueling a diesel truck near Chicago",
+     "u": "https://x.com/SawyerMerritt/status/2126887151702851841",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2126887151702851841",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Elon Musk backs Demis Hassabis's \"Karen\" AI watchdog idea",
+     "u": "https://x.com/elonmusk/status/2126776926606131382",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2126776926606131382",
+     "h": "elonmusk"
+    },
+    {
+     "t": "A GTA 6 player hits 100% completion nine days after launch",
+     "u": "https://x.com/Pirat_Nation/status/2126813134694347112",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2126813134694347112",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Brian Chesky: America built more homes in 1950 than today",
+     "u": "https://x.com/bchesky/status/2126734407361036698",
+     "d": "x.com",
+     "x": "https://x.com/bchesky/status/2126734407361036698",
+     "h": "bchesky"
+    },
+    {
+     "t": "Japan tests AI agents to hunt anime and manga piracy",
+     "u": "https://x.com/Pirat_Nation/status/2126843589246239065",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2126843589246239065",
+     "h": "Pirat_Nation"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Allstate's multiday outage reaches its sixth day; no cyberattack named",
+     "u": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
+     "d": "techcrunch.com",
+     "x": "https://x.com/InsiderWire/status/2126713266319786265",
+     "h": "InsiderWire"
+    },
+    {
+     "t": "College Board confirms breach after attackers used AI tools to find a signup-page flaw",
+     "u": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2126734751381823585",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "Cyber-AI builder: 'abliterated' models add little offensive capability, but open models are easy to jailbreak",
+     "u": "https://x.com/hrkrshnn/status/2126813852595802423",
+     "d": "x.com",
+     "x": "https://x.com/hrkrshnn/status/2126813852595802423",
+     "h": "hrkrshnn"
+    },
+    {
+     "t": "openxor: open-source one-time-pad messaging and file-splitting tool aimed at a post-crypto-break world",
+     "u": "https://github.com/orlyjamie/openxor",
+     "d": "github.com",
+     "x": "https://x.com/theonejvo/status/2126746322153996756",
+     "h": "theonejvo"
+    },
+    {
+     "t": "Moonlock finds a Pear.Stealer dropper for macOS and Linux behind a fake \"verification\" curl | bash lure",
+     "u": "https://x.com/moonlock_lab/status/2126271763919327537",
+     "d": "x.com",
+     "x": "https://x.com/moonlock_lab/status/2126271763919327537",
+     "h": "moonlock_lab"
+    },
+    {
+     "t": "Pushback on reports that AI labs have quietly broken encryption",
+     "u": "https://x.com/Paul__Walsh/status/2126818431689187676",
+     "d": "x.com",
+     "x": "https://x.com/Paul__Walsh/status/2126818431689187676",
+     "h": "Paul__Walsh"
+    },
+    {
+     "t": "Windows: seller advertises a four-zero-day local privilege escalation chain to SYSTEM (unverified)",
+     "u": "https://x.com/DailyDarkWeb/status/2126742632323772624",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2126742632323772624",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Kenya's eCitizen director disputes reports of a 32-million-person identity data leak (unverified)",
+     "u": "https://x.com/DailyDarkWeb/status/2126876978670129624",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2126876978670129624",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "ModelShield: researchers release code after finding more than 120 malicious public AI models",
+     "u": "https://github.com/HalaAli198/ModelShield",
+     "d": "github.com",
+     "x": "https://x.com/attrc/status/2126829520397435311",
+     "h": "attrc"
+    },
+    {
+     "t": "Hunt.io exposes a Brazilian Android banking-fraud control panel and a curated hit list of 83 financial targets",
+     "u": "https://Hunt.io",
+     "d": "hunt.io",
+     "x": "https://x.com/akaclandestine/status/2126813983135187007",
+     "h": "akaclandestine"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Some California beaches forced to close after 'unusually high' ocean water levels from Tropical Storm Rachel - ABC News",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUstc016cm43aUpJT1Z3THZuTmhIQXROVFhjTlBqZ3Q5ekMwOHVZM1pBSWVKZERtalY2RjVnbGxFNVV1TlhxZ3NtYUkwMlc4RUQ2QnEzNDZkemQ0c1NIQkxZeDFrMGF3UEdwcWNwYnVkenJ0Ull6YTFqV3pnT1MyOVFDRG5iZ0E4RjZiVzRGWXZIN2t6czRHem43NzQ4b3VwSnfSAacBQVVfeXFMTnhjeWhoUUZsOHktRUFjMlJ5Zmo1ZExHaDM3NEMwZUY4elQ4eEwzclhwc2dyMjhFZGVzcTZnUFBGQlhjNmZOY3lVQ2NkY3RnNGdiNndCMmR5bGI2Yi1ma1RYVTBIbnhtRW1BQmplWmkyZHhGZ1BVYUVneWNhYXVYSlkxcDM4VGFlWkdYVDA0MmktdGJOVjZNRzM3NXNWZ3dxNFRhcXNELXM?oc=5",
+     "d": "abcnews.com"
+    },
+    {
+     "t": "17th Street Surf Report, Surf Forecast and Surf Cams",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yVUZ2LTYyazhXekhmTWZ6eXJlejZ6TmJLU0t5SHJmUGFXM1lRUTlKNjh6T29idTg1WGVQQjMyZVVTWU5YMkx6blZxMDJNcVZjaTVBU0dqZ2cxOG85WE1ZR1dPRGx2LXV5QnFKdDdkZjNDbUpESHhOREQyOXdodw?oc=5",
+     "d": "surfline.com"
+    },
+    {
+     "t": "Ex-NFL player Chris Kluwe took on California Maga leaders in handcuffs \u2013 then beat one at the ballot box",
+     "u": "https://www.theguardian.com/us-news/2026/nov/28/chris-kluwe-california-huntington-beach-election",
+     "d": "theguardian.com"
+    }
+   ]
+  }
+ ]
+}
