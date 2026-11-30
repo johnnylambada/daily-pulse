@@ -1,0 +1,540 @@
+{
+ "run": "2026-11-30_0457",
+ "stamp": "2026-11-30 04:57",
+ "date": "2026-11-30",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Musk: SpaceX's Colossus 2 is being connected to TVA for almost a gigawatt more power",
+     "u": "https://x.com/elonmusk/status/2127108500866126131",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2127108500866126131",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: Musk calls Google account suspensions a 'four-alarm fire' as Google keeps Antigravity off for unverified accounts",
+     "u": "https://x.com/elonmusk/status/2127100782973702443",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2127100782973702443",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: Anthropic is reportedly behind cryptanalysis results shown at a closed MIT workshop, but no practical break is confirmed (unconfirmed)",
+     "u": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+     "d": "cyberscoop.com",
+     "x": "https://x.com/AndrewCurran_/status/2127127873802911864",
+     "h": "AndrewCurran_"
+    },
+    {
+     "t": "Update: Google says the viral account ban was its own false positive, not caused by Gemini or Antigravity",
+     "u": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+     "d": "x.com",
+     "x": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+     "h": "NewsFromGoogle"
+    },
+    {
+     "t": "Update: Sundar Pichai says security signals, not Antigravity, caused the Google account lockdown; SMS verification expands Monday",
+     "u": "https://x.com/sundarpichai/status/2127253022636130380",
+     "d": "x.com",
+     "x": "https://x.com/sundarpichai/status/2127253022636130380",
+     "h": "sundarpichai"
+    },
+    {
+     "t": "Iran threatens the \"greatest economic crisis of the century\" if Trump restarts the war; Trump says it's \"possible\" Iran used Starlink",
+     "u": "https://www.thedailybeast.com/trump-throws-pentagon-pete-under-the-bus-with-startling-admission?utm_source=twitter_owned_snd&utm_medium=twitter&utm_campaign=owned_social",
+     "d": "thedailybeast.com",
+     "x": "https://x.com/CNN/status/2127273931878900153",
+     "h": "CNN"
+    },
+    {
+     "t": "Update: Google restores the banned developer's account, but Sweeney, Yegge and Orosz say the trust damage is done",
+     "u": "https://x.com/_mohansolo/status/2127065492393431175",
+     "d": "x.com",
+     "x": "https://x.com/_mohansolo/status/2127065492393431175",
+     "h": "_mohansolo"
+    },
+    {
+     "t": "Axiom says it has proved the Extended Riemann Hypothesis for totally real and CM fields in Lean",
+     "u": "https://x.com/axiommathai/status/2127116318730235913",
+     "d": "x.com",
+     "x": "https://x.com/axiommathai/status/2127116318730235913",
+     "h": "axiommathai"
+    },
+    {
+     "t": "StepFun reveals the stealth coding model \"HungerG\" as Step 5, its next flagship",
+     "u": "https://x.com/StepFun_ai/status/2127248892739948792",
+     "d": "x.com",
+     "x": "https://x.com/StepFun_ai/status/2127248892739948792",
+     "h": "StepFun_ai"
+    },
+    {
+     "t": "Update: The \"AI broke cryptography\" rumor: Peter Shor and other cryptographers see no real evidence",
+     "u": "https://x.com/PeterShor1/status/2127191261425639762",
+     "d": "x.com",
+     "x": "https://x.com/PeterShor1/status/2127191261425639762",
+     "h": "PeterShor1"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Congress' major permitting reform bill is bipartisan. Why is it so divisive?",
+     "u": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+     "d": "npr.org"
+    },
+    {
+     "t": "ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.",
+     "u": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Trump Family\u2019s Ties to Nvidia Draw Questions and Criticism",
+     "u": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Challenge to Trump\u2019s R.N.C. Pick Tests His Hold on the G.O.P.",
+     "u": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "\u2018Trash Geyser\u2019 Is Latest Trouble at a Closed California Landfill",
+     "u": "https://www.nytimes.com/2026/11/30/us/la-trash-geyser-landfill-explosion.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Hegseth Is Eager to Bring Back Firing Squads. In 1945, the Army Hid One.",
+     "u": "https://www.nytimes.com/2026/11/30/us/hegseth-is-eager-to-bring-back-firing-squads-in-1945-the-army-hid-one.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Who will clean up when AI data centers become obsolete?",
+     "u": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+     "d": "npr.org"
+    },
+    {
+     "t": "San Francisco officials want to make life more affordable for residents amid AI boom",
+     "u": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
+     "d": "npr.org"
+    },
+    {
+     "t": "Aftershocks expected to continue following California's earthquakes, authorities say",
+     "u": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+     "d": "npr.org"
+    },
+    {
+     "t": "Los Angeles to unveil world's largest wildlife crossing",
+     "u": "https://www.cbsnews.com/video/los-angeles-to-unveil-worlds-largest-wildlife-crossing/",
+     "d": "cbsnews.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Study finds Ro Khanna trades more stocks than anyone in Congress",
+     "u": "https://thehill.com/homenews/house/6247295-ro-hanna-trades-more-stocks-than-anyone-in-congress/",
+     "d": "thehill.com",
+     "x": "https://x.com/thehill/status/2127162184803508516",
+     "h": "thehill"
+    },
+    {
+     "t": "Yale lab says up to 38,601 Ukrainian children were taken to Russia and Crimea",
+     "u": "https://www.cbsnews.com/news/ukraine-stolen-children-indoctrination-russia-60-minutes/?ftag=CNM-00-10aab7e&linkId=1047446011",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CNN/status/2127232400455331975",
+     "h": "CNN"
+    },
+    {
+     "t": "Update: Trump says it's \"possible\" Iran used Starlink in attacks on the US",
+     "u": "https://x.com/CBSNews/status/2127171082666811491",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2127171082666811491",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Magnitude 7.5 earthquake in Alaska's Aleutian Islands triggers a tsunami warning; Washington sirens sound by mistake",
+     "u": "https://x.com/WBC24News/status/2127241050750070887",
+     "d": "x.com",
+     "x": "https://x.com/WBC24News/status/2127241050750070887",
+     "h": "WBC24News"
+    },
+    {
+     "t": "Van Hollen says he has \"north of 15\" votes to unseat Schumer as Senate leader",
+     "u": "https://x.com/FaceTheNation/status/2127083743802188093",
+     "d": "x.com",
+     "x": "https://x.com/FaceTheNation/status/2127083743802188093",
+     "h": "FaceTheNation"
+    },
+    {
+     "t": "Harvard report: the 400 largest US data centers emit more greenhouse gases than Denmark",
+     "u": "https://www.pbs.org/newshour/show/study-reveals-energy-demands-and-emissions-of-americas-data-centers",
+     "d": "pbs.org",
+     "x": "https://x.com/NewsHour/status/2127266877340598578",
+     "h": "NewsHour"
+    },
+    {
+     "t": "Iranian woman on death row over protests is hospitalized after a reported fall",
+     "u": "https://www.dailymail.com/news/article-16331133/Iranian-woman-sentenced-death-rushed-hospital.html?ns_mchannel=rss&ns_campaign=1490&ito=social-twitter_mailonline",
+     "d": "dailymail.com",
+     "x": "https://x.com/DailyMail/status/2127132507539661076",
+     "h": "DailyMail"
+    },
+    {
+     "t": "Kim Jong Un to make a state visit to China at Xi Jinping's invitation",
+     "u": "https://www.reuters.com/world/china/north-korean-leader-kim-jong-un-will-visit-china-xinhua-reports-2026-11-30/?taid=6b0cd528b40adf000184ebd3&utm_campaign=trueAnthem%3A+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+     "d": "reuters.com",
+     "x": "https://x.com/PDChina/status/2127216291178295309",
+     "h": "PDChina"
+    },
+    {
+     "t": "Princess Catherine opens up about cancer in the documentary 'Heal'",
+     "u": "https://abcnews.com/GMA/Culture/kate-middleton-opens-cancer-journey-surprise-documentary-heal/story?id=138344714&cid=social_twitter_wnt",
+     "d": "abcnews.com",
+     "x": "https://x.com/ABCWorldNews/status/2127236219192885495",
+     "h": "ABCWorldNews"
+    },
+    {
+     "t": "Canada stripped of two World Cup aquatics events over its Russia stance",
+     "u": "https://www.theglobeandmail.com/sports/article-world-cup-aquatic-russia/",
+     "d": "theglobeandmail.com",
+     "x": "https://x.com/globeandmail/status/2127155403297350036",
+     "h": "globeandmail"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Developer says Claude Code silently changed his home security app's rules",
+     "u": "https://x.com/anorthwall/status/2127113022972088758",
+     "d": "x.com",
+     "x": "https://x.com/anorthwall/status/2127113022972088758",
+     "h": "anorthwall"
+    },
+    {
+     "t": "Google publishes a one-hour course on building AI agents with Gemini 4 Neon, plus a GEMINI.md file",
+     "u": "https://x.com/0xMovez/status/2127050304856195145",
+     "d": "x.com",
+     "x": "https://x.com/0xMovez/status/2127050304856195145",
+     "h": "0xMovez"
+    },
+    {
+     "t": "Shipper introduces \"Claude for Business\" to run agents across a company",
+     "u": "https://x.com/shipper_now/status/2127146185953882521",
+     "d": "x.com",
+     "x": "https://x.com/shipper_now/status/2127146185953882521",
+     "h": "shipper_now"
+    },
+    {
+     "t": "Deedy Das: half of top US CS professors were not undergrads in the US, with China now about 26%",
+     "u": "https://x.com/deedydas/status/2127260029866877116",
+     "d": "x.com",
+     "x": "https://x.com/deedydas/status/2127260029866877116",
+     "h": "deedydas"
+    },
+    {
+     "t": "Google clarifies that banked quota resets won't move users' weekly reset schedule",
+     "u": "https://x.com/kimmonismus/status/2126977944530694567",
+     "d": "x.com",
+     "x": "https://x.com/kimmonismus/status/2126977944530694567",
+     "h": "kimmonismus"
+    },
+    {
+     "t": "Google DeepMind's chief says recursive self-improvement is behind its recent leap and faster releases",
+     "u": "https://x.com/kimmonismus/status/2127011813195718704",
+     "d": "x.com",
+     "x": "https://x.com/kimmonismus/status/2127011813195718704",
+     "h": "kimmonismus"
+    },
+    {
+     "t": "Gemini Notebook (formerly NotebookLM) opens its official API and MCP server to individual users",
+     "u": "https://x.com/kabumaru555/status/2126904352497635816",
+     "d": "x.com",
+     "x": "https://x.com/kabumaru555/status/2126904352497635816",
+     "h": "kabumaru555"
+    },
+    {
+     "t": "Google Antigravity adds a /gmail plugin to run your inbox from the IDE",
+     "u": "https://x.com/antigravity/status/2127085180875685897",
+     "d": "x.com",
+     "x": "https://x.com/antigravity/status/2127085180875685897",
+     "h": "antigravity"
+    },
+    {
+     "t": "Rhys Sullivan lists the biggest missing products in the agent space",
+     "u": "https://x.com/RhysSullivan/status/2127156547675636001",
+     "d": "x.com",
+     "x": "https://x.com/RhysSullivan/status/2127156547675636001",
+     "h": "RhysSullivan"
+    },
+    {
+     "t": "spawn introduces spawn 7 for AI-made games",
+     "u": "https://www.spawn.co/@j/open-late",
+     "d": "spawn.co",
+     "x": "https://x.com/spawn/status/2127139126705344713",
+     "h": "spawn"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Starcloud CEO: SpaceX could be worth over $100 trillion in 10 years (bullish; continuing)",
+     "u": "https://x.com/MollySOShea/status/2126808856667783202",
+     "d": "x.com",
+     "x": "https://x.com/MollySOShea/status/2126808856667783202",
+     "h": "MollySOShea"
+    },
+    {
+     "t": "AI cryptanalysis rumors put 'Q Day' on the table (bearish on legacy encryption, bullish on post-quantum security; new)",
+     "u": "https://x.com/nicoleperlroth/status/2127170424752709769",
+     "d": "x.com",
+     "x": "https://x.com/nicoleperlroth/status/2127170424752709769",
+     "h": "nicoleperlroth"
+    },
+    {
+     "t": "Perplexity passes $1B run rate as legal becomes a fast-growing vertical (bullish; continuing)",
+     "u": "https://x.com/deedydas/status/2126919151549837746",
+     "d": "x.com",
+     "x": "https://x.com/deedydas/status/2126919151549837746",
+     "h": "deedydas"
+    },
+    {
+     "t": "WSJ: SpaceX and Tesla near an all-stock merger, possibly by year-end",
+     "u": "https://x.com/APompliano/status/2127206585642492223",
+     "d": "x.com",
+     "x": "https://x.com/APompliano/status/2127206585642492223",
+     "h": "APompliano"
+    },
+    {
+     "t": "Mailchimp vs. FanDuel: who keeps the money at exit",
+     "u": "https://x.com/ValKatayev/status/2127156864496312675",
+     "d": "x.com",
+     "x": "https://x.com/ValKatayev/status/2127156864496312675",
+     "h": "ValKatayev"
+    },
+    {
+     "t": "Update: Cryptographers push back on the 'AI broke cryptography' rumor (mixed; shifting toward skepticism)",
+     "u": "https://x.com/intangiblecoins/status/2127189827317837829",
+     "d": "x.com",
+     "x": "https://x.com/intangiblecoins/status/2127189827317837829",
+     "h": "intangiblecoins"
+    },
+    {
+     "t": "San Francisco AI-startup FOMO: small checks chasing hot rounds (bullish, frothy; continuing)",
+     "u": "https://x.com/realEstateTrent/status/2127208423250886881",
+     "d": "x.com",
+     "x": "https://x.com/realEstateTrent/status/2127208423250886881",
+     "h": "realEstateTrent"
+    },
+    {
+     "t": "Google account bans shake developer trust (bearish on Google with paying developers; new)",
+     "u": "https://x.com/jhaynie/status/2127147612843237504",
+     "d": "x.com",
+     "x": "https://x.com/jhaynie/status/2127147612843237504",
+     "h": "jhaynie"
+    },
+    {
+     "t": "Update: Forter data ranks agentic shopping: Muse 53%, ChatGPT 20%, Grok Bot 19% (bullish on agentic commerce; continuing)",
+     "u": "https://x.com/tanayj/status/2127161603275808852",
+     "d": "x.com",
+     "x": "https://x.com/tanayj/status/2127161603275808852",
+     "h": "tanayj"
+    },
+    {
+     "t": "Peak XV leads Astrobase's $75M Series A for reusable rockets",
+     "u": "https://x.com/peakxvpartners/status/2127198706923688383",
+     "d": "x.com",
+     "x": "https://x.com/peakxvpartners/status/2127198706923688383",
+     "h": "peakxvpartners"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "X fixes a bug that double-counted video dwell time on iOS",
+     "u": "https://x.com/elonmusk/status/2127138886363279411",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2127138886363279411",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: Tim Sweeney tells Google to fix account bans 'ASAP'",
+     "u": "https://x.com/TimSweeneyEpic/status/2127075055427563708",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2127075055427563708",
+     "h": "TimSweeneyEpic"
+    },
+    {
+     "t": "Tim Sweeney: AI companies are 'speedrunning enshittification'",
+     "u": "https://x.com/TimSweeneyEpic/status/2127109161745895732",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2127109161745895732",
+     "h": "TimSweeneyEpic"
+    },
+    {
+     "t": "Michael Dell explains who his $6.25 billion children's gift reaches",
+     "u": "https://x.com/MichaelDell/status/2127098506951401711",
+     "d": "x.com",
+     "x": "https://x.com/MichaelDell/status/2127098506951401711",
+     "h": "MichaelDell"
+    },
+    {
+     "t": "Red Dead Redemption 2 hits its all-time peak player count on Steam",
+     "u": "https://x.com/videotech/status/2127065366551748885",
+     "d": "x.com",
+     "x": "https://x.com/videotech/status/2127065366551748885",
+     "h": "videotech"
+    },
+    {
+     "t": "DHH asks whether Opus 5.5 got nerfed",
+     "u": "https://x.com/dhh/status/2127133986421981644",
+     "d": "x.com",
+     "x": "https://x.com/dhh/status/2127133986421981644",
+     "h": "dhh"
+    },
+    {
+     "t": "YouTuber says the MindsEye studio's lawsuit could cost him his home even if he wins",
+     "u": "https://x.com/Pirat_Nation/status/2127267126545113588",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2127267126545113588",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Michael Dell: the ultimate advantage may be reinventing faster than your moat erodes",
+     "u": "https://x.com/MichaelDell/status/2127186304077025384",
+     "d": "x.com",
+     "x": "https://x.com/MichaelDell/status/2127186304077025384",
+     "h": "MichaelDell"
+    },
+    {
+     "t": "Researchers unveil eHAIR, a hair coating that could let people control PCs with their thoughts",
+     "u": "https://x.com/Pirat_Nation/status/2127100528672833606",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2127100528672833606",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Update: SpaceX calls the Washington Post's Starlink-in-Iran story false",
+     "u": "https://x.com/SawyerMerritt/status/2127085867940634888",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2127085867940634888",
+     "h": "SawyerMerritt"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Users report full Google account lockouts during Antigravity ID verification; disputed",
+     "u": "https://x.com/Paul__Walsh/status/2127132270763082224",
+     "d": "x.com",
+     "x": "https://x.com/Paul__Walsh/status/2127132270763082224",
+     "h": "Paul__Walsh"
+    },
+    {
+     "t": "Update: former NSA cyber chief Anne Neuberger weighs in on the AI-breaks-RSA rumor",
+     "u": "https://x.com/AnneNeuberger/status/2127144278136909866",
+     "d": "x.com",
+     "x": "https://x.com/AnneNeuberger/status/2127144278136909866",
+     "h": "AnneNeuberger"
+    },
+    {
+     "t": "Eclipse ransomware group lists Ghana Civil Aviation Authority on its leak site (unverified)",
+     "u": "https://x.com/DailyDarkWeb/status/2127048425262780851",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2127048425262780851",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "College Board hacked: attackers reached student account and financial aid systems; a key aid form is offline",
+     "u": "https://x.com/shannonrwatts/status/2127205004394238196",
+     "d": "x.com",
+     "x": "https://x.com/shannonrwatts/status/2127205004394238196",
+     "h": "shannonrwatts"
+    },
+    {
+     "t": "HD Moore: a popular AI provider quietly routed Anthropic model requests to DeepSeek",
+     "u": "https://hdm.io/decks/2026-11-29-Claude-vs-DeepSeek.pdf",
+     "d": "hdm.io",
+     "x": "https://x.com/hdmoore/status/2127152124240806280",
+     "h": "hdmoore"
+    },
+    {
+     "t": "Venezuela: BlackHexBrotherhood claims defacement, data theft and encryption at SIGAT, SAIME, EX-CLE and BioPago (unverified)",
+     "u": "https://x.com/VECERTRadar/status/2127041111000539478",
+     "d": "x.com",
+     "x": "https://x.com/VECERTRadar/status/2127041111000539478",
+     "h": "VECERTRadar"
+    },
+    {
+     "t": "Researcher says a 2.32 GB leak from Mexico's Presidency citizen-service system is genuine (unverified officially)",
+     "u": "https://x.com/ADanielHill/status/2127233826388594749",
+     "d": "x.com",
+     "x": "https://x.com/ADanielHill/status/2127233826388594749",
+     "h": "ADanielHill"
+    },
+    {
+     "t": "Guatemala: actor 0x9914 tied to free leaks of ~14,000 Eco Tintas y Toners customer records and ~12,400 Infile tax IDs (unverified)",
+     "u": "https://x.com/VECERTRadar/status/2126785535327019250",
+     "d": "x.com",
+     "x": "https://x.com/VECERTRadar/status/2126785535327019250",
+     "h": "VECERTRadar"
+    },
+    {
+     "t": "New Balance Japan: up to 3.74 million customer records exposed through the PLAID KARTE breach, which hit 570 companies",
+     "u": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2127083905857855862",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "The DFIR Report: an exposed Hermes AI agent did the hacking for an unskilled operator",
+     "u": "https://x.com/TheDFIRReport/status/2127145989723099205",
+     "d": "x.com",
+     "x": "https://x.com/TheDFIRReport/status/2127145989723099205",
+     "h": "TheDFIRReport"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "California's MAGA stronghold in OC appears to have fallen to Democrat hands",
+     "u": "https://www.sfgate.com/politics/article/oc-maga-chris-kluwe-22529462.php",
+     "d": "sfgate.com"
+    },
+    {
+     "t": "Rescued from an approaching hurricane, 54 hatchlings from California\u2019s first known sea turtle nest safely reached the Pacific Ocean",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX2lXU3JBN3JjemNHNGhMZEdhdV9oaDktZ3F2NS1laG5aMXBVNG1FaTBuVFBEMjdUNnRQeWlpM29XNlJmYmVQOXBrZHJrUTZTbkhCOXFNaUx4V3JlcVlVQ3BrOFQxZGtyZjYtOV9NbnZFT0E5Y0JqLXFUTG5NbENJazdlM0ZON3RDLUk0dndwbzdqSXk0OVJoYlhnT3kxTjI0NlFWMy1RRmRBd19ZUGh3aDJwYnlxdlhQeUxLM3ZhbWU2dXN4ajQ5ZDFUQVM?oc=5",
+     "d": "earth.com"
+    },
+    {
+     "t": "Luke Matthew SCRIVANICH",
+     "u": "https://www.pressdemocrat.com/obituaries/luke-matthew-scrivanich-huntington-beach-ca/",
+     "d": "pressdemocrat.com"
+    }
+   ]
+  }
+ ]
+}
