@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-01_0458",
+ "stamp": "2026-12-01 04:58",
+ "date": "2026-12-01",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Update: Anthropic publishes its lattice-cryptography papers, and reviewers say post-quantum standards are not practically threatened",
+     "u": "https://cirg.org/statements/1/",
+     "d": "cirg.org",
+     "x": "https://x.com/AnthropicAI/status/2127538548119339339",
+     "h": "AnthropicAI"
+    },
+    {
+     "t": "Cursor becomes Grok Build, rewritten from scratch",
+     "u": "https://x.com/build/status/2127470300136964424",
+     "d": "x.com",
+     "x": "https://x.com/build/status/2127470300136964424",
+     "h": "build"
+    },
+    {
+     "t": "Update: Google rewrites Antigravity's terms so violations no longer touch Google accounts; Pichai promises more fixes",
+     "u": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
+     "d": "9to5google.com",
+     "x": "https://x.com/_mohansolo/status/2127598572006744189",
+     "h": "_mohansolo"
+    },
+    {
+     "t": "OpenAI proposes industry-wide limits on how much smarter than people superintelligence can get",
+     "u": "https://x.com/sama/status/2127475421830852976",
+     "d": "x.com",
+     "x": "https://x.com/sama/status/2127475421830852976",
+     "h": "sama"
+    },
+    {
+     "t": "Update: Los Angeles faces a rare Level 4 of 4 flash-flood threat Tuesday as evacuation warnings go out",
+     "u": "https://www.washingtonpost.com/weather/2026/11/30/los-angeles-area-braces-life-threatening-rain-flooding/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/weatherchannel/status/2127462455949541652",
+     "h": "weatherchannel"
+    },
+    {
+     "t": "Update: Los Angeles rain forecasts climb again ahead of Tuesday's High Risk flood day",
+     "u": "https://x.com/MatthewCappucci/status/2127590811126669557",
+     "d": "x.com",
+     "x": "https://x.com/MatthewCappucci/status/2127590811126669557",
+     "h": "MatthewCappucci"
+    },
+    {
+     "t": "Business Insider: Google plans to turn Search into a proactive personal AI agent starting in 2027",
+     "u": "https://www.computerworld.com/article/4254969/google-wants-to-turn-search-into-an-ai-agent-that-knows-you-and-acts-for-you.html?utm_medium=organic_social&utm_source=TWITTER",
+     "d": "computerworld.com",
+     "x": "https://x.com/i/status/2127425090358804676",
+     "h": "i"
+    },
+    {
+     "t": "FT: OpenAI is struggling to raise $20 billion",
+     "u": "https://x.com/i/status/2127631975569903791",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127631975569903791",
+     "h": "i"
+    },
+    {
+     "t": "Update: Anthropic pauses general release of its new advanced models as Amodei calls for AI \"speed limits\"",
+     "u": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns?Date=TIMESTAMP_YYYYMMDD&Profile=NETWORK_NAME&utm_content=TIMESTAMP_EPOCH&utm_medium=social&utm_source=SOCIAL_NETWORK",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2127448849643983316",
+     "h": "CNN"
+    },
+    {
+     "t": "Gemini 4-based solvers help settle the 70-year-old 3D Hadwiger covering conjecture",
+     "u": "https://arxiv.org/abs/2611.32334",
+     "d": "arxiv.org",
+     "x": "https://x.com/GoogleResearch/status/2127502796509651115",
+     "h": "GoogleResearch"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Is the AR-15 Too Common to Ban? This Gun Company Says Yes.",
+     "u": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "A Church Intern Packed the Pews. Then, the Pastor Discovered His Posts.",
+     "u": "https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Travel Tuesday offers vacation deals ahead of the holidays",
+     "u": "https://www.cbsnews.com/news/travel-tuesday-vacation-discounts/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "U.S. military blows up alleged drug-smuggling boat, killing 6 people",
+     "u": "https://www.cbsnews.com/news/us-military-blows-up-alleged-drug-boat-caribbean-6-killed/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
+     "u": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Senate Democrats to elect leaders as Van Hollen takes on Schumer",
+     "u": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "This Small L.A. College Is Pulling Itself Out of an Enrollment Death Spiral",
+     "u": "https://www.wsj.com/us-news/education/this-small-l-a-college-is-pulling-itself-out-of-an-enrollment-death-spiral-33d68302?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+     "u": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China",
+     "u": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Dueling Editorials: Frederick Douglass vs. The Times",
+     "u": "https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "L3Harris pins the Nov. 13 nationwide FAA grounding on a router incompatibility",
+     "u": "https://x.com/CNN/status/2127589004371509566",
+     "d": "x.com",
+     "x": "https://x.com/CNN/status/2127589004371509566",
+     "h": "CNN"
+    },
+    {
+     "t": "Trump nominates Louie Gohmert as US attorney for the Eastern District of Texas",
+     "u": "https://x.com/CNN/status/2127583498764427365",
+     "d": "x.com",
+     "x": "https://x.com/CNN/status/2127583498764427365",
+     "h": "CNN"
+    },
+    {
+     "t": "Trump administration warns US companies about the perils of doing business with China",
+     "u": "https://www.cnn.com/2026/11/30/politics/trump-china-business-warning?Date=20261201&Profile=CNN&utm_content=1796088997&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2127579939624898887",
+     "h": "CNN"
+    },
+    {
+     "t": "Anthropic (ANT) \u2014 bullish, new this edition",
+     "u": "https://www.thetimes.com/business/technology/article/anthropic-shares-rise-as-dario-amodei-says-it-has-delayed-new-model-xt2dtf6rd?utm_medium=Social&utm_source=Twitter#Echobox=1796055413",
+     "d": "thetimes.com",
+     "x": "https://x.com/gurgavin/status/2127459481495941617",
+     "h": "gurgavin"
+    },
+    {
+     "t": "Carney calls World Aquatics 'shameful' for pulling 2027 events from Canada over Russian athletes",
+     "u": "https://www.reuters.com/sports/carney-says-world-aquatics-should-be-ashamed-pulling-2027-events-canada-2026-11-30/?taid=6b0e31425f9bc300018015c2&utm_campaign=trueAnthem:+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+     "d": "reuters.com",
+     "x": "https://x.com/NewsHour/status/2127583966567756211",
+     "h": "NewsHour"
+    },
+    {
+     "t": "Judge again refuses to release Andrew and Tristan Tate",
+     "u": "https://www.pbs.org/newshour/world/u-s-judge-again-refuses-bail-for-tate-brothers-as-they-fight-extradition-on-uk-sex-crime-charges",
+     "d": "pbs.org",
+     "x": "https://x.com/NewsHour/status/2127546975880970392",
+     "h": "NewsHour"
+    },
+    {
+     "t": "House task force says the CIA hid the truth about JFK's assassination",
+     "u": "https://www.cbsnews.com/news/jfk-files-report-house-task-force-congress-cia/?ftag=CNM-00-10aab7e&linkId=1047979938",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2127487584905380265",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Update: Senate Democrats' leader vote \u2014 Murphy will miss it, and 28 votes now win",
+     "u": "https://www.politico.com/live-updates/2026/11/30/congress/murphy-out-for-leadership-vote-01185572",
+     "d": "politico.com",
+     "x": "https://x.com/politico/status/2127547503729848469",
+     "h": "politico"
+    },
+    {
+     "t": "BJP MP Abhijit Gangopadhyay dies after collapsing in Parliament; Lok Sabha adjourned until noon",
+     "u": "https://x.com/PTI_News/status/2127620560981262378",
+     "d": "x.com",
+     "x": "https://x.com/PTI_News/status/2127620560981262378",
+     "h": "PTI_News"
+    },
+    {
+     "t": "More than 90% of the Dell-funded Trump Accounts remain unclaimed",
+     "u": "https://www.cnn.com/2026/11/30/politics/democrats-trump-accounts-polis-newsom?Date=20261201&Profile=CNN&utm_content=1796090701&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CBSNews/status/2127580391687295098",
+     "h": "CBSNews"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Dario Amodei: Anthropic delays pretraining of its next Claude by at least six weeks and proposes a legal speed limit on recursive self-improvement",
+     "u": "https://x.com/DarioAmodei/status/2127395811915145423",
+     "d": "x.com",
+     "x": "https://x.com/DarioAmodei/status/2127395811915145423",
+     "h": "DarioAmodei"
+    },
+    {
+     "t": "Liquid AI puts d1.3-ultra on OpenRouter",
+     "u": "https://openrouter.ai/liquid/d1.3-ultra",
+     "d": "openrouter.ai",
+     "x": "https://x.com/liquidai/status/2127559635133448194",
+     "h": "liquidai"
+    },
+    {
+     "t": "Anthropic opens Claude Projects to Team and Enterprise in beta",
+     "u": "https://claude.ai/admin-settings/projects",
+     "d": "claude.ai",
+     "x": "https://x.com/claudeai/status/2127510153205608636",
+     "h": "claudeai"
+    },
+    {
+     "t": "OpenAI proposes two principles to limit superintelligence",
+     "u": "https://x.com/OpenAI/status/2127474840118702200",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2127474840118702200",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Anthropic's Claude Security plugin now runs as a GitHub Action",
+     "u": "https://x.com/ClaudeDevs/status/2127487260300079139",
+     "d": "x.com",
+     "x": "https://x.com/ClaudeDevs/status/2127487260300079139",
+     "h": "ClaudeDevs"
+    },
+    {
+     "t": "OpenAI's Codex can now use a browser and desktop in Codex Cloud",
+     "u": "https://learn.chatgpt.com/docs/environments/cloud-environments",
+     "d": "learn.chatgpt.com",
+     "x": "https://x.com/OpenAIDevs/status/2127535412822659537",
+     "h": "OpenAIDevs"
+    },
+    {
+     "t": "Update: Google tops Anthropic in OpenRouter spend for the first time in 2026",
+     "u": "https://openrouter.ai/google/gemini-4-neon",
+     "d": "openrouter.ai",
+     "x": "https://x.com/OpenRouter/status/2127441848339988867",
+     "h": "OpenRouter"
+    },
+    {
+     "t": "CapCut launches a plugin inside ChatGPT",
+     "u": "https://x.com/capcutapp/status/2127465785681658295",
+     "d": "x.com",
+     "x": "https://x.com/capcutapp/status/2127465785681658295",
+     "h": "capcutapp"
+    },
+    {
+     "t": "Arcturus ships its biggest Vision Camera update on Steam",
+     "u": "https://x.com/arcturusvision/status/2127609886158782906",
+     "d": "x.com",
+     "x": "https://x.com/arcturusvision/status/2127609886158782906",
+     "h": "arcturusvision"
+    },
+    {
+     "t": "Jam releases OpenAEO, a free open-source agent skill for AI search visibility",
+     "u": "https://openaeo.spreadjam.com/",
+     "d": "openaeo.spreadjam.com",
+     "x": "https://x.com/spreadjam/status/2127504549909078019",
+     "h": "spreadjam"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Bel-0: a research preview of an end-to-end encrypted LLM",
+     "u": "https://x.com/laurensdp/status/2127403163921899857",
+     "d": "x.com",
+     "x": "https://x.com/laurensdp/status/2127403163921899857",
+     "h": "laurensdp"
+    },
+    {
+     "t": "Sable launches its AI sales agent Aidan to general availability",
+     "u": "https://x.com/i/status/2127448394058871148",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127448394058871148",
+     "h": "i"
+    },
+    {
+     "t": "Market read: an oversold bounce inside a cyclical bear market (bearish; new)",
+     "u": "https://x.com/i/status/2127436391324016726",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127436391324016726",
+     "h": "i"
+    },
+    {
+     "t": "SpaceX plans 4.3 GW of Bloom Energy fuel cells for its $24B Starbase compute site",
+     "u": "https://x.com/SawyerMerritt/status/2127524101476802973",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2127524101476802973",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Covera reaches $650K ARR four months after starting",
+     "u": "https://www.covera-agents.com/",
+     "d": "covera-agents.com",
+     "x": "https://x.com/i/status/2127455637152071936",
+     "h": "i"
+    },
+    {
+     "t": "Bearish: a call that AI hardware will commoditize and make the bust spectacular",
+     "u": "https://x.com/orrdavid/status/2127416807585964115",
+     "d": "x.com",
+     "x": "https://x.com/orrdavid/status/2127416807585964115",
+     "h": "orrdavid"
+    },
+    {
+     "t": "Lightsage launches to show where AI agents fail on your product",
+     "u": "https://x.com/i/status/2127447568242147655",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127447568242147655",
+     "h": "i"
+    },
+    {
+     "t": "Chemistry announces a $500M Fund II",
+     "u": "https://x.com/ethankurz/status/2127448127032418312",
+     "d": "x.com",
+     "x": "https://x.com/ethankurz/status/2127448127032418312",
+     "h": "ethankurz"
+    },
+    {
+     "t": "'Pascal's Wager Investing' spreads among venture investors",
+     "u": "https://x.com/jonah_b/status/2127479148981747931",
+     "d": "x.com",
+     "x": "https://x.com/jonah_b/status/2127479148981747931",
+     "h": "jonah_b"
+    },
+    {
+     "t": "Perplexity's top employees log 141 agent hours a week",
+     "u": "https://x.com/AravSrinivas/status/2127537949768372703",
+     "d": "x.com",
+     "x": "https://x.com/AravSrinivas/status/2127537949768372703",
+     "h": "AravSrinivas"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "David Sacks challenges Dario Amodei's claim that his AI rules spare small companies",
+     "u": "https://x.com/DavidSacks/status/2127475954708557835",
+     "d": "x.com",
+     "x": "https://x.com/DavidSacks/status/2127475954708557835",
+     "h": "DavidSacks"
+    },
+    {
+     "t": "Polish repair shop stops taking PS5 and Xbox repairs for the rest of 2026 after a GTA VI failure surge",
+     "u": "https://x.com/Pirat_Nation/status/2127614666654601372",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2127614666654601372",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Travis Kalanick: Uber made no political donations during his tenure",
+     "u": "https://x.com/travisk/status/2127464274964705323",
+     "d": "x.com",
+     "x": "https://x.com/travisk/status/2127464274964705323",
+     "h": "travisk"
+    },
+    {
+     "t": "Kimbal Musk: a combined Tesla and SpaceX would have a better shot at winning in AI",
+     "u": "https://x.com/SawyerMerritt/status/2127534595394408564",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2127534595394408564",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Gurman: Apple's iPhone Duo shift from replacements to repairs reflects parts it didn't have at launch",
+     "u": "https://x.com/markgurman/status/2127570677725106505",
+     "d": "x.com",
+     "x": "https://x.com/markgurman/status/2127570677725106505",
+     "h": "markgurman"
+    },
+    {
+     "t": "Demis Hassabis backs the Prime Minister's call for AI oversight",
+     "u": "https://x.com/demishassabis/status/2127511081652568507",
+     "d": "x.com",
+     "x": "https://x.com/demishassabis/status/2127511081652568507",
+     "h": "demishassabis"
+    },
+    {
+     "t": "Dawn of War 4 reviews land: 'the best RTS since StarCraft 2'",
+     "u": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
+     "d": "pcgamer.com",
+     "x": "https://x.com/pcgamer/status/2127433727861272836",
+     "h": "pcgamer"
+    },
+    {
+     "t": "Valve cancels the February 2027 Steam Next Fest",
+     "u": "https://x.com/Pirat_Nation/status/2127527844335206722",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2127527844335206722",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Tobi L\u00fctke builds a pure-Rust inference server hitting 425 tokens/sec on DeepSeek 4.1-flash",
+     "u": "https://x.com/tobi/status/2127474727698448777",
+     "d": "x.com",
+     "x": "https://x.com/tobi/status/2127474727698448777",
+     "h": "tobi"
+    },
+    {
+     "t": "Baidu open-sources ERNIE Unlimited SVG, a local image-to-vector model",
+     "u": "https://x.com/Baidu_Inc/status/2127594465800204412",
+     "d": "x.com",
+     "x": "https://x.com/Baidu_Inc/status/2127594465800204412",
+     "h": "Baidu_Inc"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Update: Andy Burnham says the UK DWP cyberattack was \"AI-enabled\"",
+     "u": "https://x.com/PolitlcsUK/status/2127411584062337372",
+     "d": "x.com",
+     "x": "https://x.com/PolitlcsUK/status/2127411584062337372",
+     "h": "PolitlcsUK"
+    },
+    {
+     "t": "Bug bounty target tries to prompt-inject the hackers' AI agents",
+     "u": "https://x.com/albinowax/status/2127427949158670768",
+     "d": "x.com",
+     "x": "https://x.com/albinowax/status/2127427949158670768",
+     "h": "albinowax"
+    },
+    {
+     "t": "Google Authenticator update locks iOS 27 users out of their 2FA codes",
+     "u": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2127542373517316221",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "EDK2 PXE boot flaw CVE-2026-97631 gives pre-boot remote code execution (CVSS 9.5), present for 18 years",
+     "u": "https://x.com/i/status/2127553489517805703",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127553489517805703",
+     "h": "i"
+    },
+    {
+     "t": "Government spyware sat on Apple's App Store for six months",
+     "u": "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+     "d": "404media.co",
+     "x": "https://x.com/lorenzofb/status/2127457102163534122",
+     "h": "lorenzofb"
+    },
+    {
+     "t": "SecurityScorecard adds free post-quantum readiness checks for suppliers",
+     "u": "https://x.com/ayampolskiy/status/2127586441655935445",
+     "d": "x.com",
+     "x": "https://x.com/ayampolskiy/status/2127586441655935445",
+     "h": "ayampolskiy"
+    },
+    {
+     "t": "Canada's NEXCOL export-permit portal reportedly hacked",
+     "u": "https://x.com/nicoleperlroth/status/2127628203942613253",
+     "d": "x.com",
+     "x": "https://x.com/nicoleperlroth/status/2127628203942613253",
+     "h": "nicoleperlroth"
+    },
+    {
+     "t": "Update: Details are out on the AI-found quantum attack on lattice post-quantum crypto, and current ML-KEM/ML-DSA hold",
+     "u": "https://x.com/lukOlejnik/status/2127634991672680897",
+     "d": "x.com",
+     "x": "https://x.com/lukOlejnik/status/2127634991672680897",
+     "h": "lukOlejnik"
+    },
+    {
+     "t": "Update: Schneier and Cloudflare weigh in on the Anthropic lattice cryptography rumor",
+     "u": "http://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+     "d": "schneier.com",
+     "x": "https://x.com/KimZetter/status/2127467753548493042",
+     "h": "KimZetter"
+    },
+    {
+     "t": "CISA adds actively exploited Rejetto HFS and TYPO3 CMS flaws to its KEV catalog",
+     "u": "https://go.dhs.gov/Z3Q",
+     "d": "go.dhs.gov",
+     "x": "https://x.com/CISACyber/status/2127501803528815096",
+     "h": "CISACyber"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Why Huntington Beach's Coastal Climate Makes Drain Maintenance More Critical Than Inland Cities",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONnlpeC1BSEJ1bUNVbzRnSV9aUTZISVpreTZDQVVNNWtUbWd0amZUUkNsbUdZcWJLeFJPcVJiYzM4LThpa1ZXYmlVYnFtYkJ4amJxQmJ6Nnk3ZUY3LTkxOWZnLVpLZjRnRnl1RDFoVGdiNlA5NkZsa0ZjaXpBTVFOX09YZnRMMldqZmt5U3MwNjdueEpiMUVKQzh1eEw1N3k3eWpIMEFhOHZaeGNxLWtfSHVpT0wtZ0xDS0RJ?oc=5",
+     "d": "techbullion.com"
+    },
+    {
+     "t": "Zinn: Santa Ana, the Ember of Orange County\u2019s Working Class Politics",
+     "u": "https://voiceofoc.org/2026/12/zinn-santa-ana-the-ember-of-orange-countys-working-class-politics/",
+     "d": "voiceofoc.org"
+    },
+    {
+     "t": "DUI/CDL checkpoint by HBPD",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15eEJhSjlCeDV0LUo5bFowd2tPVXRLNDcwQkpSWURsd2F4OUc5b3o4bnQyaGd0Y0p1M3FFSnFSanJXYjhqU05QcWpWbmxTdUp6dUdxUndtS09FNkl4dGlBZmp6MTFEWVp3Snctc0ptYXM4RHNfZXl5RXlR0gF_QVVfeXFMTTFhSl9VTkQybS14YVJPUjY1SDVLNURIWG80VEJMZWw1VlRoeGVwRGY4T19DdWtVS2ZOa2JVQjVJcldBOHRjc1hndVF5dUJzc0MxZDRTQ3pPUllReTY1eFJ6SXVxUjg2bmtDQkFvakR0VjNUcHNLUTVBS2oxNUdCVQ?oc=5",
+     "d": "orangecountytribune.com"
+    }
+   ]
+  }
+ ]
+}
