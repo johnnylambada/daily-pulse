@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-02_0456",
+ "stamp": "2026-12-02 04:56",
+ "date": "2026-12-02",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Update: Buffett tributes from Gates, Pichai, Case and Chesky; Berkshire posts its full statement",
+     "u": "https://x.com/BillGates/status/2127913487276163509",
+     "d": "x.com",
+     "x": "https://x.com/BillGates/status/2127913487276163509",
+     "h": "BillGates"
+    },
+    {
+     "t": "Tacit raises $93.5M for headphones that turn silently mouthed words into text and AI commands",
+     "u": "https://x.com/tbenst/status/2127779433050501417",
+     "d": "x.com",
+     "x": "https://x.com/tbenst/status/2127779433050501417",
+     "h": "tbenst"
+    },
+    {
+     "t": "Google DeepMind releases CellGemma, an open model that predicts how human cells react to medicines",
+     "u": "https://x.com/sundarpichai/status/2127810568619012413",
+     "d": "x.com",
+     "x": "https://x.com/sundarpichai/status/2127810568619012413",
+     "h": "sundarpichai"
+    },
+    {
+     "t": "Warren Buffett dies at 96",
+     "u": "https://www.cnn.com/2026/12/01/economy/warren-buffett-obituary?Date=20261201&Profile=CNN&utm_content=1796167164&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2127905747451130041",
+     "h": "CNN"
+    },
+    {
+     "t": "Tesla's Fremont factory builds its 4 millionth vehicle",
+     "u": "https://x.com/gigafactories/status/2127849177254109490",
+     "d": "x.com",
+     "x": "https://x.com/gigafactories/status/2127849177254109490",
+     "h": "gigafactories"
+    },
+    {
+     "t": "Tesla and SpaceX AI teams show Groktimus, a model that plays Diablo IV live from screen video; Grok Bot routines can now wake on events",
+     "u": "https://x.com/TeslaSI/status/2127839462671720813",
+     "d": "x.com",
+     "x": "https://x.com/TeslaSI/status/2127839462671720813",
+     "h": "TeslaSI"
+    },
+    {
+     "t": "OpenAI launches GPT-6.2 Cyber and funds up to $25 million in AWS credits for security teams",
+     "u": "https://x.com/OpenAI/status/2127923202923860274",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2127923202923860274",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Former Anthropic researcher publishes a letter saying the company has accelerated the AI race",
+     "u": "https://x.com/i/status/2127832540467933197",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127832540467933197",
+     "h": "i"
+    },
+    {
+     "t": "Tesla's Brookshire, Texas Megafactory starts shipping Megapack 3, and Tesla tests Cybercab in New York City",
+     "u": "https://x.com/Tesla_Megapack/status/2127884262154383590",
+     "d": "x.com",
+     "x": "https://x.com/Tesla_Megapack/status/2127884262154383590",
+     "h": "Tesla_Megapack"
+    },
+    {
+     "t": "Developing: paramedics respond to reports of a \"member down\" at the US Capitol",
+     "u": "https://x.com/WBC24News/status/2127912719429128447",
+     "d": "x.com",
+     "x": "https://x.com/WBC24News/status/2127912719429128447",
+     "h": "WBC24News"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "What to Know About the Storm That Pummeled Southern California",
+     "u": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Supreme Court weighs the \"most dangerous six-pack in history\"",
+     "u": "https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump\u2019s Border Czar",
+     "u": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed \u2018Broadview Six\u2019 Case",
+     "u": "https://www.nytimes.com/2026/12/02/us/prosecutor-who-charged-anti-ice-protesters-now-must-face-a-judge-too.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles",
+     "u": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "The World\u2019s Largest Wildlife Crossing Is Opening Near Los Angeles",
+     "u": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Federal Campaign Watchdog Hobbled as 2028 Race Looms",
+     "u": "https://www.nytimes.com/2026/12/02/us/politics/federal-election-commission-paralysis.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+     "u": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
+     "d": "npr.org"
+    },
+    {
+     "t": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+     "u": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+     "d": "npr.org"
+    },
+    {
+     "t": "The U.S. faces likely population loss for first time in nation's history",
+     "u": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+     "d": "npr.org"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "House GOP leaders pull congressional stock-trading bill after a hardliner revolt",
+     "u": "https://www.cnn.com/2026/12/01/politics/gop-revolt-stock-trading-bill?Date=20261201&Profile=CNN&utm_content=1796165990&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2127903081660579923",
+     "h": "CNN"
+    },
+    {
+     "t": "Sir Michael Caine dies at 93",
+     "u": "https://www.bbc.com/news/live/cq99erdvv2v4t?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_bbc_team=editorial&at_format=link&at_medium=social&at_campaign_type=owned&at_campaign=Social_Flow&at_link_id=CCB4A164-EDAB-11F1-A483-8660E8A1EBB4&at_link_origin=BBCNews&at_ptr_name=twitter&at_link_type=web_link",
+     "d": "bbc.com",
+     "x": "https://x.com/BBCNews/status/2127815675959706105",
+     "h": "BBCNews"
+    },
+    {
+     "t": "WSJ asks Trump to pay more than $1 million in legal fees after his defamation suit was thrown out",
+     "u": "https://www.washingtonpost.com/business/2026/12/01/wall-street-journal-seeks-1m-fees-trump-over-tossed-epstein-lawsuit/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2127866591966568957",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "House overwhelmingly passes the Epstein Files Transparency Act II",
+     "u": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/",
+     "d": "thehill.com",
+     "x": "https://x.com/thehill/status/2127903021506154575",
+     "h": "thehill"
+    },
+    {
+     "t": "ProPublica: Trump Jr. wedding backer Umar Kremlev deeply tied to the Russian state",
+     "u": "https://www.propublica.org/article/umar-kremlev-don-jr-wedding-putin-ties?utm_campaign=propublica-sprout&utm_content=1796176806&utm_medium=social&utm_source=twitter",
+     "d": "propublica.org",
+     "x": "https://x.com/propublica/status/2127945875955515548",
+     "h": "propublica"
+    },
+    {
+     "t": "Update: Lutnick will appear at a rescheduled Senate hearing; lawmakers say Huang dodged key questions",
+     "u": "https://www.wsj.com/politics/policy/five-takeaways-from-jensen-huangs-marathon-interview-with-lawmakers-b315b4b4?mod=e2twp",
+     "d": "wsj.com",
+     "x": "https://x.com/CNN/status/2127979826120114402",
+     "h": "CNN"
+    },
+    {
+     "t": "Trump administration warns Australia, invoking the defense alliance",
+     "u": "https://www.news24.com.au/news/white-house-issues-stark-warning-to-australia/news-story/636ff2d7da3bc42e87687ce7ff5ac271",
+     "d": "news24.com.au",
+     "x": "https://x.com/News24Aust/status/2127900944704983375",
+     "h": "News24Aust"
+    },
+    {
+     "t": "Brazil eyes a solo trade deal with Canada, breaking with Mercosur",
+     "u": "https://www.reuters.com/markets/commodities/brazil-eyes-solo-trade-deal-with-canada-breaking-with-mercosur-sources-say-2026-12-01/?taid=6b0f588e2edcab00010d18aa&utm_campaign=trueAnthem:+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+     "d": "reuters.com",
+     "x": "https://x.com/ReutersWorld/status/2127908192751390829",
+     "h": "ReutersWorld"
+    },
+    {
+     "t": "New York judge blocks Kalshi sports bets for anyone under 21",
+     "u": "https://www.cnn.com/2026/12/01/politics/kalshi-ordered-temporarily-block-new-york-users-under-21?Date=20261202&Profile=CNN&utm_content=1796184504&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2127991652346159212",
+     "h": "CNN"
+    },
+    {
+     "t": "Rep. Ayanna Pressley hospitalized after \"debilitating head pain\" during House votes",
+     "u": "https://www.politico.com/live-updates/2026/12/01/congress/pressley-hospitalized-01188166",
+     "d": "politico.com",
+     "x": "https://x.com/WBC24News/status/2127956011462111434",
+     "h": "WBC24News"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "OpenAI resets Codex usage again, and Codex CLI 0.173.0 ships",
+     "u": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+     "d": "github.com",
+     "x": "https://x.com/thsottiaux/status/2127987172976529572",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "Qoder launches QBot, a 24/7 agent team, and ships Qoder 0.6.1",
+     "u": "https://x.com/qoder_ai_ide/status/2127959385007960173",
+     "d": "x.com",
+     "x": "https://x.com/qoder_ai_ide/status/2127959385007960173",
+     "h": "qoder_ai_ide"
+    },
+    {
+     "t": "Update: Google resets Gemini quota in Antigravity and drops Gemini 3.8 Flash and Argon",
+     "u": "https://x.com/i/status/2127648858826223888",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127648858826223888",
+     "h": "i"
+    },
+    {
+     "t": "Sakana AI ships its first mobile app on iOS and Android",
+     "u": "https://sakana.go.link/5CVE4",
+     "d": "sakana.go.link",
+     "x": "https://x.com/SakanaAILabs/status/2127928209354445249",
+     "h": "SakanaAILabs"
+    },
+    {
+     "t": "Kernel raises a $60 million Series B at a $600 million valuation for agent browser infrastructure",
+     "u": "https://www.refract.vc/",
+     "d": "refract.vc",
+     "x": "https://x.com/i/status/2127753492940853547",
+     "h": "i"
+    },
+    {
+     "t": "Google DeepMind introduces CellGemma, an open model that predicts how cells respond to drugs",
+     "u": "https://x.com/googlegemma/status/2127811367784915213",
+     "d": "x.com",
+     "x": "https://x.com/googlegemma/status/2127811367784915213",
+     "h": "googlegemma"
+    },
+    {
+     "t": "Update: Z.ai's GLM-5.4 API goes live, with day-0 support on OpenRouter, Databricks, Snowflake, Modal and more",
+     "u": "https://chat.z.ai/",
+     "d": "chat.z.ai",
+     "x": "https://x.com/Zai_org/status/2127978422441767192",
+     "h": "Zai_org"
+    },
+    {
+     "t": "Update: Grok Build's desktop app was rewritten from scratch, making chat switching 10x faster",
+     "u": "https://x.com/mattyp/status/2127806788263391603",
+     "d": "x.com",
+     "x": "https://x.com/mattyp/status/2127806788263391603",
+     "h": "mattyp"
+    },
+    {
+     "t": "ETH Zurich runs 64-bit scientific math on 4-bit AI Tensor Cores, up to 83x faster",
+     "u": "https://x.com/thesupermannx/status/2127768392946045424",
+     "d": "x.com",
+     "x": "https://x.com/thesupermannx/status/2127768392946045424",
+     "h": "thesupermannx"
+    },
+    {
+     "t": "Quadrillion Labs launches an autoresearch platform with $18.5 million led by Audacious and Conviction",
+     "u": "https://quadrillion.ai/qualia?utm_source=twitter&utm_medium=social&utm_campaign=profile",
+     "d": "quadrillion.ai",
+     "x": "https://x.com/echinaceous/status/2127825053349769663",
+     "h": "echinaceous"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "ScaleDown raises a $5M pre-seed led by Menlo Ventures for task-specific AI models",
+     "u": "https://x.com/i/status/2127764874721706490",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127764874721706490",
+     "h": "i"
+    },
+    {
+     "t": "Eon raises $250M at a $7B valuation, led by Georgian",
+     "u": "https://x.com/OfirEhrlich/status/2127794757376065934",
+     "d": "x.com",
+     "x": "https://x.com/OfirEhrlich/status/2127794757376065934",
+     "h": "OfirEhrlich"
+    },
+    {
+     "t": "Obvious launches Autobuild: software engineering on autopilot, backed by up to $1M in liability insurance",
+     "u": "https://x.com/dboskovic/status/2127800138802266148",
+     "d": "x.com",
+     "x": "https://x.com/dboskovic/status/2127800138802266148",
+     "h": "dboskovic"
+    },
+    {
+     "t": "One raises $7M for a trust layer for AI agents",
+     "u": "https://x.com/katibmoe/status/2127825428555428028",
+     "d": "x.com",
+     "x": "https://x.com/katibmoe/status/2127825428555428028",
+     "h": "katibmoe"
+    },
+    {
+     "t": "Bearish: Damodaran calls Anthropic's financials \"a kindergartener's report card\"",
+     "u": "https://x.com/i/status/2127960931112284653",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127960931112284653",
+     "h": "i"
+    },
+    {
+     "t": "OpenAI expands its AWS partnership with GPT-6.2 Cyber and up to $25M in credits",
+     "u": "https://x.com/gdb/status/2127922680372633952",
+     "d": "x.com",
+     "x": "https://x.com/gdb/status/2127922680372633952",
+     "h": "gdb"
+    },
+    {
+     "t": "Eight Sleep passes $1B in lifetime revenue, doubling from $500M a year ago",
+     "u": "https://x.com/m_franceschetti/status/2127817643037995236",
+     "d": "x.com",
+     "x": "https://x.com/m_franceschetti/status/2127817643037995236",
+     "h": "m_franceschetti"
+    },
+    {
+     "t": "Bullish on AI commerce: Shopify merchants did $18.1B over BFCM, with AI-channel orders up 6.6x",
+     "u": "https://x.com/i/status/2127751738358939773",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127751738358939773",
+     "h": "i"
+    },
+    {
+     "t": "Bullish on analog businesses as AI spreads",
+     "u": "https://x.com/garyvee/status/2127751768566116683",
+     "d": "x.com",
+     "x": "https://x.com/garyvee/status/2127751768566116683",
+     "h": "garyvee"
+    },
+    {
+     "t": "Update: AntSeed discloses $3.3M in fresh funding co-led by Confirmation and Spark Capital",
+     "u": "https://x.com/i/status/2127767774357594386",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2127767774357594386",
+     "h": "i"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Tim Cook and Satya Nadella remember Warren Buffett",
+     "u": "https://x.com/tim_cook/status/2127909918565126393",
+     "d": "x.com",
+     "x": "https://x.com/tim_cook/status/2127909918565126393",
+     "h": "tim_cook"
+    },
+    {
+     "t": "Survey: 61% of Steam users think Valve has a PC gaming monopoly, and most don't mind",
+     "u": "https://x.com/Pirat_Nation/status/2127886206276878655",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2127886206276878655",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Tesla says public Cybercab rides launch in Miami on December 10",
+     "u": "https://x.com/SawyerMerritt/status/2127950410954494118",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2127950410954494118",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Meta's $299 Muse Charm AI device goes on sale; Gurman says it's a warning for Apple",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
+     "d": "bloomberg.com",
+     "x": "https://x.com/markgurman/status/2127817958038949948",
+     "h": "markgurman"
+    },
+    {
+     "t": "Nvidia and SpaceX detail Kyber Galaxy, a data center computer for space",
+     "u": "https://x.com/SawyerMerritt/status/2127880880781717746",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2127880880781717746",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Nvidia unveils Nemotron 4 open models for long-running coding agents",
+     "u": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+     "d": "blogs.nvidia.com",
+     "x": "https://x.com/nvidia/status/2127886337613427117",
+     "h": "nvidia"
+    },
+    {
+     "t": "Tesla shows its new Megapack 3 Megafactory near Houston",
+     "u": "https://x.com/SawyerMerritt/status/2127885716512231458",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2127885716512231458",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "David Sacks talks frontier model regulation and chip exports on Bloomberg",
+     "u": "https://x.com/DavidSacks/status/2127861974222664158",
+     "d": "x.com",
+     "x": "https://x.com/DavidSacks/status/2127861974222664158",
+     "h": "DavidSacks"
+    },
+    {
+     "t": "Amazon releases Ergo, an open-weight model for coding and agents",
+     "u": "https://huggingface.co/Amazon-FMR/Ergo",
+     "d": "huggingface.co",
+     "x": "https://x.com/ajassy/status/2127848356768837910",
+     "h": "ajassy"
+    },
+    {
+     "t": "Lex Fridman talks with Daniel Kokotajlo about the path to superintelligence",
+     "u": "https://x.com/lexfridman/status/2127898760298869022",
+     "d": "x.com",
+     "x": "https://x.com/lexfridman/status/2127898760298869022",
+     "h": "lexfridman"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "CISA alert: attackers are using agentic offensive frameworks ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI",
+     "u": "https://go.dhs.gov/5FD",
+     "d": "go.dhs.gov",
+     "x": "https://x.com/CISACyber/status/2127749432837873840",
+     "h": "CISACyber"
+    },
+    {
+     "t": "Estonia: Russian intelligence strips data from travellers' phones to blackmail them into sabotage",
+     "u": "https://www.cbc.ca/news/world/russia-border-crossings-9.7441435",
+     "d": "cbc.ca",
+     "x": "https://x.com/i/status/2127772903886229936",
+     "h": "i"
+    },
+    {
+     "t": "Researchers say their AI model got into OpenAI Codex's internal build system, with ~60 security issues found",
+     "u": "https://blog.vidocsecurity.com/blog/you-dont-need-trusted-access-for-frontier-ai-security-research",
+     "d": "blog.vidocsecurity.com",
+     "x": "https://x.com/i/status/2127786067067887694",
+     "h": "i"
+    },
+    {
+     "t": "AISI: GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, its hardest cyber range yet",
+     "u": "https://x.com/AISecurityInst/status/2127795033344819297",
+     "d": "x.com",
+     "x": "https://x.com/AISecurityInst/status/2127795033344819297",
+     "h": "AISecurityInst"
+    },
+    {
+     "t": "AWS releases credsd, an open-source daemon that seals credentials under a hardware-backed key",
+     "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
+     "d": "aws.amazon.com",
+     "x": "https://x.com/i/status/2127876526666588621",
+     "h": "i"
+    },
+    {
+     "t": "Hisense TVs found fingerprinting everything played, including HDMI inputs, for an ad company",
+     "u": "https://x.com/sysxplore/status/2127666532994134483",
+     "d": "x.com",
+     "x": "https://x.com/sysxplore/status/2127666532994134483",
+     "h": "sysxplore"
+    },
+    {
+     "t": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2127733753128550690",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "'The Death of TTPs': talk on fully autonomous AI cyberattacks seen in the wild",
+     "u": "https://x.com/cyb3rops/status/2127909417651949646",
+     "d": "x.com",
+     "x": "https://x.com/cyb3rops/status/2127909417651949646",
+     "h": "cyb3rops"
+    },
+    {
+     "t": "Windows Schannel CVE-2026-85818: pre-auth TLS 1.3 race let one connection take another's certificate identity",
+     "u": "https://mad31k.com/posts/2026/11/cve-2026-85818/",
+     "d": "mad31k.com",
+     "x": "https://x.com/i/status/2127434345602486706",
+     "h": "i"
+    },
+    {
+     "t": "USB2Shell (CVE-2026-98232): a malicious USB stick can get root on unpatched Linux",
+     "u": "https://cybersecuritynews.com/new-usb2shell-attack/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2127758922702377412",
+     "h": "The_Cyber_News"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Anderson Street Surf Report, Surf Forecast and Surf Cam",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2VHVHBYc0JiNTFJVzFYMnpFa2N4dWxaVTF2SUYzeGNfRHREWTlZb0VSTkZ1cmQyRGp2VHRfSHB0bkJZLXU1M2I5VUdOOGhjc0t4dFlOOTcxR3N1Z3hiYno1RDlCdW9Yb05IVzhQY0swaWhJRkdnVVRNZVNINk80NXpjMA?oc=5",
+     "d": "surfline.com"
+    },
+    {
+     "t": "RHOC's Kelly Dodd takes her career in a surprising new direction with husband Rick Leventhal",
+     "u": "https://www.chattr.com.au/us-tv-news-recaps-spoilers/rhoc-kelly-dodd-rick-leventhal-real-estate-career/",
+     "d": "chattr.com.au"
+    },
+    {
+     "t": "Huntington Beach Girls Varsity Water Polo vs. Mt. Carmel",
+     "u": "https://www.maxpreps.com/ca/water-polo/girls/game/huntington-beach-vs-mt-carmel-san-diego/12-4-2026/?c=bafb602c-b2ef-4329-861e-c7b9a6e8be48",
+     "d": "maxpreps.com"
+    }
+   ]
+  }
+ ]
+}
