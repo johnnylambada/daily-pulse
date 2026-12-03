@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-03_0459",
+ "stamp": "2026-12-03 04:59",
+ "date": "2026-12-03",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Cloudflare's CEO says \"we were briefed on something\" and it's a big deal, while analysts note the official line is no immediate threat",
+     "u": "https://x.com/eastdakota/status/2128329678633287903",
+     "d": "x.com",
+     "x": "https://x.com/eastdakota/status/2128329678633287903",
+     "h": "eastdakota"
+    },
+    {
+     "t": "Big Tech and U.S. cyber agencies urge an immediate move to post-quantum encryption after AI labs disclose crypto weaknesses",
+     "u": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+     "d": "cisa.gov",
+     "x": "https://x.com/OpenAI/status/2128337212819357795",
+     "h": "OpenAI"
+    },
+    {
+     "t": "OpenAI reverses its cutoff: a new OpenAI\u2013SpaceX agreement keeps GPT-6 models in Grok Build",
+     "u": "https://x.com/build/status/2128274521883054094",
+     "d": "x.com",
+     "x": "https://x.com/build/status/2128274521883054094",
+     "h": "build"
+    },
+    {
+     "t": "Anthropic brings Claude on premises through AWS AI Factories",
+     "u": "https://x.com/claudeai/status/2128280613883162826",
+     "d": "x.com",
+     "x": "https://x.com/claudeai/status/2128280613883162826",
+     "h": "claudeai"
+    },
+    {
+     "t": "Google launches Gemini 4 Live and Gemini 4 Live Translate native audio models",
+     "u": "https://x.com/sundarpichai/status/2128176058906399018",
+     "d": "x.com",
+     "x": "https://x.com/sundarpichai/status/2128176058906399018",
+     "h": "sundarpichai"
+    },
+    {
+     "t": "Tesla to deliver the first personal-use Cybercabs later this month",
+     "u": "https://x.com/SawyerMerritt/status/2128146788813062267",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2128146788813062267",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Tesla Robotaxi passes 10 million autonomous miles, as shareholder voting closes tonight",
+     "u": "https://www.tesla.com/robotaxi",
+     "d": "tesla.com",
+     "x": "https://x.com/robotaxi/status/2128215858518671511",
+     "h": "robotaxi"
+    },
+    {
+     "t": "OpenAI models and Anthropic's Claude can now run inside customers' own data centers via AWS AI Factories",
+     "u": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+     "d": "claude.com",
+     "x": "https://x.com/OpenAI/status/2128193948124619259",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Tesla starts rolling out FSD V15.0.2, and Musk says Robotaxi highway operations are \"coming soon\"",
+     "u": "https://x.com/SawyerMerritt/status/2128320571155128576",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2128320571155128576",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Google makes Tasks in Gemini free in 190 countries and territories",
+     "u": "https://x.com/GeminiApp/status/2128202754875441383",
+     "d": "x.com",
+     "x": "https://x.com/GeminiApp/status/2128202754875441383",
+     "h": "GeminiApp"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Russian diesel tankers blocked from entering New Jersey port",
+     "u": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Huang's testimony contrasts with past remarks on China and chips",
+     "u": "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "U.S. Manufacturing Shows Signs of a Rebound Thanks to the A.I. Build-Out",
+     "u": "https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Longtime NPR host Diane Rehm plans medically assisted death",
+     "u": "https://www.cbsnews.com/news/diane-rehm-plans-medically-assisted-death-cancer-diagnosis/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
+     "u": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Why Washington Is Split Over Selling A.I. Chips to China",
+     "u": "https://www.nytimes.com/video/us/100000011318935/why-washington-is-split-over-selling-ai-chips-to-china.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Nvidia Scandal Prompts Focus on How Best to Counter China on A.I.",
+     "u": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "\u2018We Feel Betrayed\u2019: Native Americans See Permitting Bill as an Affront",
+     "u": "https://www.nytimes.com/2026/12/03/us/politics/native-americans-permitting-reform-law.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "After a Mass Shooting, Donations Poured In. Who Deserved the Money?",
+     "u": "https://www.nytimes.com/2026/12/03/us/lewiston-maine-mass-shooting-donation-disputes.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+     "u": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+     "d": "npr.org"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Jack Smith is writing a book about his Trump cases",
+     "u": "https://www.washingtonpost.com/national-security/2026/12/02/jack-smith-write-book-about-prosecuting-trump/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2128270506084164015",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Update: Huang to tell senators Nvidia didn't knowingly sell to chip diverters",
+     "u": "https://www.cnn.com/2026/12/02/politics/nvidia-tim-teter-testimony-congress?Date=20261203&Profile=CNN&utm_content=1796262696&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2128315812721168741",
+     "h": "CNN"
+    },
+    {
+     "t": "Update: Senate unanimously passes second Epstein files bill, sending it to Trump",
+     "u": "https://www.cnn.com/2026/12/02/politics/senate-epstein-files-bill-trump?Date=20261202&Profile=CNN&utm_content=1796231467&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2128175139950821481",
+     "h": "CNN"
+    },
+    {
+     "t": "El Salvador puts hundreds of alleged gang members on mass trial",
+     "u": "https://x.com/CBSNews/status/2128267928646599149",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2128267928646599149",
+     "h": "CBSNews"
+    },
+    {
+     "t": "The lists turned negative again as Rep. Mast said Nvidia's lawyer contradicted Huang, Lutnick headed into a closed-door Senate session and Washington awaited th",
+     "u": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html?taid=6b10af862edcab00010d2554&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+     "d": "cnbc.com",
+     "x": "https://x.com/CNBC/status/2128276452411846700",
+     "h": "CNBC"
+    },
+    {
+     "t": "Australian soldier David Anthony Hore awarded the Victoria Cross",
+     "u": "https://www.abc.net.au/news/2026-12-03/david-anthony-hore-awarded-victoria-cross/107455124?utm_source=twitter&utm_medium=social&utm_campaign=tw_abc_news",
+     "d": "abc.net.au",
+     "x": "https://x.com/abcnews/status/2128261405837304156",
+     "h": "abcnews"
+    },
+    {
+     "t": "Wells Fargo hit by banking outage",
+     "u": "https://www.dailymail.com/sciencetech/article-16339919/wells-fargo-banking-outage.html?ito=social-twitter_dailymailus",
+     "d": "dailymail.com",
+     "x": "https://x.com/Daily_MailUS/status/2128177574052270293",
+     "h": "Daily_MailUS"
+    },
+    {
+     "t": "Update: Appeals court clears the way for Fort Hood shooter Nidal Hasan's firing-squad execution",
+     "u": "https://www.cnn.com/2026/12/01/us/fort-hood-nidal-hasan-execution-stay?Date=20261202&Profile=CNN&utm_content=1796251972&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CBSNews/status/2128270593942298723",
+     "h": "CBSNews"
+    },
+    {
+     "t": "41 elephants found dead in Botswana from apparent lack of water",
+     "u": "https://www.cbsnews.com/news/elephants-found-dead-botswana-water/?ftag=CNM-00-10aab7e&linkId=1049250070",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2128220336273395925",
+     "h": "CBSNews"
+    },
+    {
+     "t": "U.S. records first death of a baby born with measles since the West Texas outbreaks began",
+     "u": "https://www.nbcnews.com/health/health-news/wisconsin-congenital-measles-baby-death-pregnant-mother-rcna612255?cid=sm_npd_nn_tw_ma&taid=6b1057f962053c00016cb1b0&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "nbcnews.com",
+     "x": "https://x.com/NBCNews/status/2128182445400903759",
+     "h": "NBCNews"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly back a fast move to post-quantum cryptography",
+     "u": "https://x.com/AnthropicAI/status/2128328091781226844",
+     "d": "x.com",
+     "x": "https://x.com/AnthropicAI/status/2128328091781226844",
+     "h": "AnthropicAI"
+    },
+    {
+     "t": "Fish Audio launches S3 Pro text-to-speech and Transcribe Stream 2",
+     "u": "https://x.com/FishAudio/status/2128174502060409062",
+     "d": "x.com",
+     "x": "https://x.com/FishAudio/status/2128174502060409062",
+     "h": "FishAudio"
+    },
+    {
+     "t": "Subquadratic launches SubQ Savant with a 4M-token context at $0.10/$0.50 per million tokens",
+     "u": "https://x.com/alex_whedon/status/2128158992551587996",
+     "d": "x.com",
+     "x": "https://x.com/alex_whedon/status/2128158992551587996",
+     "h": "alex_whedon"
+    },
+    {
+     "t": "Nature Machine Intelligence paper finds LLM agents left alone drift into \"semantic collapse\"",
+     "u": "https://x.com/i/status/2128185830896177514",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2128185830896177514",
+     "h": "i"
+    },
+    {
+     "t": "Inworld passes 1 trillion tokens a day a month after launching Inworld Inference",
+     "u": "https://x.com/inworld/status/2128188143702622544",
+     "d": "x.com",
+     "x": "https://x.com/inworld/status/2128188143702622544",
+     "h": "inworld"
+    },
+    {
+     "t": "Dwarkesh Patel: Anthropic and OpenAI should publicly deploy any model before using it for recursive self-improvement",
+     "u": "https://x.com/dwarkesh_sp/status/2128219050711134683",
+     "d": "x.com",
+     "x": "https://x.com/dwarkesh_sp/status/2128219050711134683",
+     "h": "dwarkesh_sp"
+    },
+    {
+     "t": "HeyGen launches Avatar 6 Fast Mode",
+     "u": "https://app.heygen.com/avatar-video/new",
+     "d": "app.heygen.com",
+     "x": "https://x.com/HeyGen/status/2128182910465261590",
+     "h": "HeyGen"
+    },
+    {
+     "t": "Balaji Srinivasan flags an NSA advisory on AI cryptography breakthroughs and urges a post-quantum move",
+     "u": "https://x.com/balajis/status/2128168902454919501",
+     "d": "x.com",
+     "x": "https://x.com/balajis/status/2128168902454919501",
+     "h": "balajis"
+    },
+    {
+     "t": "Google introduces Gemini 4 Live and Gemini 4 Live Translate native audio models",
+     "u": "https://x.com/GoogleAI/status/2128176360392663172",
+     "d": "x.com",
+     "x": "https://x.com/GoogleAI/status/2128176360392663172",
+     "h": "GoogleAI"
+    },
+    {
+     "t": "Google Colab builds in the Antigravity CLI with Gemini 4",
+     "u": "https://medium.com/google-colab/antigravity-cli-now-works-in-google-colab-f72fc4d45d52",
+     "d": "medium.com",
+     "x": "https://x.com/GoogleColab/status/2128260627051553129",
+     "h": "GoogleColab"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Wonder launches as \"the Substack for filmmaking\"",
+     "u": "https://x.com/WonderStudiosX/status/2128157252582355238",
+     "d": "x.com",
+     "x": "https://x.com/WonderStudiosX/status/2128157252582355238",
+     "h": "WonderStudiosX"
+    },
+    {
+     "t": "Gestalt debuts as a design model that directs coding models",
+     "u": "https://x.com/bnj/status/2128237377483350340",
+     "d": "x.com",
+     "x": "https://x.com/bnj/status/2128237377483350340",
+     "h": "bnj"
+    },
+    {
+     "t": "AgentRun Cloud launches an open agent platform with $1M in partner credits",
+     "u": "https://x.com/_aj/status/2128189133357007234",
+     "d": "x.com",
+     "x": "https://x.com/_aj/status/2128189133357007234",
+     "h": "_aj"
+    },
+    {
+     "t": "@liadyosef and @assaf_elovic raise $75M from Sequoia, Index and Bessemer for the agentic web",
+     "u": "https://x.com/liadyosef/status/2128125470751195478",
+     "d": "x.com",
+     "x": "https://x.com/liadyosef/status/2128125470751195478",
+     "h": "liadyosef"
+    },
+    {
+     "t": "Arga Labs launches Pantheon for training self-improving agents",
+     "u": "https://x.com/PhillipLii/status/2128172541168742607",
+     "d": "x.com",
+     "x": "https://x.com/PhillipLii/status/2128172541168742607",
+     "h": "PhillipLii"
+    },
+    {
+     "t": "Mitchell Hashimoto's Rex passes 100,000 daily active testers",
+     "u": "https://x.com/mitchellh/status/2128264539456278960",
+     "d": "x.com",
+     "x": "https://x.com/mitchellh/status/2128264539456278960",
+     "h": "mitchellh"
+    },
+    {
+     "t": "Mixed, new: SpaceX opens Grok Build to OpenAI models, but not in the base plan",
+     "u": "https://x.com/shaunmmaguire/status/2128303366166168040",
+     "d": "x.com",
+     "x": "https://x.com/shaunmmaguire/status/2128303366166168040",
+     "h": "shaunmmaguire"
+    },
+    {
+     "t": "Bullish, new: Igor Babuschkin's River AI argues companies should own their models",
+     "u": "https://x.com/ycombinator/status/2128185788890591552",
+     "d": "x.com",
+     "x": "https://x.com/ycombinator/status/2128185788890591552",
+     "h": "ycombinator"
+    },
+    {
+     "t": "Gateway X's founder raises a $50M fund for \"in-between founders\"",
+     "u": "https://x.com/i/status/2128137004990767304",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2128137004990767304",
+     "h": "i"
+    },
+    {
+     "t": "Bullish, new: Salesforce posts its best Q3 ever",
+     "u": "https://x.com/Benioff/status/2128242835799568512",
+     "d": "x.com",
+     "x": "https://x.com/Benioff/status/2128242835799568512",
+     "h": "Benioff"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Big Tech and the NSA urge an immediate move to post-quantum cryptography",
+     "u": "https://cybersecuritynews.com/nsa-post-quantum-cryptography/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/Cloudflare/status/2128331729010115041",
+     "h": "Cloudflare"
+    },
+    {
+     "t": "Neuralink releases \"This is Neuralink 2026\" video",
+     "u": "https://x.com/neuralink/status/2128202254297497908",
+     "d": "x.com",
+     "x": "https://x.com/neuralink/status/2128202254297497908",
+     "h": "neuralink"
+    },
+    {
+     "t": "Musk: Tesla robotaxis will soon run on highways",
+     "u": "https://x.com/elonmusk/status/2128358917470318873",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2128358917470318873",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Discovery Loop raises a $1.2 billion seed round",
+     "u": "https://x.com/JeffDean/status/2128148742809497633",
+     "d": "x.com",
+     "x": "https://x.com/JeffDean/status/2128148742809497633",
+     "h": "JeffDean"
+    },
+    {
+     "t": "Rockstar's Rob Nelson: GTA VI once had three protagonists",
+     "u": "https://www.slantmagazine.com/features/rob-nelson-interview-grand-theft-auto-vi/",
+     "d": "slantmagazine.com",
+     "x": "https://x.com/videotech/status/2128262738577137919",
+     "h": "videotech"
+    },
+    {
+     "t": "Michael Dell: Italy follows the US with 530A-style accounts for children",
+     "u": "https://x.com/MichaelDell/status/2128201538145271998",
+     "d": "x.com",
+     "x": "https://x.com/MichaelDell/status/2128201538145271998",
+     "h": "MichaelDell"
+    },
+    {
+     "t": "Report: Rockstar spent $11M\u2013$16M licensing 800+ songs for GTA 6",
+     "u": "https://x.com/Pirat_Nation/status/2128248342576542133",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2128248342576542133",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Tesla shareholder voting closes tonight",
+     "u": "https://www.votetesla.com/",
+     "d": "votetesla.com",
+     "x": "https://x.com/Tesla/status/2128201139581788231",
+     "h": "Tesla"
+    },
+    {
+     "t": "Patrick Collison: Silicon Valley's big ideologies all look away from today's institutions",
+     "u": "https://x.com/patrickc/status/2128203058144550919",
+     "d": "x.com",
+     "x": "https://x.com/patrickc/status/2128203058144550919",
+     "h": "patrickc"
+    },
+    {
+     "t": "Update: Xbox gets a 4\u20135x faster shader compiler and FSR 4.1.2",
+     "u": "https://x.com/Pirat_Nation/status/2128293388738859227",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2128293388738859227",
+     "h": "Pirat_Nation"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Researchers report $409K in bug bounties with AI agents doing most of the work",
+     "u": "https://x.com/_jensec/status/2128133236719292480",
+     "d": "x.com",
+     "x": "https://x.com/_jensec/status/2128133236719292480",
+     "h": "_jensec"
+    },
+    {
+     "t": "Update: XBOW and Arcanum publish Amazon Ergo hacking benchmarks",
+     "u": "https://x.com/Xbow/status/2128196733796553098",
+     "d": "x.com",
+     "x": "https://x.com/Xbow/status/2128196733796553098",
+     "h": "Xbow"
+    },
+    {
+     "t": "Node.js pre-alert: High-severity fixes for 26.x, 24.x and 22.x coming on or after Dec 9",
+     "u": "https://cybersecuritynews.com/node-js-issues-security-alert/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2128158424273994022",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "OpenSSL 4.1.1 fixes 16 vulnerabilities, including a server-impersonation flaw",
+     "u": "https://cybersecuritynews.com/openssl-4-1-1-addresses-security-flaws/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2128112244957606329",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "Perplexity details how it tracked a malicious autonomous AI agent",
+     "u": "https://x.com/kpolley/status/2128179590644252709",
+     "d": "x.com",
+     "x": "https://x.com/kpolley/status/2128179590644252709",
+     "h": "kpolley"
+    },
+    {
+     "t": "\"DarkSword\" iOS WebKit exploit chain allegedly offered for $5,000",
+     "u": "https://x.com/SlowMist_Team/status/2128322349988774203",
+     "d": "x.com",
+     "x": "https://x.com/SlowMist_Team/status/2128322349988774203",
+     "h": "SlowMist_Team"
+    },
+    {
+     "t": "Google Threat Intelligence reportedly finds an autonomous \"exploit_agent\" turning patches into working exploits",
+     "u": "https://x.com/XBToshi/status/2127997127276028256",
+     "d": "x.com",
+     "x": "https://x.com/XBToshi/status/2127997127276028256",
+     "h": "XBToshi"
+    },
+    {
+     "t": "NSA urges immediate move to post-quantum cryptography; NSA, CISA and ONCD say AI advances pose no immediate widespread threat",
+     "u": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "d": "nsa.gov",
+     "x": "https://x.com/dnvolz/status/2128152203898626343",
+     "h": "dnvolz"
+    },
+    {
+     "t": "Unit 42 testifies to Congress: median data exfiltration now 72 minutes",
+     "u": "https://x.com/PaloAltoNtwks/status/2128247529347162271",
+     "d": "x.com",
+     "x": "https://x.com/PaloAltoNtwks/status/2128247529347162271",
+     "h": "PaloAltoNtwks"
+    },
+    {
+     "t": "BreachForums clone bf.st leaked by a rival forum admin",
+     "u": "https://x.com/akaclandestine/status/2128174757543657546",
+     "d": "x.com",
+     "x": "https://x.com/akaclandestine/status/2128174757543657546",
+     "h": "akaclandestine"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Gianni Porfilio, Huntington Beach , Wide Receiver",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iOEpCRjdlVC1oemFiMXpueXBiX042eUxWOEFCYlNLY3RGQTZ0UWVINC14b05GMlpTY2pXMXlYU3lES0ZUb2RxVW1nOGdoSFFYS212Zjl0LWh0ekZpZmlTS2tMZnQ?oc=5",
+     "d": "247sports.com"
+    },
+    {
+     "t": "Jimmel Champion, Huntington Beach , Safety",
+     "u": "https://247sports.com/player/jimmel-champion-46158789/",
+     "d": "247sports.com"
+    },
+    {
+     "t": "Twining becomes 89th mayor of Huntington Beach, Dem ends 2-year drought",
+     "u": "https://www.latimes.com/socal/daily-pilot/news/story/2026-12-02/butch-twining-becomes-89th-mayor-of-surf-city-dem-ends-2-year-drought",
+     "d": "latimes.com"
+    }
+   ]
+  }
+ ]
+}
