@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-05_0457",
+ "stamp": "2026-12-05 04:57",
+ "date": "2026-12-05",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Elon Musk: \"no immediate risk\" to bank accounts or crypto from AI-driven cryptography vulnerabilities",
+     "u": "https://x.com/elonmusk/status/2128796425622552680",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2128796425622552680",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: Anthropic publishes its pretraining loss trend; readers spot stronger unreleased internal models",
+     "u": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "d": "anthropic.com",
+     "x": "https://x.com/AnthropicAI/status/2128932614069444731",
+     "h": "AnthropicAI"
+    },
+    {
+     "t": "Grok Bot's iOS app connects to Apple Health, and an official Eight Sleep connector goes live",
+     "u": "https://grok.com/marketplace/plugins/cursor/eight-sleep",
+     "d": "grok.com",
+     "x": "https://x.com/bot/status/2128962106926243931",
+     "h": "bot"
+    },
+    {
+     "t": "Anthropic: most Claude models released this year were trained with under 1e26 FLOPs",
+     "u": "https://x.com/i/status/2128885908955160845",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2128885908955160845",
+     "h": "i"
+    },
+    {
+     "t": "Bitcoin's quantum response: Pieter Wuille goes full time on an upgrade as Aptos merges post-quantum signatures",
+     "u": "https://x.com/pete_rizzo_/status/2129077052280095206",
+     "d": "x.com",
+     "x": "https://x.com/pete_rizzo_/status/2129077052280095206",
+     "h": "pete_rizzo_"
+    },
+    {
+     "t": "Update: OpenAI's Dan Roberts says \"we do not have this result,\" deflating the P = BQP rumor blamed for part of the panic",
+     "u": "https://x.com/willdepue/status/2128985750041670117",
+     "d": "x.com",
+     "x": "https://x.com/willdepue/status/2128985750041670117",
+     "h": "willdepue"
+    },
+    {
+     "t": "Update: Anthropic's compute disclosure: only 26% of its 2026 compute went to paying customers, and OpenAI answers with more perplexity numbers",
+     "u": "https://x.com/Austen/status/2128968433761145024",
+     "d": "x.com",
+     "x": "https://x.com/Austen/status/2128968433761145024",
+     "h": "Austen"
+    },
+    {
+     "t": "OpenAI's always-on Dots report math discoveries on their own (self-reported)",
+     "u": "https://echo.ls/dots-cwc/",
+     "d": "echo.ls",
+     "x": "https://x.com/gdb/status/2129079697212629083",
+     "h": "gdb"
+    },
+    {
+     "t": "Bill Gates writes to Congress on AI and national security",
+     "u": "https://x.com/BillGates/status/2128987080361640341",
+     "d": "x.com",
+     "x": "https://x.com/BillGates/status/2128987080361640341",
+     "h": "BillGates"
+    },
+    {
+     "t": "Hegseth reportedly holding up air defense systems promised to Ukraine",
+     "u": "https://www.nbcnews.com/politics/national-security/hegseth-delays-sending-critical-weaponry-ukraine-sources-say-rcna612505?cid=sm_npd_nn_tw_ma&taid=6b132529e32d330001cc3892&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "nbcnews.com",
+     "x": "https://x.com/NBCNews/status/2128952522043728003",
+     "h": "NBCNews"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "What to do with a 30-foot sinkhole? A Massachusetts town made it a tourist attraction",
+     "u": "https://www.npr.org/2026/12/05/nx-s1-6065797/what-to-do-with-a-30-foot-sinkhole-a-massachusetts-town-made-it-a-tourist-attraction",
+     "d": "npr.org"
+    },
+    {
+     "t": "Trump visits chipmaking site after Jensen Huang faces bipartisan scrutiny",
+     "u": "https://www.npr.org/2026/12/05/nx-s1-6063910/trump-visits-chipmaking-site-after-jensen-huang-faces-bipartisan-scrutiny",
+     "d": "npr.org"
+    },
+    {
+     "t": "Florida Commissioner George Kraus on how property tax cuts impact local budgets",
+     "u": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kraus-on-how-property-tax-cuts-impact-local-budgets",
+     "d": "npr.org"
+    },
+    {
+     "t": "Parkland survivor Jaclyn Corin on the weapons ban case before the Supreme Court",
+     "u": "https://www.npr.org/2026/12/05/nx-s1-6063636/parkland-survivor-jaclyn-corin-on-the-weapons-ban-case-before-the-supreme-court",
+     "d": "npr.org"
+    },
+    {
+     "t": "Want to cut your own Christmas tree? Brothers Will and Jim Pattiz help you do it",
+     "u": "https://www.npr.org/2026/12/05/nx-s1-6062433/want-to-cut-your-own-christmas-tree-brothers-will-and-jim-pattiz-help-you-do-it",
+     "d": "npr.org"
+    },
+    {
+     "t": "Fort Hood gunman to be executed by firing squad today",
+     "u": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
+     "u": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "News Quiz for Dec. 5, 2026",
+     "u": "https://www.wsj.com/us-news/news-quiz-for-dec-5-2026-59fd50c0?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "A University Cut Ties With Greek Life. The Frats Went Rogue.",
+     "u": "https://www.wsj.com/us-news/education/greek-life-zombie-frats-af797f2b?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+     "u": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Brooklyn chef dies after subway attack; three teens arrested",
+     "u": "https://www.cnn.com/2026/12/04/us/new-york-chef-dies-after-subway-attack?Date=20261205&Profile=CNN&utm_content=1796436269&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2129034197155168268",
+     "h": "CNN"
+    },
+    {
+     "t": "Update: Supreme Court clears the Fort Hood shooter's firing squad execution for Saturday",
+     "u": "https://www.cnn.com/2026/12/04/politics/supreme-court-fort-hood-hasan?Date=20261204&Profile=CNN&utm_content=1796413457&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2128938484333175019",
+     "h": "CNN"
+    },
+    {
+     "t": "US F-16 goes down near the Strait of Hormuz; pilot rescued",
+     "u": "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued?Date=20261204&Profile=CNN&utm_content=1796426079&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2128991798718509216",
+     "h": "CNN"
+    },
+    {
+     "t": "Update: Over 20,000 tents flooded or damaged as heavy rain hits Gaza",
+     "u": "https://www.bbc.co.uk/programmes/p0pmwzsh",
+     "d": "bbc.co.uk",
+     "x": "https://x.com/bbcworldservice/status/2128905193723162667",
+     "h": "bbcworldservice"
+    },
+    {
+     "t": "Trump names UN Ambassador Mike Waltz as White House press secretary",
+     "u": "https://www.cnn.com/2026/12/04/politics/mike-waltz-press-secretary-trump?Date=20261205&Profile=CNN&utm_content=1796446128&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2129075527390564637",
+     "h": "CNN"
+    },
+    {
+     "t": "Blacklisted Chinese AI firm appears to train on Nvidia chips",
+     "u": "https://www.cnn.com/2026/12/04/politics/nvidia-chips-blacklisted-chinese-ai-firm?Date=20261205&Profile=CNN&utm_content=1796434228&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2129025693954486585",
+     "h": "CNN"
+    },
+    {
+     "t": "Victoria's formal apology to Indigenous communities vanishes from the Premier's website",
+     "u": "https://www.news24.com.au/politics/australian-politics/oops-jacinta-allans-indigenous-apology-disappears-from-victorian-premier-jess-wilsons-website/news-story/12455417cbe7de68981d9178520d8740",
+     "d": "news24.com.au",
+     "x": "https://x.com/News24Aust/status/2129074070314733872",
+     "h": "News24Aust"
+    },
+    {
+     "t": "Mexico authorizes Starlink satellite-to-phone trials in 15 states",
+     "u": "https://x.com/cb_doge/status/2129091317435379764",
+     "d": "x.com",
+     "x": "https://x.com/cb_doge/status/2129091317435379764",
+     "h": "cb_doge"
+    },
+    {
+     "t": "ICE agent shoots a man at a San Antonio shopping center",
+     "u": "https://www.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas?Date=20261204&Profile=CNN&utm_content=1796427444&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2128997414690246874",
+     "h": "CNN"
+    },
+    {
+     "t": "WHO cancer agency says smoking cannabis is probably carcinogenic",
+     "u": "https://www.nbcnews.com/health/health-news/smoking-cannabis-probably-causes-cancer-world-health-organization-rcna612835?cid=sm_npd_nn_tw_ma&taid=6b1366c8fd21570001a5f41f&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "nbcnews.com",
+     "x": "https://x.com/NBCNews/status/2129022982118879575",
+     "h": "NBCNews"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Gemini 4 Neon crosses 100 trillion API tokens in two weeks",
+     "u": "https://x.com/sundarpichai/status/2129009868380279120",
+     "d": "x.com",
+     "x": "https://x.com/sundarpichai/status/2129009868380279120",
+     "h": "sundarpichai"
+    },
+    {
+     "t": "Grok Bot can now make calls from your own phone number",
+     "u": "https://x.com/bot/status/2128928386970255681",
+     "d": "x.com",
+     "x": "https://x.com/bot/status/2128928386970255681",
+     "h": "bot"
+    },
+    {
+     "t": "Grok Build ships a post-quantum migration Project, with $1,000 in credits",
+     "u": "https://x.com/build/status/2129007832523792545",
+     "d": "x.com",
+     "x": "https://x.com/build/status/2129007832523792545",
+     "h": "build"
+    },
+    {
+     "t": "Google adds instant Gemini API quota upgrades and better caching",
+     "u": "https://x.com/OfficialLoganK/status/2128985771411673205",
+     "d": "x.com",
+     "x": "https://x.com/OfficialLoganK/status/2128985771411673205",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "Claude Code desktop app gets a batch of improvements, including CLAUDE.md drafting",
+     "u": "https://x.com/ClaudeDevs/status/2128934718662172914",
+     "d": "x.com",
+     "x": "https://x.com/ClaudeDevs/status/2128934718662172914",
+     "h": "ClaudeDevs"
+    },
+    {
+     "t": "OpenAI says an internal model disproved the smooth 4D Poincar\u00e9 conjecture",
+     "u": "https://x.com/askalphaxiv/status/2129022270459035832",
+     "d": "x.com",
+     "x": "https://x.com/askalphaxiv/status/2129022270459035832",
+     "h": "askalphaxiv"
+    },
+    {
+     "t": "Make Me a Million-Bench gives AI agents $15K of real money to build businesses",
+     "u": "https://x.com/andonlabs/status/2129017340528660765",
+     "d": "x.com",
+     "x": "https://x.com/andonlabs/status/2129017340528660765",
+     "h": "andonlabs"
+    },
+    {
+     "t": "Gavin Baker argues the new, stricter GPU export policy risks handing China the AI race",
+     "u": "https://x.com/GavinSBaker/status/2128937271537861069",
+     "d": "x.com",
+     "x": "https://x.com/GavinSBaker/status/2128937271537861069",
+     "h": "GavinSBaker"
+    },
+    {
+     "t": "xAI launches Grok for Builders program for developers and open-source maintainers",
+     "u": "https://grok.com/builders",
+     "d": "grok.com",
+     "x": "https://x.com/ericzakariasson/status/2128904992685973913",
+     "h": "ericzakariasson"
+    },
+    {
+     "t": "Grok Bot can now place calls from your own phone number and adds an Apple Health connector",
+     "u": "https://x.com/mattyp/status/2128934711137608160",
+     "d": "x.com",
+     "x": "https://x.com/mattyp/status/2128934711137608160",
+     "h": "mattyp"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "OKX pledges $10M+ to an industry post-quantum crypto fund",
+     "u": "https://x.com/star_okx/status/2129049239540146647",
+     "d": "x.com",
+     "x": "https://x.com/star_okx/status/2129049239540146647",
+     "h": "star_okx"
+    },
+    {
+     "t": "Update: Quantum-break fears ease as Bitcoin targets a post-quantum upgrade by end of January",
+     "u": "https://x.com/adam3us/status/2128998131996221883",
+     "d": "x.com",
+     "x": "https://x.com/adam3us/status/2128998131996221883",
+     "h": "adam3us"
+    },
+    {
+     "t": "Joshua Browder closes a $100M solo-GP Fund V in under a week",
+     "u": "https://x.com/joshuabrowder/status/2128893291718705234",
+     "d": "x.com",
+     "x": "https://x.com/joshuabrowder/status/2128893291718705234",
+     "h": "joshuabrowder"
+    },
+    {
+     "t": "Aside raises a $6M seed from Y Combinator and star operator angels",
+     "u": "https://x.com/hyojun_at/status/2129023065740939336",
+     "d": "x.com",
+     "x": "https://x.com/hyojun_at/status/2129023065740939336",
+     "h": "hyojun_at"
+    },
+    {
+     "t": "Zero to $80M run rate in 7 months with 3 founders and a fleet of agents",
+     "u": "https://x.com/garrytan/status/2128996104624832709",
+     "d": "x.com",
+     "x": "https://x.com/garrytan/status/2128996104624832709",
+     "h": "garrytan"
+    },
+    {
+     "t": "Hubble Network: a 25-cent Bluetooth chip to satellites, now a $1.6B company",
+     "u": "https://x.com/ycombinator/status/2128866937983697321",
+     "d": "x.com",
+     "x": "https://x.com/ycombinator/status/2128866937983697321",
+     "h": "ycombinator"
+    },
+    {
+     "t": "Update: Aside 2.0 is out",
+     "u": "https://Aside.com",
+     "d": "aside.com",
+     "x": "https://x.com/rauchg/status/2129077574764732546",
+     "h": "rauchg"
+    },
+    {
+     "t": "Spero TTS launches with open weights and tops a voice-realism leaderboard",
+     "u": "https://x.com/ozgul_oncel/status/2128912224131465340",
+     "d": "x.com",
+     "x": "https://x.com/ozgul_oncel/status/2128912224131465340",
+     "h": "ozgul_oncel"
+    },
+    {
+     "t": "Update: Crypto networks set post-quantum dates",
+     "u": "https://x.com/matthuang/status/2128852938432897231",
+     "d": "x.com",
+     "x": "https://x.com/matthuang/status/2128852938432897231",
+     "h": "matthuang"
+    },
+    {
+     "t": "YC request for startups: an AI-native transfer agent to replace Computershare",
+     "u": "https://x.com/snowmaker/status/2129047224751673447",
+     "d": "x.com",
+     "x": "https://x.com/snowmaker/status/2129047224751673447",
+     "h": "snowmaker"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "SpaceX tests the Starship deorbit burn",
+     "u": "https://x.com/elonmusk/status/2129054886444621999",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2129054886444621999",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: TSMC Arizona to make 100M+ Apple chips this year; AMD and Qualcomm add details",
+     "u": "https://x.com/tim_cook/status/2128956706797576596",
+     "d": "x.com",
+     "x": "https://x.com/tim_cook/status/2128956706797576596",
+     "h": "tim_cook"
+    },
+    {
+     "t": "Bill Gates outlines AI actions; critics call out the irony",
+     "u": "https://x.com/BillGates/status/2128895396479185391",
+     "d": "x.com",
+     "x": "https://x.com/BillGates/status/2128895396479185391",
+     "h": "BillGates"
+    },
+    {
+     "t": "Trump Media gets a margin call on its $200M bitcoin-backed loan",
+     "u": "https://www.blockchain.com/",
+     "d": "blockchain.com",
+     "x": "https://x.com/TreeNewsFeed/status/2128993974660526372",
+     "h": "TreeNewsFeed"
+    },
+    {
+     "t": "Update: Twitch's new CEO donated over $160,000 to MAGA-aligned politicians",
+     "u": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+     "d": "pcgamer.com",
+     "x": "https://x.com/pcgamer/status/2128998035313291386",
+     "h": "pcgamer"
+    },
+    {
+     "t": "HiAnime's mastermind sentenced to 10 years in Vietnam",
+     "u": "https://x.com/Pirat_Nation/status/2128961782714699841",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2128961782714699841",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Update: OpenAI denies the P=BQP rumor as Bitcoin plunges to about $41,700",
+     "u": "https://x.com/markchen90/status/2129032404861907422",
+     "d": "x.com",
+     "x": "https://x.com/markchen90/status/2129032404861907422",
+     "h": "markchen90"
+    },
+    {
+     "t": "Community mod speeds up RTX 20 and 30 cards by up to 15%",
+     "u": "https://x.com/Pirat_Nation/status/2129034270635401723",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2129034270635401723",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "GDC survey: 34% of game developers were laid off in the past two years",
+     "u": "https://x.com/Pirat_Nation/status/2128957520668504125",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2128957520668504125",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "@cameron: Bitcoin's curve is not the one people fear is broken",
+     "u": "https://x.com/cameron/status/2129040311318134937",
+     "d": "x.com",
+     "x": "https://x.com/cameron/status/2129040311318134937",
+     "h": "cameron"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Wireshark 5.0 can record which app sent or received every packet",
+     "u": "https://x.com/i/status/2128356872600072662",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2128356872600072662",
+     "h": "i"
+    },
+    {
+     "t": "G.Skill's official website is serving malware-laced software installers",
+     "u": "https://x.com/BleepinComputer/status/2128972478626267395",
+     "d": "x.com",
+     "x": "https://x.com/BleepinComputer/status/2128972478626267395",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "Pipedream hacked: Perplexity found the ongoing intrusion, disabled hundreds of connectors and urges rotating static API keys",
+     "u": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+     "d": "status.perplexity.com",
+     "x": "https://x.com/i/status/2128922376792670640",
+     "h": "i"
+    },
+    {
+     "t": "China-linked hackers using the AI hacking tool Artex are believed to be behind intrusions into networks used by the CIA, FBI and USDA",
+     "u": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
+     "d": "nytimes.com",
+     "x": "https://x.com/dnvolz/status/2128949333886423385",
+     "h": "dnvolz"
+    },
+    {
+     "t": "Update: Secure-coding guidance shifts to \"remove P-256 now\" after the NSA advisory, and Chrome quietly moved config signing to hybrid post-quantum",
+     "u": "https://chromium-review.googlesource.com/c/chromium/src/+/8845209",
+     "d": "chromium-review.googlesource.com",
+     "x": "https://x.com/manicode/status/2129070700103336069",
+     "h": "manicode"
+    },
+    {
+     "t": "Ransomware claims: Everest names Toyota Motor Manufacturing Indonesia and a US insurer; Qilin and doommageddon add victims",
+     "u": "https://toyota.co.id",
+     "d": "toyota.co.id",
+     "x": "https://x.com/FalconFeedsio/status/2128852811203191013",
+     "h": "FalconFeedsio"
+    },
+    {
+     "t": "CISA adds Ping Identity PingIDM and Microsoft Azure API Management flaws to its Known Exploited Vulnerabilities catalog",
+     "u": "https://go.dhs.gov/Z3Q",
+     "d": "go.dhs.gov",
+     "x": "https://x.com/CISACyber/status/2128943811678134521",
+     "h": "CISACyber"
+    },
+    {
+     "t": "Update: Amazon, Anthropic, Apple, Google, Meta, Microsoft and OpenAI back the call to speed up encryption upgrades; FBI says AI compresses the PQC timeline",
+     "u": "https://www.techtarget.com/news/tech-giants-urge-encryption-upgrades-after-nsa-warning/876396/?utm_campaign=ttgtcorporate&utm_content=1796408461&utm_medium=social&utm_source=twitter",
+     "d": "techtarget.com",
+     "x": "https://x.com/TechTargetNews/status/2128917507528372485",
+     "h": "TechTargetNews"
+    },
+    {
+     "t": "Unit 42 details PPLhost, a proof of concept for two new Windows Protected Process Light bypass techniques",
+     "u": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/?utm_campaign=u42+research_bypass-windows-pplhost&utm_source=twitter&utm_medium=social&utm_content=1796224665",
+     "d": "unit42.paloaltonetworks.com",
+     "x": "https://x.com/Unit42_Intel/status/2129002853117157460",
+     "h": "Unit42_Intel"
+    },
+    {
+     "t": "XBOW benchmark: GPT-6.1 Sol, Claude Opus 5.5 and Ergo 1.0 differ sharply on cost per web exploit found",
+     "u": "https://x.com/Xbow/status/2128874004060819642",
+     "d": "x.com",
+     "x": "https://x.com/Xbow/status/2128874004060819642",
+     "h": "Xbow"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Huntington Beach Boys Varsity Soccer @ Fountain Valley",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU0F5SFY4SGdBUXBpNUk3YUFBcFNlX1BhbkVFT1NMb1JncDhHVVI0MUdzM19lWkxYRlQxWDZERXlmN0EtMnNhRDNxSTcwWXhOaU9UNmhzNTNaQlRTOHcwUGhTYVluVnJLdTUzVXJYXzYzVDBkY3BpdElOaTVVLWpaX1ItOXBZM2dlUjAyalBFYV9xeWpDYkZPVk56eERuQ2MxaUtPTl9SQXhjQ1RWaHJSejRBY2ZYUW1wck5ka2hJQVBZaFBw?oc=5",
+     "d": "maxpreps.com"
+    },
+    {
+     "t": "Chino vs HBHS - Girls Sophomore Soccer 12/15/2026 | Watch Live & On Demand",
+     "u": "https://www.nfhsnetwork.com/events/chino-high-school-chino-ca/gam28c6ff9f67",
+     "d": "nfhsnetwork.com"
+    },
+    {
+     "t": "17th Street Surf Report, Surf Forecast and Surf Cams",
+     "u": "https://www.surfline.com/surf-report/17th-street/6a343b943b65a9831aa6aab8",
+     "d": "surfline.com"
+    }
+   ]
+  }
+ ]
+}
