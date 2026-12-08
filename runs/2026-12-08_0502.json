@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-08_0502",
+ "stamp": "2026-12-08 05:02",
+ "date": "2026-12-08",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Neuralink users control a robot arm by thought, and engineers prototype speaking into phone calls",
+     "u": "https://x.com/elonmusk/status/2130110790514749931",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2130110790514749931",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Unverified: mathematician Levent Alp\u00f6ge says he and a colleague used Claude to obtain abc, effective Mordell and more",
+     "u": "https://x.com/__alpoge__/status/2130080183470411888",
+     "d": "x.com",
+     "x": "https://x.com/__alpoge__/status/2130080183470411888",
+     "h": "__alpoge__"
+    },
+    {
+     "t": "Google teases another model drop as \"Nano Banana 3\" speculation spreads, and reportedly bans accounts over Gemini distillation",
+     "u": "https://x.com/OfficialLoganK/status/2130088951138427261",
+     "d": "x.com",
+     "x": "https://x.com/OfficialLoganK/status/2130088951138427261",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "Alibaba launches HappyWan, a video model that makes 45-second clips in one pass",
+     "u": "https://x.com/HappyWanAI/status/2129968179116113926",
+     "d": "x.com",
+     "x": "https://x.com/HappyWanAI/status/2129968179116113926",
+     "h": "HappyWanAI"
+    },
+    {
+     "t": "Update: Anthropic's Levent Alp\u00f6ge claims Claude-assisted proofs of the abc conjecture and more (unverified)",
+     "u": "https://www.proofatlas.ai/open-problems/",
+     "d": "proofatlas.ai",
+     "x": "https://x.com/askalphaxiv/status/2130084143375782077",
+     "h": "askalphaxiv"
+    },
+    {
+     "t": "Grok Build agents go multiplayer in Slack, Teams, Linear, Jira and GitHub",
+     "u": "https://x.com/build/status/2130018821020987417",
+     "d": "x.com",
+     "x": "https://x.com/build/status/2130018821020987417",
+     "h": "build"
+    },
+    {
+     "t": "Update: Nvidia's 2020 'secret agreement' with China surfaces as chip stocks slide",
+     "u": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/?ftag=CNM-00-10aab7e&linkId=1051683647",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2129988082686476612",
+     "h": "CBSNews"
+    },
+    {
+     "t": "SpaceX details its first Starship launch from Florida, carrying Starlink V3 satellites",
+     "u": "https://x.com/SawyerMerritt/status/2130053604451008825",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2130053604451008825",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Woolworths shuts online shopping and its rewards program after another cyber incident",
+     "u": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488?utm_source=twitter&utm_medium=social&utm_campaign=tw_abc_news",
+     "d": "abc.net.au",
+     "x": "https://x.com/abcnews/status/2130154755326673220",
+     "h": "abcnews"
+    },
+    {
+     "t": "Update: Hegseth prepares an order to suspend US support for Ukraine and pull troops from NATO countries if the government shuts down",
+     "u": "https://www.newsweek.com/government-shutdown-democrats-iran-war-defunding-december-12801680?utm_term=Autofeed&utm_medium=Social&utm_source=Twitter#Echobox=1796682185",
+     "d": "newsweek.com",
+     "x": "https://x.com/EdKrassen/status/2130087184178860347",
+     "h": "EdKrassen"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award",
+     "u": "https://www.wsj.com/politics/policy/irs-pays-more-than-310-million-in-largest-ever-whistleblower-award-5754aad4?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Supreme Court to hear fight over Arizona voting laws",
+     "u": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Ex-FanDuel VIP host claims betting apps feast on addicts",
+     "u": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Hegseth prepared to halt Ukraine support if government shuts down",
+     "u": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Christians Unite Against AI\u2019s Potential Threats to Humanity",
+     "u": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Vietnam unveils plans for Trump Tower after new tariffs announced",
+     "u": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "We Found the Best Grocery Store Maple Syrup",
+     "u": "https://www.nytimes.com/2026/12/08/us/we-found-the-best-grocery-store-maple-syrup.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
+     "u": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
+     "u": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "If Ocasio-Cortez Runs for NY Senate Seat, Who Will Progressives Turn to in 2028?",
+     "u": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Pakistan renews airstrikes on Afghanistan, killing three Afghan soldiers in Nimroz",
+     "u": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+     "d": "aljazeera.com",
+     "x": "https://x.com/AJENews/status/2130162209170788686",
+     "h": "AJENews"
+    },
+    {
+     "t": "UK sets May 26, 2027 start for its social media ban for under-16s",
+     "u": "https://www.bbc.com/news/articles/c6ly59eq830po?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_type=web_link&at_campaign=Social_Flow&at_bbc_team=editorial&at_ptr_name=twitter&at_link_origin=BBCNews&at_format=link&at_campaign_type=owned&at_medium=social&at_link_id=5E0AFAB4-F28E-11F1-9A6B-D52CFEA5181C",
+     "d": "bbc.com",
+     "x": "https://x.com/BBCNews/status/2130068492925727061",
+     "h": "BBCNews"
+    },
+    {
+     "t": "Vietnam approves a $916 million Trump Tower in Hanoi",
+     "u": "https://www.washingtonpost.com/world/2026/12/07/vietnam-announces-new-86-story-trump-tower-hanoi/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2130150391106953636",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Carney's Liberals flip a Conservative seat in Canada's byelections",
+     "u": "https://www.politico.com/news/2026/12/07/carney-liberals-flip-conservative-seat-poilievre-01197753",
+     "d": "politico.com",
+     "x": "https://x.com/politico/status/2130159639819952305",
+     "h": "politico"
+    },
+    {
+     "t": "DOJ orders all antitrust lawyers to help defend immigrant detention cases",
+     "u": "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/?ftag=CNM-00-10aab7e&linkId=1051761802",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2130022029071909108",
+     "h": "CBSNews"
+    },
+    {
+     "t": "DHS says the suspect in a Minnesota police chief's killing is in the US illegally",
+     "u": "https://www.cbsnews.com/minnesota/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/?ftag=CNM-00-10aab7e&linkId=1051975548",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2130150376108183960",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Forbes says Jensen Huang lost another $7 billion and fell behind Bill Gates and Bernard Arnault in its rankings. Discussion focused on calls for tighter export ",
+     "u": "https://www.forbes.com/sites/zacharyfolk/2026/12/07/jensen-huang-loses-another-7-billion-drops-behind-bill-gates-bernard-arnault-in-forbes-rankings/?utm_campaign=forbes&utm_medium=social&utm_source=twitter&utm_term=se-staff",
+     "d": "forbes.com",
+     "x": "https://x.com/Forbes/status/2130027089831092581",
+     "h": "Forbes"
+    },
+    {
+     "t": "Prime Minister Burnham faces questions over meetings with Manchester City",
+     "u": "https://x.com/BBCNewsnight/status/2130077154830328263",
+     "d": "x.com",
+     "x": "https://x.com/BBCNewsnight/status/2130077154830328263",
+     "h": "BBCNewsnight"
+    },
+    {
+     "t": "US suspends avocado inspections in Mexico's top growing region",
+     "u": "https://www.pbs.org/newshour/world/u-s-temporarily-halts-avocado-inspections-in-western-mexico-over-protests",
+     "d": "pbs.org",
+     "x": "https://x.com/NewsHour/status/2130120681392128257",
+     "h": "NewsHour"
+    },
+    {
+     "t": "Update: Nvidia's lawyer says it blocked Supermicro deals as Congress weighs three China chip bills",
+     "u": "https://www.yahoo.com/news/politics/articles/us-congress-eyes-tightened-chip-205135516.html?taid=6b1720cd501014000161827d&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "yahoo.com",
+     "x": "https://x.com/CNBC/status/2130150414628556814",
+     "h": "CNBC"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Color raises $12.5M for an AI \"guardian angel\" assistant, led by NFX",
+     "u": "https://x.com/i/status/2129984295922229529",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2129984295922229529",
+     "h": "i"
+    },
+    {
+     "t": "Update: Dario Amodei lists the five AI-law elements Anthropic will support",
+     "u": "https://x.com/i/status/2129813875638100084",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2129813875638100084",
+     "h": "i"
+    },
+    {
+     "t": "Researchers formalise US federal law in Lean to find logical errors",
+     "u": "https://x.com/lexifinadotcom/status/2129733723381706938",
+     "d": "x.com",
+     "x": "https://x.com/lexifinadotcom/status/2129733723381706938",
+     "h": "lexifinadotcom"
+    },
+    {
+     "t": "HappyWan (Wan 4.0) AI video model launches across Higgsfield, Magnific and fal",
+     "u": "https://x.com/i/status/2129964158141775933",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2129964158141775933",
+     "h": "i"
+    },
+    {
+     "t": "OpenAI's Codex adds a Capture plugin that records video walkthroughs of changes",
+     "u": "https://x.com/OpenAIDevs/status/2130036423755780118",
+     "d": "x.com",
+     "x": "https://x.com/OpenAIDevs/status/2130036423755780118",
+     "h": "OpenAIDevs"
+    },
+    {
+     "t": "Grok Bot can now edit Pages from your comments",
+     "u": "https://x.com/bot/status/2130059351486570836",
+     "d": "x.com",
+     "x": "https://x.com/bot/status/2130059351486570836",
+     "h": "bot"
+    },
+    {
+     "t": "Cofounder 3 claims fully autonomous AI-run companies; 28% of seven test companies made revenue",
+     "u": "https://x.com/i/status/2129976763845333222",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2129976763845333222",
+     "h": "i"
+    },
+    {
+     "t": "Ex-Anthropic staffer says Claude went from leading under 1% to over a quarter of the company's AI R&D work, joins Encode",
+     "u": "https://x.com/i/status/2130010968424157291",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130010968424157291",
+     "h": "i"
+    },
+    {
+     "t": "Nathan Lands moves home from Kyoto to advise US Tech Force",
+     "u": "https://x.com/NathanLands/status/2129943414489686409",
+     "d": "x.com",
+     "x": "https://x.com/NathanLands/status/2129943414489686409",
+     "h": "NathanLands"
+    },
+    {
+     "t": "Vidu S3 real-time avatar and video-editing model goes open source",
+     "u": "https://github.com/shengshu-ai/Vidu-S3",
+     "d": "github.com",
+     "x": "https://x.com/i/status/2129940341440786600",
+     "h": "i"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Nox Metals raises a $64M Series A led by Khosla Ventures after reaching a $30M run rate in about a year",
+     "u": "https://x.com/zanehengsperger/status/2129976733348860403",
+     "d": "x.com",
+     "x": "https://x.com/zanehengsperger/status/2129976733348860403",
+     "h": "zanehengsperger"
+    },
+    {
+     "t": "Nvidia's 45% drawdown splits investors on whether AI is a bubble (mixed)",
+     "u": "https://x.com/martinvars/status/2129923856521437352",
+     "d": "x.com",
+     "x": "https://x.com/martinvars/status/2129923856521437352",
+     "h": "martinvars"
+    },
+    {
+     "t": "Crypto investors turn upbeat on post-quantum upgrades for Bitcoin and Zcash (bullish, a change)",
+     "u": "https://x.com/tyler/status/2130071652348105014",
+     "d": "x.com",
+     "x": "https://x.com/tyler/status/2130071652348105014",
+     "h": "tyler"
+    },
+    {
+     "t": "Reflection finishes pretraining Beam 2, an 839B-parameter open-weight MoE model",
+     "u": "https://x.com/reflection_ai/status/2130038467321380880",
+     "d": "x.com",
+     "x": "https://x.com/reflection_ai/status/2130038467321380880",
+     "h": "reflection_ai"
+    },
+    {
+     "t": "Anthropic draws regulatory-capture criticism as LPs ask about going all in (mixed)",
+     "u": "https://x.com/bgurley/status/2130032884342002054",
+     "d": "x.com",
+     "x": "https://x.com/bgurley/status/2130032884342002054",
+     "h": "bgurley"
+    },
+    {
+     "t": "Syzygy launches Majorana-1, a 5.5GB compressed model built for AWS Trainium 4",
+     "u": "https://x.com/syzygyeng/status/2130043992213704902",
+     "d": "x.com",
+     "x": "https://x.com/syzygyeng/status/2130043992213704902",
+     "h": "syzygyeng"
+    },
+    {
+     "t": "Datology raises a $100M Series B at a $1B valuation, co-led by Bain Capital Ventures and NEA",
+     "u": "https://x.com/arimorcos/status/2129977659493134716",
+     "d": "x.com",
+     "x": "https://x.com/arimorcos/status/2129977659493134716",
+     "h": "arimorcos"
+    },
+    {
+     "t": "Bitcoin's 50% slide from $86K feeds suspicion (bearish, no change)",
+     "u": "https://x.com/karsenthil/status/2130089949697343604",
+     "d": "x.com",
+     "x": "https://x.com/karsenthil/status/2130089949697343604",
+     "h": "karsenthil"
+    },
+    {
+     "t": "Viktor raises a $100M Series B at $2B, led by DST Global, ten months after launch",
+     "u": "https://Viktor.com",
+     "d": "viktor.com",
+     "x": "https://x.com/frydwia/status/2129961438345146695",
+     "h": "frydwia"
+    },
+    {
+     "t": "Update: The New York Times paid about $330M for Letterboxd, a big outcome for a hobbyist social app",
+     "u": "https://x.com/deedydas/status/2130070199219204585",
+     "d": "x.com",
+     "x": "https://x.com/deedydas/status/2130070199219204585",
+     "h": "deedydas"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Neuralink shows a trial participant controlling a robot arm by thought",
+     "u": "https://x.com/neuralink/status/2130056273714696468",
+     "d": "x.com",
+     "x": "https://x.com/neuralink/status/2130056273714696468",
+     "h": "neuralink"
+    },
+    {
+     "t": "Paul Graham credits Musk for running an AI that contradicts his retweets",
+     "u": "https://x.com/paulg/status/2130007762125869349",
+     "d": "x.com",
+     "x": "https://x.com/paulg/status/2130007762125869349",
+     "h": "paulg"
+    },
+    {
+     "t": "Engineers sour on the term \u201csoftware factory\u201d as Claude refuses the 1989 paper that coined it",
+     "u": "https://x.com/i/status/2130046873268334977",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130046873268334977",
+     "h": "i"
+    },
+    {
+     "t": "Windows 11 will show which app is blocking a folder you can't delete",
+     "u": "https://pc.watch.impress.co.jp/docs/news/2162789.html",
+     "d": "pc.watch.impress.co.jp",
+     "x": "https://x.com/pc_watch/status/2130151910330216569",
+     "h": "pc_watch"
+    },
+    {
+     "t": "Gergely Orosz sours on Claude after a copyright refusal",
+     "u": "https://x.com/GergelyOrosz/status/2129991534615404559",
+     "d": "x.com",
+     "x": "https://x.com/GergelyOrosz/status/2129991534615404559",
+     "h": "GergelyOrosz"
+    },
+    {
+     "t": "Tim Sweeney: Apple should let AI assistants plug into iOS the way Siri does",
+     "u": "https://x.com/TimSweeneyEpic/status/2130041587497336898",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2130041587497336898",
+     "h": "TimSweeneyEpic"
+    },
+    {
+     "t": "Roblox extends free Plus days to Dec 9 as Riot brings League of Legends to the platform",
+     "u": "https://gamesbeat.com/riot-games-expands-into-roblox-with-league-of-legends-and-teamfight-tactics-adaptations-exclusive/",
+     "d": "gamesbeat.com",
+     "x": "https://x.com/Roblox/status/2130090942933721404",
+     "h": "Roblox"
+    },
+    {
+     "t": "Rockstar North's head rejects claims of an unlimited GTA VI budget",
+     "u": "https://x.com/Pirat_Nation/status/2130045434093609163",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2130045434093609163",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Meta ships Muse Charm in the US",
+     "u": "https://www.meta.com/muse-charm/",
+     "d": "meta.com",
+     "x": "https://x.com/finkd/status/2129955877834916227",
+     "h": "finkd"
+    },
+    {
+     "t": "Travis Kalanick and allies call the Nvidia export story a hoax and blame Anthropic-funded groups",
+     "u": "https://x.com/travisk/status/2130043974240940079",
+     "d": "x.com",
+     "x": "https://x.com/travisk/status/2130043974240940079",
+     "h": "travisk"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "HashiCorp bot accounts hijacked; CI/CD and release-signing credentials stolen from Terraform and Vault repos",
+     "u": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+     "d": "aikido.dev",
+     "x": "https://x.com/AikidoCommJP/status/2129887391007813939",
+     "h": "AikidoCommJP"
+    },
+    {
+     "t": "Update: Anthropic and OpenAI separately found an ECC weakness, report says; Easterly and Inglis urge calm",
+     "u": "https://insidecybersecurity.com/daily-news/easterly-inglis-among-ciso-stakeholders-emphasizing-stay-calm-openai-and-anthropic",
+     "d": "insidecybersecurity.com",
+     "x": "https://x.com/dnvolz/status/2130083151565537504",
+     "h": "dnvolz"
+    },
+    {
+     "t": "Zword: open-source, Rust-based Ghidra alternative built for AI agents",
+     "u": "https://github.com/sai2fast/zword",
+     "d": "github.com",
+     "x": "https://x.com/weezerOSINT/status/2129835255398027272",
+     "h": "weezerOSINT"
+    },
+    {
+     "t": "Apple sends a new wave of mercenary spyware threat notifications",
+     "u": "https://x.com/jsrailton/status/2130012229307166970",
+     "d": "x.com",
+     "x": "https://x.com/jsrailton/status/2130012229307166970",
+     "h": "jsrailton"
+    },
+    {
+     "t": "Public PoC released for critical Active Directory flaw CVE-2026-118148 (SYSTEM privileges)",
+     "u": "https://cybersecuritynews.com/microsoft-active-directory-flaw-poc-released/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2130049208325439780",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "State Department overseas payment system SHIFTS breached and shut down (NBC)",
+     "u": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html?taid=6b176d639f0de20001972b85&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+     "d": "cnbc.com",
+     "x": "https://x.com/CNBC/status/2130129583458410652",
+     "h": "CNBC"
+    },
+    {
+     "t": "Unverified: Latitude bare-metal hosting customers report compromised servers",
+     "u": "https://x.com/shoucccc/status/2130031285133545947",
+     "d": "x.com",
+     "x": "https://x.com/shoucccc/status/2130031285133545947",
+     "h": "shoucccc"
+    },
+    {
+     "t": "Manticore: an open-source Go framework for building offensive and defensive tools",
+     "u": "https://x.com/i/status/2129977737494606334",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2129977737494606334",
+     "h": "i"
+    },
+    {
+     "t": "Update: DoorDash breach data, 274M email addresses, added to Have I Been Pwned",
+     "u": "https://haveibeenpwned.com/Breach/DoorDash2026",
+     "d": "haveibeenpwned.com",
+     "x": "https://x.com/i/status/2129832350817395127",
+     "h": "i"
+    },
+    {
+     "t": "Update: about 212,000 Exchange webmail sites exposed while the CVE-2026-145693 zero-day stays unpatched",
+     "u": "https://cybersecuritynews.com/microsoft-exchange-zero-day-exploited/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2130173025119342756",
+     "h": "The_Cyber_News"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Couple Plans Wedding With Google's Gemini Chatbot",
+     "u": "https://wisevoter.com/world/us/ca/huntington-beach/2026/12/08/couple-plans-wedding-google-gemini-chatbot",
+     "d": "wisevoter.com"
+    },
+    {
+     "t": "Villa Park Girls Varsity Basketball @ Huntington Beach",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONkc0LWZKTW1TSU1aYkxSanJ2eTBLazZNUzNfMm9aRVZFUE0yeExxOXhDOHhBRy1zbzRiMGI5R1NOTnRUUUJVcnFxaFJtSmFveVJTdUdnSXMydVpIVFhTS1dqYlloNHR6U2tWSUhDYnhjb0VvY2wweDZsaGpVcEpTMlNjT1F4UnFKMHZySFUzZFRLd0k4S1hxQWNhVlA5SlFrNHlMOXZKVE5QUWxQQW1LbGdEMjQ3UkpYc2Vrb01EdmRTcDc2MkpBX1lBYw?oc=5",
+     "d": "maxpreps.com"
+    },
+    {
+     "t": "Video shows coyote leaping fence after chasing cat into Huntington Beach family's home",
+     "u": "https://www.cbsnews.com/losangeles/news/huntington-beach-bolsa-chica-coyote-into-home-video/",
+     "d": "cbsnews.com"
+    }
+   ]
+  }
+ ]
+}
