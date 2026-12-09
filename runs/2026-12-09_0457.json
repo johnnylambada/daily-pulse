@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-09_0457",
+ "stamp": "2026-12-09 04:57",
+ "date": "2026-12-09",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Claude helps a PhD student find a new dwarf planet candidate",
+     "u": "https://discord.com/invite/G8SDATuQA4",
+     "d": "discord.com",
+     "x": "https://x.com/AnthropicAI/status/2130380794904317956",
+     "h": "AnthropicAI"
+    },
+    {
+     "t": "Neuralink participant feeds himself with a mind-controlled robotic arm",
+     "u": "https://x.com/i/status/2130438418547068966",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130438418547068966",
+     "h": "i"
+    },
+    {
+     "t": "Update: Dario Amodei welcomes California's new frontier AI bills but holds off on a formal position",
+     "u": "https://x.com/i/status/2130409054237298715",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130409054237298715",
+     "h": "i"
+    },
+    {
+     "t": "OpenAI gives ChatGPT's dot its own email address with \"dotmail\"",
+     "u": "https://x.com/ChatGPT/status/2130424188087533570",
+     "d": "x.com",
+     "x": "https://x.com/ChatGPT/status/2130424188087533570",
+     "h": "ChatGPT"
+    },
+    {
+     "t": "Nous Research ships Hermes Agent 1.0, out of beta",
+     "u": "https://x.com/NousResearch/status/2130395444509323555",
+     "d": "x.com",
+     "x": "https://x.com/NousResearch/status/2130395444509323555",
+     "h": "NousResearch"
+    },
+    {
+     "t": "Update: Anthropic blocks Claude from work on breaking widely used cryptography, and MiniMax reportedly follows",
+     "u": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+     "d": "claude.com",
+     "x": "https://x.com/Sam_McCandlish/status/2130348692603597277",
+     "h": "Sam_McCandlish"
+    },
+    {
+     "t": "Rumor: unconfirmed Cloudflare breach claims spread to staff exits and the stock, and Winklevoss Capital leaves Cloudflare",
+     "u": "https://x.com/i/status/2130407951747760387",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130407951747760387",
+     "h": "i"
+    },
+    {
+     "t": "Tesla ships its 2026 Holiday Update with FSD V15, and Musk says wait for the third point release",
+     "u": "https://x.com/SawyerMerritt/status/2130395126769889410",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2130395126769889410",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "OpenAI says an internal model reasons about how its training actions will shape future models",
+     "u": "https://x.com/i/status/2130399992393458108",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130399992393458108",
+     "h": "i"
+    },
+    {
+     "t": "Rumor: unconfirmed Cloudflare breach claims spread, and Helius moves most Solana traffic off Cloudflare",
+     "u": "https://x.com/mert/status/2130373279156503007",
+     "d": "x.com",
+     "x": "https://x.com/mert/status/2130373279156503007",
+     "h": "mert"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "The Wide Lens of The Times\u2019s First Black Photographer",
+     "u": "https://www.nytimes.com/2026/12/09/us/nyt-first-black-photographer-don-hogan-charles.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Supreme Court weighing Trump's \"third-country\" deportation policy",
+     "u": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Man accused in death of woman found hanging from tree is released",
+     "u": "https://www.cbsnews.com/news/tasia-fortune-death-judge-orders-release-man-accused-woman-hanging-tree/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "An Invasive Weed Is Choking Lake Austin and Costing Homeowners Thousands",
+     "u": "https://www.wsj.com/real-estate/luxury-homes/lake-austin-hydrilla-1a5d847a?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "What Is Somebody Who Is Deported to a Third Country Entitled To?",
+     "u": "https://www.nytimes.com/video/us/politics/100000011324112/what-is-somebody-who-is-deported-to-a-third-country-entitled-to.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Ocasio-Cortez\u2019s Senate Bid Caps Her Arc From Insurgent to Insider",
+     "u": "https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Ocasio-Cortez Won\u2019t Run for President in 2028. Which Women Will?",
+     "u": "https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "\u2018No Clear Choice\u2019: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options",
+     "u": "https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "These Documents Are Missing From the Epstein Files",
+     "u": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Supreme Court to Hear Challenge to Rapid Third-Country Deportations",
+     "u": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Shares fell about 10% in six hours as crypto accounts spread an unverified claim that hackers had breached Cloudflare servers; others on the lists called it a r",
+     "u": "https://x.com/gumsays/status/2130451845978153052",
+     "d": "x.com",
+     "x": "https://x.com/gumsays/status/2130451845978153052",
+     "h": "gumsays"
+    },
+    {
+     "t": "Saudi consortium eyes a potential $10 billion Manchester United takeover",
+     "u": "https://www.reuters.com/sports/saudi-consortium-eyes-potential-10-billion-takeover-manchester-united-reports-2026-12-08/?taid=6b1834131808a300017868cd&utm_campaign=trueAnthem:+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+     "d": "reuters.com",
+     "x": "https://x.com/ReutersUK/status/2130342928878850529",
+     "h": "ReutersUK"
+    },
+    {
+     "t": "Lawmakers expected to drop plan to integrate US and Israeli defense industries",
+     "u": "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2130384131708080576",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Two girls killed outside a Columbus, Ohio elementary school",
+     "u": "https://x.com/i/status/2130447106087256468",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130447106087256468",
+     "h": "i"
+    },
+    {
+     "t": "Plane used by Kash Patel touched down in Moscow twice in three days",
+     "u": "https://www.thedailybeast.com/mystery-as-plane-used-by-kash-lands-twice-in-moscow?utm_source=twitter_owned_snd&utm_medium=twitter&utm_campaign=owned_social",
+     "d": "thedailybeast.com",
+     "x": "https://x.com/thedailybeast/status/2130394486912020621",
+     "h": "thedailybeast"
+    },
+    {
+     "t": "White House communications director Steven Cheung to step down",
+     "u": "https://www.cnn.com/2026/12/08/politics/steven-cheung-white-house-departure?Date=20261208&Profile=CNN&utm_content=1796758772&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2130386831447310718",
+     "h": "CNN"
+    },
+    {
+     "t": "Canada's Governor General calls Gaza war-crimes allegations 'credible'",
+     "u": "https://www.thestar.com/politics/federal/canada-s-governor-general-calls-allegations-of-war-crimes-in-gaza-credible/article_e675f453-0509-4464-832a-a2ea6027d70b.html?utm_campaign=mrf-twitter-TorontoStar&utm_source=twitter&utm_medium=social&mrfcid=202612086b1586819ddaab09ec12eede",
+     "d": "thestar.com",
+     "x": "https://x.com/TorontoStar/status/2130447619214266754",
+     "h": "TorontoStar"
+    },
+    {
+     "t": "Afghanistan says it struck targets in Pakistan's Balochistan",
+     "u": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/?taid=6b186c581808a300015d9ec1&utm_campaign=trueAnthem%3A+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+     "d": "reuters.com",
+     "x": "https://x.com/ReutersAsia/status/2130403344329941382",
+     "h": "ReutersAsia"
+    },
+    {
+     "t": "NBC News hit by a major outage after an apparent cyberattack",
+     "u": "https://www.status.news/p/nbc-news-cyberattack-phishing-hack",
+     "d": "status.news",
+     "x": "https://x.com/BrettLoGiurato/status/2130494921924886584",
+     "h": "BrettLoGiurato"
+    },
+    {
+     "t": "Update: Afghanistan says strikes hit an ISI facility in Balochistan, 24 killed or wounded",
+     "u": "https://indianexpress.com/article/world/afghanistan-airstrikes-balochistan-pakistan-nushki-isi-facility-reko-diq-attack-fallout-10997723/",
+     "d": "indianexpress.com",
+     "x": "https://x.com/IndianExpress/status/2130512692175831480",
+     "h": "IndianExpress"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Google launches Nano Banana 3, its most precise image model yet",
+     "u": "https://aistudio.google.com/social_preview/page/prompts/new_chat",
+     "d": "aistudio.google.com",
+     "x": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+     "h": "GoogleDeepMind"
+    },
+    {
+     "t": "Elon Musk says he asked Obama in 2015 for an AI safety regulator",
+     "u": "https://x.com/i/status/2130332001689292905",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130332001689292905",
+     "h": "i"
+    },
+    {
+     "t": "Claude now works inside QuickBooks",
+     "u": "https://x.com/claudeai/status/2130290328305565878",
+     "d": "x.com",
+     "x": "https://x.com/claudeai/status/2130290328305565878",
+     "h": "claudeai"
+    },
+    {
+     "t": "Anthropic publishes common agent harness anti-patterns, plus a skill to fix them",
+     "u": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+     "d": "claude.dev",
+     "x": "https://x.com/ClaudeDevs/status/2130377920824877172",
+     "h": "ClaudeDevs"
+    },
+    {
+     "t": "NotebookLM adds comics powered by Nano Banana 3",
+     "u": "https://x.com/Gemini_Notebook/status/2130352308068524537",
+     "d": "x.com",
+     "x": "https://x.com/Gemini_Notebook/status/2130352308068524537",
+     "h": "Gemini_Notebook"
+    },
+    {
+     "t": "Big seed rounds: Perfect raises $70M, Inco AI raises $45M",
+     "u": "https://x.com/i/status/2130377192735711372",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130377192735711372",
+     "h": "i"
+    },
+    {
+     "t": "Weight Space Labs releases Theta, a foundation model that reads and writes neural network weights",
+     "u": "https://x.com/WeightSpaceLabs/status/2130286280332505465",
+     "d": "x.com",
+     "x": "https://x.com/WeightSpaceLabs/status/2130286280332505465",
+     "h": "WeightSpaceLabs"
+    },
+    {
+     "t": "Operator raises $18M led by a16z for a \"company-aligned\" agent",
+     "u": "https://x.com/i/status/2130346676603019713",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130346676603019713",
+     "h": "i"
+    },
+    {
+     "t": "OpenAI and Searchlight used Codex to trace a .NET flaw Microsoft just patched",
+     "u": "https://x.com/OpenAI/status/2130429982266843333",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2130429982266843333",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Atlas 3D world model gets a full technical report, with open weights due early 2027",
+     "u": "https://x.com/i/status/2130362451237748764",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130362451237748764",
+     "h": "i"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Cloudflare: crypto investors move off the platform (bearish, a shift)",
+     "u": "https://x.com/i/status/2130413953649942988",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130413953649942988",
+     "h": "i"
+    },
+    {
+     "t": "Actively releases SalesBench to test frontier models on sales work",
+     "u": "https://x.com/i/status/2130370780836090110",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130370780836090110",
+     "h": "i"
+    },
+    {
+     "t": "White Circle raises a $60M Series A at a $500M valuation, led by DST Global",
+     "u": "https://x.com/whitecircle/status/2130365913060831509",
+     "d": "x.com",
+     "x": "https://x.com/whitecircle/status/2130365913060831509",
+     "h": "whitecircle"
+    },
+    {
+     "t": "Chamath: university research will become a compute problem",
+     "u": "https://x.com/chamath/status/2130389956539662427",
+     "d": "x.com",
+     "x": "https://x.com/chamath/status/2130389956539662427",
+     "h": "chamath"
+    },
+    {
+     "t": "The Fed is expected to raise rates Wednesday (bearish, continuing)",
+     "u": "https://x.com/i/status/2130272807917347021",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130272807917347021",
+     "h": "i"
+    },
+    {
+     "t": "Lightcell Energy raises a $13M Series A led by Dustin Moskovitz",
+     "u": "https://mana.inc",
+     "d": "mana.inc",
+     "x": "https://x.com/i/status/2130434273287315613",
+     "h": "i"
+    },
+    {
+     "t": "San Francisco Data launches as a data research lab built on production traces",
+     "u": "https://x.com/i/status/2130346512601518477",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130346512601518477",
+     "h": "i"
+    },
+    {
+     "t": "Update: Nancy Pelosi reportedly sold all her Cloudflare shares (bearish, continuing)",
+     "u": "https://x.com/i/status/2130488865458954253",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130488865458954253",
+     "h": "i"
+    },
+    {
+     "t": "f.inc to invest $200K each in 25 founders before the new year",
+     "u": "https://x.com/fdotinc/status/2130404331174416770",
+     "d": "x.com",
+     "x": "https://x.com/fdotinc/status/2130404331174416770",
+     "h": "fdotinc"
+    },
+    {
+     "t": "Fluid (YC W27) launches a GPU cloud built from idle compute",
+     "u": "https://fluid.sh",
+     "d": "fluid.sh",
+     "x": "https://x.com/i/status/2130446407798862203",
+     "h": "i"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Elon Musk: Tesla and SpaceX are each building toward 100GW a year of solar production",
+     "u": "https://x.com/elonmusk/status/2130387112579182788",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2130387112579182788",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Michael Dell explains Musk's SpaceX share gift to US children",
+     "u": "https://x.com/MichaelDell/status/2130355739101180104",
+     "d": "x.com",
+     "x": "https://x.com/MichaelDell/status/2130355739101180104",
+     "h": "MichaelDell"
+    },
+    {
+     "t": "Michael Dell: unclaimed Trump Accounts keep their money",
+     "u": "https://x.com/MichaelDell/status/2130423653741568385",
+     "d": "x.com",
+     "x": "https://x.com/MichaelDell/status/2130423653741568385",
+     "h": "MichaelDell"
+    },
+    {
+     "t": "Valve heads to a jury trial over Steam's grip on PC gaming",
+     "u": "https://x.com/Pirat_Nation/status/2130466229538173259",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2130466229538173259",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Update: CZ lists Cloudflare alternatives as criticism of Cloudflare grows",
+     "u": "https://x.com/cz_binance/status/2130505584499929204",
+     "d": "x.com",
+     "x": "https://x.com/cz_binance/status/2130505584499929204",
+     "h": "cz_binance"
+    },
+    {
+     "t": "Satya Nadella: AI now has two frontiers, sovereign and commercial",
+     "u": "https://x.com/satyanadella/status/2130367291191968139",
+     "d": "x.com",
+     "x": "https://x.com/satyanadella/status/2130367291191968139",
+     "h": "satyanadella"
+    },
+    {
+     "t": "Canva launches Cora, an AI creative assistant",
+     "u": "https://x.com/canva/status/2130361856879624651",
+     "d": "x.com",
+     "x": "https://x.com/canva/status/2130361856879624651",
+     "h": "canva"
+    },
+    {
+     "t": "John Carmack asks what really drives anti-AI sentiment",
+     "u": "https://x.com/ID_AA_Carmack/status/2130364067005251907",
+     "d": "x.com",
+     "x": "https://x.com/ID_AA_Carmack/status/2130364067005251907",
+     "h": "ID_AA_Carmack"
+    },
+    {
+     "t": "Update: Nano Banana 3 reaches Google Search and Figma",
+     "u": "https://x.com/Google/status/2130442593360130445",
+     "d": "x.com",
+     "x": "https://x.com/Google/status/2130442593360130445",
+     "h": "Google"
+    },
+    {
+     "t": "Update: The fight over Anthropic and AI regulation escalates",
+     "u": "https://x.com/Jason/status/2130454037762044284",
+     "d": "x.com",
+     "x": "https://x.com/Jason/status/2130454037762044284",
+     "h": "Jason"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Cloudflare breach rumors go viral; no confirmation (rumor)",
+     "u": "https://x.com/i/status/2130354357082210566",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130354357082210566",
+     "h": "i"
+    },
+    {
+     "t": "Update: Microsoft's record December Patch Tuesday leaves the exploited Exchange zero-day (CVE-2026-145693) unpatched",
+     "u": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+     "d": "securityweek.com",
+     "x": "https://x.com/BleepinComputer/status/2130378378007998858",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "DoorDash live delivery-tracking exposure reportedly still unpatched since April (claim)",
+     "u": "https://x.com/i/status/2130244968249749741",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130244968249749741",
+     "h": "i"
+    },
+    {
+     "t": "ARTEX: 400+ GB of telemetry from an agentic AI intrusion released for defenders",
+     "u": "https://www.agenticir.si/research/artex-vs-mizan-chain",
+     "d": "agenticir.si",
+     "x": "https://x.com/i/status/2130301812766810417",
+     "h": "i"
+    },
+    {
+     "t": "Update: a third threat actor reportedly trying to extort Nestl\u00e9 (rumor)",
+     "u": "https://x.com/vxunderground/status/2130378838316401118",
+     "d": "x.com",
+     "x": "https://x.com/vxunderground/status/2130378838316401118",
+     "h": "vxunderground"
+    },
+    {
+     "t": "Nestl\u00e9 investigates cyberattack claimed by two groups; one reportedly demands $80M",
+     "u": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2130342051329823035",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "Update: NemesIIS (CVE-2026-142748): Unit 42 watching for in-the-wild exploitation as Microsoft urges patch-and-restart",
+     "u": "https://dotnet.microsoft.com/en-us/apps/aspnet",
+     "d": "dotnet.microsoft.com",
+     "x": "https://x.com/Unit42_Intel/status/2130422255599427842",
+     "h": "Unit42_Intel"
+    },
+    {
+     "t": "gVisor sandbox escape to host root reported (Google's container sandbox)",
+     "u": "https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape",
+     "d": "xint.io",
+     "x": "https://x.com/i/status/2130342410786161019",
+     "h": "i"
+    },
+    {
+     "t": "Apple App Store and services hit by outage reports; no cause given",
+     "u": "https://downdetector.com/status/apple-music/",
+     "d": "downdetector.com",
+     "x": "https://x.com/HackingButLegal/status/2130474995617046723",
+     "h": "HackingButLegal"
+    },
+    {
+     "t": "$75,000 Google bug bounty for RCE via a Django template-injection chain",
+     "u": "https://x.com/hakluke/status/2130415951208239185",
+     "d": "x.com",
+     "x": "https://x.com/hakluke/status/2130415951208239185",
+     "h": "hakluke"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Szabo: Climate Change Is Real. So Is Our Mistake of Building Too Close to the Orange County Coast",
+     "u": "https://voiceofoc.org/2026/12/szabo-climate-change-is-real-so-is-our-mistake-of-building-too-close-to-the-orange-county-coast/",
+     "d": "voiceofoc.org"
+    },
+    {
+     "t": "UC Irvine Nurses Picket Against AI and Short Staffing",
+     "u": "https://voiceofoc.org/2026/12/uc-irvine-nurses-picket-against-ai-and-short-staffing/",
+     "d": "voiceofoc.org"
+    },
+    {
+     "t": "Orange Leaders to Review Tax-Break Program For Historic Building Property Owners",
+     "u": "https://voiceofoc.org/2026/12/orange-leaders-to-review-tax-break-program-for-historic-building-property-owners/",
+     "d": "voiceofoc.org"
+    }
+   ]
+  }
+ ]
+}
