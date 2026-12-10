@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-10_0503",
+ "stamp": "2026-12-10 05:03",
+ "date": "2026-12-10",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "OpenAI publishes a technical report on ChatGPT's energy, water and emissions per query",
+     "u": "https://x.com/OpenAI/status/2130769873542205743",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2130769873542205743",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Google opens its AI Ultra plan to third-party coding agents in a 30-day pilot",
+     "u": "https://aistudio.google.com/social_preview/docs/google-ai-plan-in-other-apps",
+     "d": "aistudio.google.com",
+     "x": "https://x.com/OfficialLoganK/status/2130793015321215148",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "Google Quantum AI signs its first commercial on-premises quantum computer agreement, with MIT",
+     "u": "https://x.com/sundarpichai/status/2130676355394322647",
+     "d": "x.com",
+     "x": "https://x.com/sundarpichai/status/2130676355394322647",
+     "h": "sundarpichai"
+    },
+    {
+     "t": "Scoop: FBI Director Kash Patel traded a triple-leveraged chip fund heavy in Nvidia",
+     "u": "https://x.com/i/status/2130794951734608153",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130794951734608153",
+     "h": "i"
+    },
+    {
+     "t": "Update: Tesla Cybercab public rides start in Miami at 11 a.m. ET today",
+     "u": "https://x.com/robotaxi/status/2130885396573925702",
+     "d": "x.com",
+     "x": "https://x.com/robotaxi/status/2130885396573925702",
+     "h": "robotaxi"
+    },
+    {
+     "t": "Update: Pushback grows against a bipartisan bill requiring KYC for open-weights AI models",
+     "u": "https://x.com/i/status/2130777672460505514",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130777672460505514",
+     "h": "i"
+    },
+    {
+     "t": "OpenAI and Mazda show Codex agents designing and simulating real car parts",
+     "u": "https://x.com/OpenAI/status/2130698932653363576",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2130698932653363576",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Update: SpaceX pitches a 6 GW, $50B+ supercomputing campus to Arizona county planners",
+     "u": "https://x.com/SawyerMerritt/status/2130895607824830641",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2130895607824830641",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Midjourney releases its V9 image models",
+     "u": "https://x.com/midjourney/status/2130759354194518145",
+     "d": "x.com",
+     "x": "https://x.com/midjourney/status/2130759354194518145",
+     "h": "midjourney"
+    },
+    {
+     "t": "Black Forest Labs releases FLUX 3.1 Video, debuting at #1 on two video leaderboards",
+     "u": "https://x.com/bfl_ai/status/2130707248989307321",
+     "d": "x.com",
+     "x": "https://x.com/bfl_ai/status/2130707248989307321",
+     "h": "bfl_ai"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Trump Won These House Districts in Louisiana by 30 Points. Could Republicans Lose?",
+     "u": "https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
+     "u": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
+     "u": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Debate in Massachusetts Town Over a Form to Track Hate Speech Online",
+     "u": "https://www.nytimes.com/2026/12/10/us/concord-hate-speech-bias-reporting.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Democrats Won Big in Texas. Now Mayors Want Their Power Back.",
+     "u": "https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Newly Powerful, State Democrats Collide With Fresh Challenges",
+     "u": "https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "DOJ wants to used new permitting reform law to advance DC golf course plan",
+     "u": "https://www.npr.org/2026/12/10/nx-s1-6069629/doj-wants-to-used-new-permitting-reform-law-to-advance-dc-golf-course-plan",
+     "d": "npr.org"
+    },
+    {
+     "t": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
+     "u": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Suspected AI cyberattacks hit multiple state unemployment websites",
+     "u": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "New 401(k) rule opens door to investing in riskier assets",
+     "u": "https://www.cbsnews.com/news/401k-rule-change-retirement-savings-alternative-investment/",
+     "d": "cbsnews.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Mamdani: subway killing of Jie Cai 'Jacky' Liang has shocked the city",
+     "u": "https://x.com/CBSNews/status/2130747313341501934",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2130747313341501934",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Report: Kash Patel invested over $100,000 in a chip fund the day Trump paused tariffs",
+     "u": "https://x.com/CBSNews/status/2130880584989704483",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2130880584989704483",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Sen. Cassidy, in farewell speech, calls his vote to convict Trump 'the best vote I ever took'",
+     "u": "https://www.politico.com/live-updates/2026/12/09/congress/cassidys-parting-words-01203335",
+     "d": "politico.com",
+     "x": "https://x.com/CBSNews/status/2130805800922669458",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Update: NBC and CBS confirm FBI Director Patel's Moscow trip",
+     "u": "https://www.nbcnews.com/politics/justice-department/kash-patel-visited-russia-week-rcna613751?cid=sm_npd_nn_tw_ma&taid=6b19b7f31878d90001a1ac4a&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "nbcnews.com",
+     "x": "https://x.com/NBCNews/status/2130759401023648142",
+     "h": "NBCNews"
+    },
+    {
+     "t": "Ohio mother charged with murder after two girls are shot dead outside a Columbus school",
+     "u": "https://www.cbsnews.com/news/woman-fatally-shoots-girls-columbus-ohio-elementary-school-police/?ftag=CNM-00-10aab7e&linkId=1053113211",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2130759390307205144",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Update: Fed raises rates a quarter point and signals two more hikes in 2027",
+     "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html??__source|twitter|main|verticalvideo=TW+vert",
+     "d": "cnbc.com",
+     "x": "https://x.com/CNBC/status/2130753841209462879",
+     "h": "CNBC"
+    },
+    {
+     "t": "Appeals court: Trump administration unlawfully stripped 600,000 Venezuelans of deportation relief",
+     "u": "https://www.washingtonpost.com/immigration/2026/12/09/600000-venezuelans-unlawfully-stripped-deportation-relief-appeals-court-rules/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2130856280814182884",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Zelensky says he doesn't believe Trump wants Ukraine to win the war",
+     "u": "https://www.forbes.com/sites/saradorn/2026/12/09/zelenskyy-says-trump-doesnt-want-ukraine-to-win-war-with-russia/?utm_source=ForbesMainTwitter&utm_medium=social&utm_campaign=ForbesMainTwitter",
+     "d": "forbes.com",
+     "x": "https://x.com/Forbes/status/2130799742234005723",
+     "h": "Forbes"
+    },
+    {
+     "t": "Update: Rubio calls Zelensky 'ungrateful' for questioning Trump's support",
+     "u": "https://www.bbc.com/news/articles/c68943jnvq82o?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_ptr_name=twitter&at_link_id=AB3B84D2-F407-11F1-BE56-B97D9702E024&at_bbc_team=editorial&at_link_type=web_link&at_campaign=Social_Flow&at_campaign_type=owned&at_medium=social&at_link_origin=BBCNews&at_format=link",
+     "d": "bbc.com",
+     "x": "https://x.com/BBCNews/status/2130748164168712652",
+     "h": "BBCNews"
+    },
+    {
+     "t": "Update: House passes stock-trading limits covering presidents, lawmakers and Supreme Court justices",
+     "u": "https://www.cbsnews.com/news/house-passes-limits-stock-purchases/?linkId=1053201498",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2130803555120324893",
+     "h": "CBSNews"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Anthropic launches Explore, a page in Claude for finding and remixing shared artifacts",
+     "u": "https://claude.ai/u/mikeyk",
+     "d": "claude.ai",
+     "x": "https://x.com/claudeai/status/2130738235211129256",
+     "h": "claudeai"
+    },
+    {
+     "t": "Liquid AI publishes the LFM3 technical report",
+     "u": "https://arxiv.org/abs/2612.00514",
+     "d": "arxiv.org",
+     "x": "https://x.com/liquidai/status/2130896739628716464",
+     "h": "liquidai"
+    },
+    {
+     "t": "Engineers start designing programming languages for AI agents",
+     "u": "https://x.com/poteto/status/2130810986537885779",
+     "d": "x.com",
+     "x": "https://x.com/poteto/status/2130810986537885779",
+     "h": "poteto"
+    },
+    {
+     "t": "Universal Brain Model: one foundation model trained on 100,000+ hours of brain recordings",
+     "u": "https://aidemos.atmeta.com/universal-brain/",
+     "d": "aidemos.atmeta.com",
+     "x": "https://x.com/JeanRemiKing/status/2130621090518974743",
+     "h": "JeanRemiKing"
+    },
+    {
+     "t": "Magic pivots to alignment research and launches Longrun",
+     "u": "https://x.com/i/status/2130720574414663727",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130720574414663727",
+     "h": "i"
+    },
+    {
+     "t": "Anthropic: Claude Code merges rose 7x while reverts fell by two thirds",
+     "u": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+     "d": "claude.dev",
+     "x": "https://x.com/ClaudeDevs/status/2130803209757458886",
+     "h": "ClaudeDevs"
+    },
+    {
+     "t": "Rivian partners with Anthropic to put Claude in its vehicles",
+     "u": "https://x.com/SawyerMerritt/status/2130738132643430579",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2130738132643430579",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Ideogram releases Ideogram 4.6 Dev, an open-weight 9B image editing model",
+     "u": "https://ideogram.ai/models/4.6-dev",
+     "d": "ideogram.ai",
+     "x": "https://x.com/ideogram_ai/status/2130708995627507861",
+     "h": "ideogram_ai"
+    },
+    {
+     "t": "Exa raises $500M Series D at a $7B valuation",
+     "u": "https://x.com/i/status/2130699553318089100",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130699553318089100",
+     "h": "i"
+    },
+    {
+     "t": "Anthropic launches async tools on the Messages API and Claude Managed Agents",
+     "u": "https://x.com/ClaudeDevs/status/2130763921577726006",
+     "d": "x.com",
+     "x": "https://x.com/ClaudeDevs/status/2130763921577726006",
+     "h": "ClaudeDevs"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Nebula claims the first way to print new stem cells",
+     "u": "https://x.com/i/status/2130695117954535564",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130695117954535564",
+     "h": "i"
+    },
+    {
+     "t": "Claude launches Explore, and investors call it the start of a new kind of app store",
+     "u": "https://x.com/i/status/2130751219031564391",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130751219031564391",
+     "h": "i"
+    },
+    {
+     "t": "India keeps beating China for equity investors (bullish on India, continuing)",
+     "u": "https://x.com/jamescrabtree/status/2130576036836352278",
+     "d": "x.com",
+     "x": "https://x.com/jamescrabtree/status/2130576036836352278",
+     "h": "jamescrabtree"
+    },
+    {
+     "t": "Mexico overtakes Taiwan as the top US advanced-tech supplier (bullish on nearshoring, a change)",
+     "u": "https://x.com/i/status/2130746051682562381",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130746051682562381",
+     "h": "i"
+    },
+    {
+     "t": "Valkai raises $250M from Sequoia, Index and a16z for life-sciences agents",
+     "u": "https://www.indexventures.com/perspectives/investing-in-valkai-agent-systems-for-life-sciences/",
+     "d": "indexventures.com",
+     "x": "https://x.com/i/status/2130681483622822138",
+     "h": "i"
+    },
+    {
+     "t": "Kaon launches with $265M led by a16z and UC Investments for a speech brain-computer interface",
+     "u": "https://x.com/i/status/2130684668882362767",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130684668882362767",
+     "h": "i"
+    },
+    {
+     "t": "Open-weight AI is eroding closed-lab usage, one investor argues (bearish on closed labs, continuing)",
+     "u": "https://x.com/i/status/2130854392203293155",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130854392203293155",
+     "h": "i"
+    },
+    {
+     "t": "SpaceX lockup expires as Morgan Stanley weighs the end of Tesla merger talks (mixed, new)",
+     "u": "https://x.com/i/status/2130714850883936505",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130714850883936505",
+     "h": "i"
+    },
+    {
+     "t": "AgentPhone raises a $4.5M seed to give AI agents their own phone numbers",
+     "u": "https://x.com/i/status/2130716585388339227",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130716585388339227",
+     "h": "i"
+    },
+    {
+     "t": "Hercules raises $41M from General Catalyst, a16z and Square Peg",
+     "u": "https://x.com/i/status/2130718908479094926",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130718908479094926",
+     "h": "i"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "David Sacks: Raimondo's chip rules let Nvidia's H20 reach China with no license",
+     "u": "https://x.com/i/status/2130793755452342585",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130793755452342585",
+     "h": "i"
+    },
+    {
+     "t": "@mcuban: UnitedHealth would still make a fortune under Medicare for All",
+     "u": "https://x.com/mcuban/status/2130768363739869225",
+     "d": "x.com",
+     "x": "https://x.com/mcuban/status/2130768363739869225",
+     "h": "mcuban"
+    },
+    {
+     "t": "@tobi: a job candidate sent back his offer converted to Lean",
+     "u": "https://x.com/tobi/status/2130828621879406691",
+     "d": "x.com",
+     "x": "https://x.com/tobi/status/2130828621879406691",
+     "h": "tobi"
+    },
+    {
+     "t": "Microsoft promises faster PC gaming on Windows in 2027 without new hardware",
+     "u": "https://x.com/Pirat_Nation/status/2130875905576939754",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2130875905576939754",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Google lets AI Ultra subscribers use Gemini in seven third-party coding agents",
+     "u": "https://x.com/Google/status/2130825738446078054",
+     "d": "x.com",
+     "x": "https://x.com/Google/status/2130825738446078054",
+     "h": "Google"
+    },
+    {
+     "t": "Update: Early-access Tesla Cybercab rides have started in Miami",
+     "u": "https://x.com/SawyerMerritt/status/2130887123444117632",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2130887123444117632",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Tesla's unsupervised Cybercab V1.5 spotted on a Miami highway; rides go live tomorrow",
+     "u": "https://x.com/SawyerMerritt/status/2130850615488094244",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2130850615488094244",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Google rolls out its Gemini agent for business globally",
+     "u": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html?__source=twitter%7Ctech&taid=6b196a5c1878d90001a1a7b9&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "cnbc.com",
+     "x": "https://x.com/sundarpichai/status/2130707563381694577",
+     "h": "sundarpichai"
+    },
+    {
+     "t": "Microsoft opens its archives, starting with a Windows XP guitar",
+     "u": "https://x.com/Microsoft/status/2130763905878405271",
+     "d": "x.com",
+     "x": "https://x.com/Microsoft/status/2130763905878405271",
+     "h": "Microsoft"
+    },
+    {
+     "t": "House passes a bipartisan bill banning Chinese vehicles from the U.S. through at least 2042",
+     "u": "https://x.com/SawyerMerritt/status/2130787760977903989",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2130787760977903989",
+     "h": "SawyerMerritt"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "NGINX CVE-2026-141133: unauthenticated memory disclosure in the core HTTP module",
+     "u": "https://cybersecuritynews.com/nginx-vulnerability-expose-memory/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2130889101251695004",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "Update: NemesIIS (CVE-2026-142748): Huntress count passes 532 servers at about 465 organizations; UK NCSC urges isolation",
+     "u": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet?utm_source=twitter&utm_medium=social&utm_campaign=cy26-12-camp-multi-global-broad-all-x-x-x-security_blog&hnt=ihgbmxbgrtpk",
+     "d": "huntress.com",
+     "x": "https://x.com/HuntressLabs/status/2130710953868357668",
+     "h": "HuntressLabs"
+    },
+    {
+     "t": "Update: NemesIIS (CVE-2026-142748): CrowdStrike says attackers are stealing ASP.NET machine keys to keep access after patching",
+     "u": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/?utm_language=en-us&utm_medium=soc&utm_source=twtr&utm_term=spklr&utm_content=23196582432&utm_campaign=threat+intel&utm_activation=content%3A+crowdstrike+blog",
+     "d": "crowdstrike.com",
+     "x": "https://x.com/CrowdStrike/status/2130827023559901265",
+     "h": "CrowdStrike"
+    },
+    {
+     "t": "Update: NemesIIS (CVE-2026-142748): Huntress sees 400+ IIS servers hit across about 200 organizations",
+     "u": "https://x.com/HuntressLabs/status/2130673537941659758",
+     "d": "x.com",
+     "x": "https://x.com/HuntressLabs/status/2130673537941659758",
+     "h": "HuntressLabs"
+    },
+    {
+     "t": "HashiCorp confirms unauthorized access within HCP Terraform",
+     "u": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+     "d": "status.hashicorp.com",
+     "x": "https://x.com/CharlieEriksen/status/2130714387212382604",
+     "h": "CharlieEriksen"
+    },
+    {
+     "t": "\"Use-After-Rebirth\": new TCP socket bug class takes an untrusted app to root on Galaxy S26 Ultra",
+     "u": "https://github.com/V4bel/UAR",
+     "d": "github.com",
+     "x": "https://x.com/v4bel/status/2130709849898135560",
+     "h": "v4bel"
+    },
+    {
+     "t": "Microsoft Sysinternals update: ProcMon gets agent skills, Sysmon gets a Rust implementation",
+     "u": "https://learn.microsoft.com/en-us/sysinternals/",
+     "d": "learn.microsoft.com",
+     "x": "https://x.com/Sysinternals/status/2130816691387163095",
+     "h": "Sysinternals"
+    },
+    {
+     "t": "Update: Woolworths told investors months before its hack that it was testing against AI-driven attacks",
+     "u": "https://x.com/cameronwilson/status/2130833218198794646",
+     "d": "x.com",
+     "x": "https://x.com/cameronwilson/status/2130833218198794646",
+     "h": "cameronwilson"
+    },
+    {
+     "t": "Update: HashiCorp confirms its hosted Terraform environment was compromised and suspends hosted services",
+     "u": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/mattjay/status/2130790769258909821",
+     "h": "mattjay"
+    },
+    {
+     "t": "Update: NemesIIS (CVE-2026-142748): Unit 42 sees 1.2M exposed ASP.NET instances; attackers now drop TDGate, FinalNimAgent and Mallox ransomware",
+     "u": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/?utm_campaign=u42+research_nemesiis-cve-2026-142748&utm_source=twitter&utm_medium=social&utm_content=1796854285",
+     "d": "unit42.paloaltonetworks.com",
+     "x": "https://x.com/Unit42_Intel/status/2130793374542123041",
+     "h": "Unit42_Intel"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Los Angeles man killed in Huntington Beach hit-and-run crash, police say",
+     "u": "https://www.cbsnews.com/losangeles/news/huntington-beach-boulevard-deadly-hit-and-run-crash-los-angeles-man-killed-beach-heil-avenue/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "HBPD seeks public\u2019s help locating fatal hit-and-run suspect, damaged vehicle",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMU4yS25CM0FnWXZmNjJmTTdoREpkTi11Rjl4SjQ3alI1azdzdy1LYjNvYlotQUVjN0tzZXpqckVoclo1cHN0MFpWZWRVQnhoUDJQOWpFRUtveklkajNwZGNvaFdrS1BoZk01ZGZrekp2YllabWtjcEtyckMzMks0NHlsaFU1NDFRX1pNSnBieHZ2ZXU3bGpvdERObWVuSFk1d0EtY1NYVjhoeW1PaEotNTZLMUhvUjFYaUdQUWREdTRkYllPYUVmeWpR?oc=5",
+     "d": "latimes.com"
+    },
+    {
+     "t": "Convicted child killer charged with 14-year-old Southern California boy's murder in 1977",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlZYNUlSRnAxZVBSZ04xeXVyNGZBSUhQQS1heGx4M1J2M2Q1cV94czVyUl9xVE1IZEpGbF9KMGRic09GQUdCZWdvS1RlVE9fcWtZZkNDMkhlTkFLWWNaVlBFbF9TYld3ZHgyQlQ3ZVEzX1RIU1VGVEd3LTNNcmR4bldlMnNTZ3F3dGx1RVBWdzhKNjI3M2F6NldrWDRxN3ZZVF84RDJBZ29OOUYwMVVNRTJOVV8tNHV2X1ZkSHZTSFo5ZHdN?oc=5",
+     "d": "cbsnews.com"
+    }
+   ]
+  }
+ ]
+}
