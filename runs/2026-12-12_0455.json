@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-12_0455",
+ "stamp": "2026-12-12 04:55",
+ "date": "2026-12-12",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "OpenAI launches GPT-6.3 Astra, its new flagship for coding, design and professional work",
+     "u": "https://x.com/OpenAI/status/2131466959531442389",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2131466959531442389",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Anthropic co-founder Tom Brown gives Anthropic shares to nearly 20 million American children",
+     "u": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+     "d": "techcrunch.com",
+     "x": "https://x.com/NotTomBrown/status/2131402783832056235",
+     "h": "NotTomBrown"
+    },
+    {
+     "t": "Thinking Machines releases Inkling 2 Mini Base for open alignment research",
+     "u": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+     "d": "thinkingmachines.ai",
+     "x": "https://x.com/thinkymachines/status/2131512385060155713",
+     "h": "thinkymachines"
+    },
+    {
+     "t": "Google pauses its work with AI data labeler Mercor",
+     "u": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+     "d": "forbes.com",
+     "x": "https://x.com/RashiShrivast18/status/2131524202494824745",
+     "h": "RashiShrivast18"
+    },
+    {
+     "t": "Update: IBM's CEO reportedly vetoed HashiCorp's public updates as the intrusion passes 52 hours",
+     "u": "https://codeant.ai/security-research/hashicorp-ci-bot-compromise-github-actions-secrets",
+     "d": "codeant.ai",
+     "x": "https://x.com/GergelyOrosz/status/2131474363119800642",
+     "h": "GergelyOrosz"
+    },
+    {
+     "t": "Update: OpenAI triples GPT-6.3 Astra rate limits as benchmarks put it near the top at a fraction of the cost",
+     "u": "https://x.com/ChatGPT/status/2131516978896703535",
+     "d": "x.com",
+     "x": "https://x.com/ChatGPT/status/2131516978896703535",
+     "h": "ChatGPT"
+    },
+    {
+     "t": "Large explosion at the Prva Iskra defense factory near Belgrade, Serbia; casualties reported, evacuations under way",
+     "u": "https://x.com/WBC24News/status/2131610869624930521",
+     "d": "x.com",
+     "x": "https://x.com/WBC24News/status/2131610869624930521",
+     "h": "WBC24News"
+    },
+    {
+     "t": "Tesla brings FSD (Supervised) to South America and registers a record 337 Cybercabs in a day",
+     "u": "https://x.com/SawyerMerritt/status/2131558618168271246",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2131558618168271246",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Update: Hundreds of Cybercabs spotted at Giga Texas, and a document lists a $29,990 price (unconfirmed)",
+     "u": "https://x.com/JoeTegtmeyer/status/2131444385573454265",
+     "d": "x.com",
+     "x": "https://x.com/JoeTegtmeyer/status/2131444385573454265",
+     "h": "JoeTegtmeyer"
+    },
+    {
+     "t": "Update: The open-weights fight heats up as Calacanis accuses Anthropic of \"fear tactics\"",
+     "u": "https://x.com/theallinpod/status/2131605163206922574",
+     "d": "x.com",
+     "x": "https://x.com/theallinpod/status/2131605163206922574",
+     "h": "theallinpod"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+     "u": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+     "d": "npr.org"
+    },
+    {
+     "t": "Kentucky farmers face another crop shift after hemp falls short of replacing tobacco",
+     "u": "https://www.npr.org/2026/12/12/nx-s1-6070970/kentucky-farmers-face-another-crop-shift-after-hemp-falls-short-of-replacing-tobacco",
+     "d": "npr.org"
+    },
+    {
+     "t": "Federal prosecutors seek life sentence for Luigi Mangione",
+     "u": "https://www.cbsnews.com/news/luigi-mangione-life-sentence-trial-united-healthcare/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "What to Know About the Attack on a Milwaukee Mosque",
+     "u": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "We traced the path of a bootleg weight-loss drug. Here's where it led.",
+     "u": "https://www.cbsnews.com/news/weight-loss-drug-retatrutide-source-investigation/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "News Quiz for Dec. 12, 2026",
+     "u": "https://www.wsj.com/us-news/news-quiz-for-dec-12-2026-b8ed08e0?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "The Final Midterms: What to Know About Louisiana\u2019s House Runoffs on Saturday.",
+     "u": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+     "u": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Trump Expands Use of Political Appointees Across Federal Government",
+     "u": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+     "u": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "UK MP Zarah Sultana quits the Your Party she founded with Jeremy Corbyn",
+     "u": "https://www.bbc.com/news/articles/cq2e8l7mvkelo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_type=web_link&at_link_origin=BBCNews&at_format=link&at_medium=social&at_bbc_team=editorial&at_campaign=Social_Flow&at_link_id=2BFD8476-F5B6-11F1-95C3-8B4E5AA1DFCF&at_campaign_type=owned&at_ptr_name=twitter",
+     "d": "bbc.com",
+     "x": "https://x.com/BBCNews/status/2131523697244614770",
+     "h": "BBCNews"
+    },
+    {
+     "t": "Trump aides see a chance to reboot with Israel under Eisenkot after Trump grew weary of Netanyahu",
+     "u": "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/CNN/status/2131562197893489040",
+     "h": "CNN"
+    },
+    {
+     "t": "Report: Kash Patel took $25,000 from a Russia-linked firm for an anti-FBI TV series",
+     "u": "https://www.motherjones.com/politics/2025/02/kash-patel-fbi-trump-tucker-carlson-russia-ukraine-putin/",
+     "d": "motherjones.com",
+     "x": "https://x.com/MotherJones/status/2131483011203862816",
+     "h": "MotherJones"
+    },
+    {
+     "t": "Update: Senate gives final passage to stopgap funding bill 82-14, averting a shutdown; Trump expected to sign",
+     "u": "https://www.cnn.com/2026/12/11/politics/government-shutdown-senate-vote?Date=20261212&Profile=CNNPolitics&utm_content=1797041209&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2131571599488799015",
+     "h": "CNN"
+    },
+    {
+     "t": "Update: Milwaukee mosque gunman identified as a 19-year-old wearing a swastika on his armor; police call it a targeted attack",
+     "u": "https://x.com/CBSNews/status/2131518824566698450",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2131518824566698450",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Pope Leo calls clerical abuse a crime and urges cooperation with police",
+     "u": "https://www.washingtonpost.com/world/2026/12/11/pope-calls-clerics-go-beyond-legal-obligations-report-abuse/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2131437627060441276",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Trump appointee at the State Department charged with stealing government data",
+     "u": "https://www.politico.com/news/2026/12/11/state-dept-government-data-01208035",
+     "d": "politico.com",
+     "x": "https://x.com/politico/status/2131536453180027198",
+     "h": "politico"
+    },
+    {
+     "t": "Investigation: Dow Chemical plant near New Orleans released over 40 tons of a toxic chemical",
+     "u": "https://x.com/MotherJones/status/2131569767685177768",
+     "d": "x.com",
+     "x": "https://x.com/MotherJones/status/2131569767685177768",
+     "h": "MotherJones"
+    },
+    {
+     "t": "Report: US military action aimed at regime change in Cuba awaits approval",
+     "u": "https://www.theatlantic.com/national-security/2026/12/cuba-regime-venezuela-trump/689758/?utm_source=twitter&utm_campaign=the-atlantic&utm_medium=social&utm_content=edit-promo",
+     "d": "theatlantic.com",
+     "x": "https://x.com/TheAtlantic/status/2131518398689419410",
+     "h": "TheAtlantic"
+    },
+    {
+     "t": "Senate Democrats demand answers on $300 million in TikTok settlement money for Trump projects",
+     "u": "https://www.washingtonpost.com/politics/2026/12/11/democrats-demand-doj-explain-why-tiktok-money-diverted-trump-construction-projects/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2131445169689952492",
+     "h": "washingtonpost"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "OpenAI launches GPT-6.3 Astra, its new flagship for coding, professional work and design",
+     "u": "https://x.com/OpenAIDevs/status/2131467777986945381",
+     "d": "x.com",
+     "x": "https://x.com/OpenAIDevs/status/2131467777986945381",
+     "h": "OpenAIDevs"
+    },
+    {
+     "t": "OpenAI resets usage limits on GPT-6.3 Astra launch day",
+     "u": "https://x.com/thsottiaux/status/2131602423676641488",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2131602423676641488",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "Grok Bot can now be pointed at anything on your screen",
+     "u": "https://x.com/bot/status/2131436802481467495",
+     "d": "x.com",
+     "x": "https://x.com/bot/status/2131436802481467495",
+     "h": "bot"
+    },
+    {
+     "t": "New \"persistent mode\" lets GPT-6.3 Astra work for days on hard tasks",
+     "u": "https://x.com/thsottiaux/status/2131473806346813510",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2131473806346813510",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "HeyGen videos now post directly to TikTok, Instagram, YouTube and LinkedIn",
+     "u": "https://app.heygen.com/publish",
+     "d": "app.heygen.com",
+     "x": "https://x.com/HeyGen/status/2131448950498709618",
+     "h": "HeyGen"
+    },
+    {
+     "t": "LTX-2.5 enters private preview on uRun with video you steer while it generates",
+     "u": "https://x.com/ltx_io/status/2131437247836705133",
+     "d": "x.com",
+     "x": "https://x.com/ltx_io/status/2131437247836705133",
+     "h": "ltx_io"
+    },
+    {
+     "t": "Update: open-weights backers send a message to Congress over the TRACE Act",
+     "u": "https://x.com/i/status/2131458851761172516",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131458851761172516",
+     "h": "i"
+    },
+    {
+     "t": "Debate over Anthropic and open weights heats up",
+     "u": "https://x.com/Jason/status/2131488077084271022",
+     "d": "x.com",
+     "x": "https://x.com/Jason/status/2131488077084271022",
+     "h": "Jason"
+    },
+    {
+     "t": "Artificial Analysis: GPT-6.3 Astra scores 96 on AA-Robotics",
+     "u": "https://x.com/ArtificialAnlys/status/2131542968603668871",
+     "d": "x.com",
+     "x": "https://x.com/ArtificialAnlys/status/2131542968603668871",
+     "h": "ArtificialAnlys"
+    },
+    {
+     "t": "Swift Qwen4-35B-A3B open-sourced: 2.5x faster and fewer tokens than the base",
+     "u": "https://x.com/i/status/2131473449088393430",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131473449088393430",
+     "h": "i"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Turnstone raises $500K from YC to route agent work across your existing AI plans",
+     "u": "https://x.com/i/status/2131073646244581875",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131073646244581875",
+     "h": "i"
+    },
+    {
+     "t": "RMFG raises a $7M seed led by DTX Ventures, with Patrick Collison joining",
+     "u": "https://x.com/i/status/2131469238632165588",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131469238632165588",
+     "h": "i"
+    },
+    {
+     "t": "Update: GPT-6.3 Astra reviews tilt model sentiment toward OpenAI",
+     "u": "https://x.com/i/status/2131577887836791036",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131577887836791036",
+     "h": "i"
+    },
+    {
+     "t": "\"San Anthropica\": Valley mood sours despite record AI wealth",
+     "u": "https://x.com/lessin/status/2131433705742934450",
+     "d": "x.com",
+     "x": "https://x.com/lessin/status/2131433705742934450",
+     "h": "lessin"
+    },
+    {
+     "t": "Vanta hits $400M ARR, adding its fourth $100M in seven months",
+     "u": "https://x.com/i/status/2130309827486499138",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2130309827486499138",
+     "h": "i"
+    },
+    {
+     "t": "Series A bar keeps rising; seed down-rounds spread among YC alumni",
+     "u": "https://x.com/jamiequint/status/2131461231588598010",
+     "d": "x.com",
+     "x": "https://x.com/jamiequint/status/2131461231588598010",
+     "h": "jamiequint"
+    },
+    {
+     "t": "Open-weight models expected to stay close to the frontier in 2027",
+     "u": "https://x.com/i/status/2131571108306657763",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131571108306657763",
+     "h": "i"
+    },
+    {
+     "t": "Karman Industries raises $320M Series B at a $1.6B valuation for water-free data center cooling",
+     "u": "https://x.com/i/status/2131400482296091032",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131400482296091032",
+     "h": "i"
+    },
+    {
+     "t": "Athanor comes out of stealth with a working pilot for critical-chemical production",
+     "u": "https://x.com/i/status/2131485421792112955",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131485421792112955",
+     "h": "i"
+    },
+    {
+     "t": "A mobile app at an $80M run rate with three employees and an AI-agent fleet",
+     "u": "https://x.com/gregisenberg/status/2131439065803444528",
+     "d": "x.com",
+     "x": "https://x.com/gregisenberg/status/2131439065803444528",
+     "h": "gregisenberg"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Starlink Mini 2 adds a built-in battery",
+     "u": "https://x.com/elonmusk/status/2131564147037114842",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2131564147037114842",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Musk, Calacanis and others slam Bill Gates over media funding",
+     "u": "https://x.com/elonmusk/status/2131494613324120068",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2131494613324120068",
+     "h": "elonmusk"
+    },
+    {
+     "t": "OpenAI launches GPT-6.3 Astra and triples subscription limits",
+     "u": "https://x.com/sama/status/2131470192236515461",
+     "d": "x.com",
+     "x": "https://x.com/sama/status/2131470192236515461",
+     "h": "sama"
+    },
+    {
+     "t": "Elon Musk: agents will use 1,000x more tokens than humans within 2\u20133 years",
+     "u": "https://x.com/elonmusk/status/2131482624455745896",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2131482624455745896",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Boring Company's Prufrock-1 finishes its 8th Vegas tunnel",
+     "u": "https://x.com/boringcompany/status/2131578918113354158",
+     "d": "x.com",
+     "x": "https://x.com/boringcompany/status/2131578918113354158",
+     "h": "boringcompany"
+    },
+    {
+     "t": "Valve puts toxic Deadlock players on Santa's naughty list",
+     "u": "https://x.com/Pirat_Nation/status/2131450189739389403",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2131450189739389403",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "David Sacks: \"Dario owns Washington,\" makes the case for open models",
+     "u": "https://x.com/DavidSacks/status/2131587244045877295",
+     "d": "x.com",
+     "x": "https://x.com/DavidSacks/status/2131587244045877295",
+     "h": "DavidSacks"
+    },
+    {
+     "t": "Mart\u00edn Varsavsky builds a 1.6 TB offline \"survival\" knowledge drive",
+     "u": "https://x.com/martinvars/status/2131448938766950687",
+     "d": "x.com",
+     "x": "https://x.com/martinvars/status/2131448938766950687",
+     "h": "martinvars"
+    },
+    {
+     "t": "Clair Obscur director uses Game Awards moment to ask Capcom for Devil May Cry 6",
+     "u": "https://x.com/Pirat_Nation/status/2131494238021992938",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2131494238021992938",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Google adds a DeepMind cancer research fellowship",
+     "u": "https://x.com/Google/status/2131446803035807934",
+     "d": "x.com",
+     "x": "https://x.com/Google/status/2131446803035807934",
+     "h": "Google"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Update: Microsoft confirms active exploitation of NemesIIS (CVE-2026-142748) and IIS flaw CVE-2026-105519",
+     "u": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/?utm_campaign=u42+research_nemesiis-cve-2026-142748&utm_source=linkedin,twitter&utm_medium=social&utm_content=1797023876",
+     "d": "unit42.paloaltonetworks.com",
+     "x": "https://x.com/msftsecresponse/status/2131515659377136039",
+     "h": "msftsecresponse"
+    },
+    {
+     "t": "Nightmare Eclipse, the researcher behind this year's Windows zero-day drops, has reportedly died",
+     "u": "https://x.com/T3chFalcon/status/2131470681556607444",
+     "d": "x.com",
+     "x": "https://x.com/T3chFalcon/status/2131470681556607444",
+     "h": "T3chFalcon"
+    },
+    {
+     "t": "Deloitte says US employee payroll data was affected by a cybersecurity incident",
+     "u": "https://www.reuters.com/technology/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-2026-12-11/?taid=6b1c8b04833b2c0001fca79b&utm_campaign=trueAnthem:+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+     "d": "reuters.com",
+     "x": "https://x.com/Reuters/status/2131535787099369889",
+     "h": "Reuters"
+    },
+    {
+     "t": "Update: Microsoft says attackers are using the ARTEX agentic framework to exploit NemesIIS",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+     "d": "microsoft.com",
+     "x": "https://x.com/msftsecurity/status/2131618577321279914",
+     "h": "msftsecurity"
+    },
+    {
+     "t": "Over-the-air RCE zero-day published for Baofeng DM-32 DMR radios",
+     "u": "https://github.com/MAVProxyUser/BaoFengMemoryCorruption",
+     "d": "github.com",
+     "x": "https://x.com/hackerfantastic/status/2131500423194542242",
+     "h": "hackerfantastic"
+    },
+    {
+     "t": "Czech government shuts down IT systems to contain a cyberattack",
+     "u": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2131454136931561697",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "GPT-6.3 Astra nearly saturates a researcher's Chrome V8 exploitability eval",
+     "u": "https://x.com/itszn13/status/2131471881278837051",
+     "d": "x.com",
+     "x": "https://x.com/itszn13/status/2131471881278837051",
+     "h": "itszn13"
+    },
+    {
+     "t": "FinCEN was hacked more than two weeks ago and key systems are still down",
+     "u": "https://www.occrp.org/en/news/cybersecurity-incident-continues-to-hamper-key-us-treasury-reporting-portal?utm_source=twitter&utm_medium=social&utm_campaign=automated",
+     "d": "occrp.org",
+     "x": "https://x.com/IdeaGov/status/2131488463602303168",
+     "h": "IdeaGov"
+    },
+    {
+     "t": "White House NSPM-19 sets binding deadlines for federal cyber defenses against AI attacks",
+     "u": "https://insidecybersecurity.com/daily-news/trump-issues-national-security-memorandum-bolster-artificial-intelligence-security",
+     "d": "insidecybersecurity.com",
+     "x": "https://x.com/nicoleperlroth/status/2131552251508666596",
+     "h": "nicoleperlroth"
+    },
+    {
+     "t": "National Park Service resets employee passwords after an \"active security incident\"",
+     "u": "https://www.nextgov.com/cybersecurity/2026/12/national-park-service-faces-active-security-incident-and-orders-password-reset/417751/",
+     "d": "nextgov.com",
+     "x": "https://x.com/ddimolfetta/status/2131529224121159930",
+     "h": "ddimolfetta"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Goldenwest Surf Report, Surf Forecast and Surf Cam",
+     "u": "https://www.surfline.com/surf-report/north-hb-streets/5842041f4e65fad6a77088ea?camId=58a37701c9d273fd4f581bf0",
+     "d": "surfline.com"
+    },
+    {
+     "t": "PCOC (CO-OP) Boys JV Soccer @ Ocean View",
+     "u": "https://www.maxpreps.com/ca/soccer/match/ocean-view-huntington-beach-vs-pacifica-christian-oc-newport-beach/jv/12-18-2026/?c=af0db4f9-73ae-4574-b75b-d4d16a45a8fe",
+     "d": "maxpreps.com"
+    },
+    {
+     "t": "La Serna Girls Varsity Water Polo @ Huntington Beach",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcG4tTGRkWVpCSldxSjNXUFRUdU40MTVRRkQtSTFMX29PeEl3Z2J1enIyNUNzb1htOUl1N3U5Z2xNTkhsVWhPekRYVXluempXY3lhT2h4SXF5MzkzMGFhdmtJMUYyd20xaDZIMGxEdkNtc254SlVnTndxYWJPWXdxOGVXRnhOZUJFZFFteDhtdWtfcXNJOFd5OEtPTWxZWWxwX2NjZ1dUSXdhakJRY3pCVnRrb2w1QjlvQ3JaUXNJbVNWUHo3QUpqNUJqRG5VRjNXOU1aNA?oc=5",
+     "d": "maxpreps.com"
+    }
+   ]
+  }
+ ]
+}
