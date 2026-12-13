@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-13_0501",
+ "stamp": "2026-12-13 05:01",
+ "date": "2026-12-13",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Update: Super Heavy Booster 23 completes a full-duration static fire ahead of Starship Flight 16",
+     "u": "https://x.com/elonmusk/status/2131816697417924914",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2131816697417924914",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: The open-weights fight escalates as David Sacks blames closed models for the Hugging Face incident; an unconfirmed \"TRACE Act\" claim spreads",
+     "u": "https://x.com/DavidSacks/status/2131789822461370401",
+     "d": "x.com",
+     "x": "https://x.com/DavidSacks/status/2131789822461370401",
+     "h": "DavidSacks"
+    },
+    {
+     "t": "Update: OpenAI posts twelve math manuscripts, including claimed work on the abc conjecture and the extended Riemann hypothesis",
+     "u": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+     "d": "github.com",
+     "x": "https://x.com/danintheory/status/2131803672946630736",
+     "h": "danintheory"
+    },
+    {
+     "t": "OpenAI says GPT-6.3 Astra speeds are back on target after record adoption",
+     "u": "https://x.com/thsottiaux/status/2131869234397696476",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2131869234397696476",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "Theo: GPT-6.3 Astra retakes the cost-performance lead from Claude Opus 5.5",
+     "u": "https://x.com/theo/status/2131896578692776210",
+     "d": "x.com",
+     "x": "https://x.com/theo/status/2131896578692776210",
+     "h": "theo"
+    },
+    {
+     "t": "Will DePue: six Chinese labs tied to export-barred Blackwell GPUs, with clusters inside mainland China",
+     "u": "https://x.com/willdepue/status/2131865781931753511",
+     "d": "x.com",
+     "x": "https://x.com/willdepue/status/2131865781931753511",
+     "h": "willdepue"
+    },
+    {
+     "t": "Update: Florida braces for rounds of severe storms and flooding Sunday through Tuesday, many after dark",
+     "u": "https://x.com/MattDevittWX/status/2131929719582945637",
+     "d": "x.com",
+     "x": "https://x.com/MattDevittWX/status/2131929719582945637",
+     "h": "MattDevittWX"
+    },
+    {
+     "t": "GPT-6.3 Astra debuts at #2 on Arena's Agent Arena Index and reaches Perplexity and GitLab; demand slows plan speeds",
+     "u": "https://x.com/arena/status/2131844160198148415",
+     "d": "x.com",
+     "x": "https://x.com/arena/status/2131844160198148415",
+     "h": "arena"
+    },
+    {
+     "t": "Update: OpenAI and Anthropic reportedly reached ERH by very different mathematical routes",
+     "u": "https://x.com/tszzl/status/2131971564229021815",
+     "d": "x.com",
+     "x": "https://x.com/tszzl/status/2131971564229021815",
+     "h": "tszzl"
+    },
+    {
+     "t": "Update: Florida braces for rounds of severe storms Sunday through Tuesday, with possible strong tornadoes after dark",
+     "u": "https://x.com/MattDevittWX/status/2131797536746672238",
+     "d": "x.com",
+     "x": "https://x.com/MattDevittWX/status/2131797536746672238",
+     "h": "MattDevittWX"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+     "u": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+     "d": "npr.org"
+    },
+    {
+     "t": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+     "u": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+     "d": "npr.org"
+    },
+    {
+     "t": "After Milwaukee Shooting, Mosques Grapple With How to Protect Worshipers",
+     "u": "https://www.nytimes.com/2026/12/13/us/milwaukee-shooting-mosque-security-measures.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "A Mapmaker Vanished in 1928. His Granddaughter\u2019s Hobby Solved the Mystery.",
+     "u": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "TMZ Is Humanizing Congress, One iPhone Interview at a Time",
+     "u": "https://www.nytimes.com/2026/12/13/us/politics/tmz-dc-congress.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "14 Numbers That Tell the Story of the 2026 Midterm Elections",
+     "u": "https://www.nytimes.com/2026/12/13/us/politics/midterm-elections-by-the-numbers.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Epstein Connected Dozens of Men to Women He Abused",
+     "u": "https://www.nytimes.com/video/us/100000011014415/epstein-files-investigation-connections.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+     "u": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+     "d": "npr.org"
+    },
+    {
+     "t": "Police say man used a suitcase to conceal missing fianc\u00e9e's body",
+     "u": "https://www.cbsnews.com/news/laura-costa-luis-akay-nj-woman-vanishes-suitcase-to-conceal-body-48-hours/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+     "u": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Abhishek Banerjee calls the attack on his convoy \"state-sponsored terrorism\" as West Bengal tensions rise",
+     "u": "https://ptivideos.com",
+     "d": "ptivideos.com",
+     "x": "https://x.com/PTI_News/status/2131808531313778699",
+     "h": "PTI_News"
+    },
+    {
+     "t": "Post-Ipsos poll: record-low 11% strongly approve of Trump",
+     "u": "https://x.com/washingtonpost/status/2131917039887421853",
+     "d": "x.com",
+     "x": "https://x.com/washingtonpost/status/2131917039887421853",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Report: a US adversary hacked the Pentagon's cyber operations command",
+     "u": "https://www.thedailybeast.com/trumps-super-intelligence-drive-hit-by-humiliating-hack?utm_source=twitter_owned_snd&utm_medium=twitter&utm_campaign=owned_social&utm_source=twitter_owned_snd&utm_medium=twitter&utm_campaign=owned_social",
+     "d": "thedailybeast.com",
+     "x": "https://x.com/thedailybeast/status/2131934678273732819",
+     "h": "thedailybeast"
+    },
+    {
+     "t": "Congress has days left to pass national security priorities",
+     "u": "https://www.washingtonpost.com/national-security/2026/12/12/congress-faces-logjam-over-pentagon-policy-bill-fisa-with-days-left-this-year/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2131924585129857220",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "El Ni\u00f1o sets ocean temperature records for 195 days straight",
+     "u": "https://www.washingtonpost.com/weather/2026/12/12/where-el-nios-peak-intensity-will-mean-trouble-us/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2131833986095710379",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Tens of thousands protest across Germany after the far right takes power in Saxony-Anhalt",
+     "u": "https://www.france24.com/en/live-news/20261212-germans-hold-mass-protests-against-far-right?check_logged_in=1",
+     "d": "france24.com",
+     "x": "https://x.com/AFP/status/2131849134055235660",
+     "h": "AFP"
+    },
+    {
+     "t": "Judge indefinitely blocks Trump's D.C. golf course renovation",
+     "u": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094?taid=6b1e2a2cdc617b000152dc19&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "nbcnews.com",
+     "x": "https://x.com/BreakingNews/status/2131981557321580775",
+     "h": "BreakingNews"
+    },
+    {
+     "t": "Calls grow for Canada's Governor General to go over Israel genocide comments",
+     "u": "https://nationalpost.com/news/arbour-cant-stay-as-governor-general-after-israel-genocide-comments-former-opposition-leader-mulcair-says/",
+     "d": "nationalpost.com",
+     "x": "https://x.com/nationalpost/status/2131917065166389347",
+     "h": "nationalpost"
+    },
+    {
+     "t": "Detainees stage hunger strikes and protests at ICE facilities",
+     "u": "https://www.washingtonpost.com/immigration/2026/12/12/ice-detainees-staging-hunger-strikes-protests-decry-conditions-advocates-say/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2131879280632005052",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Louisiana holds House runoffs in two Republican districts where Democrats ran close",
+     "u": "https://www.washingtonpost.com/elections/results/2026/12/12/louisiana-house-districts-5-6-runoff-election-results-2026-live-updates/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2131849086013763654",
+     "h": "washingtonpost"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "GPT-6.3 Astra week one: 500 free Pro months on offer as users split on trust",
+     "u": "https://x.com/thsottiaux/status/2131982894872789205",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2131982894872789205",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "@OfficialLoganK: Neon API usage is surging",
+     "u": "https://x.com/OfficialLoganK/status/2131968742959833277",
+     "d": "x.com",
+     "x": "https://x.com/OfficialLoganK/status/2131968742959833277",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "Grok Bot can now see live restaurant availability",
+     "u": "https://x.com/bot/status/2131832930519711874",
+     "d": "x.com",
+     "x": "https://x.com/bot/status/2131832930519711874",
+     "h": "bot"
+    },
+    {
+     "t": "OpenClaw rallies an \"open weight models are free speech\" campaign",
+     "u": "https://x.com/openclaw/status/2131936434370269620",
+     "d": "x.com",
+     "x": "https://x.com/openclaw/status/2131936434370269620",
+     "h": "openclaw"
+    },
+    {
+     "t": "Sabi partners with AMD to run BrainLLM on local chips",
+     "u": "https://x.com/sabi/status/2131811357247058147",
+     "d": "x.com",
+     "x": "https://x.com/sabi/status/2131811357247058147",
+     "h": "sabi"
+    },
+    {
+     "t": "Google brings Gemini 4 to Notebook",
+     "u": "https://x.com/Gemini_Notebook/status/2131796227692114383",
+     "d": "x.com",
+     "x": "https://x.com/Gemini_Notebook/status/2131796227692114383",
+     "h": "Gemini_Notebook"
+    },
+    {
+     "t": "Google's week: Nano Banana 3 image layers and a multiplayer Gemini Agent that runs rival models",
+     "u": "https://x.com/Saboo_Shubham_/status/2131838899165212864",
+     "d": "x.com",
+     "x": "https://x.com/Saboo_Shubham_/status/2131838899165212864",
+     "h": "Saboo_Shubham_"
+    },
+    {
+     "t": "Astra demos spread: an immune-cell simulator, a Bach-style fugue and a game with 150,000 players",
+     "u": "https://x.com/gdb/status/2131799584922103902",
+     "d": "x.com",
+     "x": "https://x.com/gdb/status/2131799584922103902",
+     "h": "gdb"
+    },
+    {
+     "t": "Virginia governor proposes power to restrict compute for \"dangerous\" AI models",
+     "u": "https://x.com/AndrewCurran_/status/2131919165363806394",
+     "d": "x.com",
+     "x": "https://x.com/AndrewCurran_/status/2131919165363806394",
+     "h": "AndrewCurran_"
+    },
+    {
+     "t": "BCA's Peter Berezin: if AI capex peaks next year, stocks may already have peaked",
+     "u": "https://x.com/PeterBerezinBCA/status/2131905806056763439",
+     "d": "x.com",
+     "x": "https://x.com/PeterBerezinBCA/status/2131905806056763439",
+     "h": "PeterBerezinBCA"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Thesis: agents fine-tuning open models will undercut paying per token",
+     "u": "https://x.com/i/status/2131476810462355523",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131476810462355523",
+     "h": "i"
+    },
+    {
+     "t": "Investor meets a two-year-old company at $167M ARR on $17.5M raised",
+     "u": "https://x.com/i/status/2131925035497738672",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131925035497738672",
+     "h": "i"
+    },
+    {
+     "t": "Tesla Cybercabs spreading in Miami (bullish on robotaxis, continuing)",
+     "u": "https://x.com/i/status/2131888986729877673",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131888986729877673",
+     "h": "i"
+    },
+    {
+     "t": "Should startups pay the lead investor's legal fees?",
+     "u": "https://x.com/i/status/2131878437866623023",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131878437866623023",
+     "h": "i"
+    },
+    {
+     "t": "886 Studios offers $100K to founders YC rejected",
+     "u": "https://x.com/i/status/2131758471825797449",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131758471825797449",
+     "h": "i"
+    },
+    {
+     "t": "Evan Conrad on why GPU financing shapes AI startup economics",
+     "u": "https://x.com/i/status/2131882417258717232",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131882417258717232",
+     "h": "i"
+    },
+    {
+     "t": "Hugging Face backs the Left to Solve math project",
+     "u": "https://x.com/i/status/2131697670141923349",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131697670141923349",
+     "h": "i"
+    },
+    {
+     "t": "Agent token prices fell 88% this year (bullish, continuing)",
+     "u": "https://x.com/i/status/2131791947857846670",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131791947857846670",
+     "h": "i"
+    },
+    {
+     "t": "YC partner seeks spare Blackwell clusters for a short-term compute market",
+     "u": "https://x.com/i/status/2131827910021406823",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131827910021406823",
+     "h": "i"
+    },
+    {
+     "t": "Cognition at $78B shows how big tiny AI-native teams can get",
+     "u": "https://x.com/i/status/2131842309373473099",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131842309373473099",
+     "h": "i"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "BNB Chain starts moving to post-quantum cryptography",
+     "u": "https://x.com/cz_binance/status/2131973487019589902",
+     "d": "x.com",
+     "x": "https://x.com/cz_binance/status/2131973487019589902",
+     "h": "cz_binance"
+    },
+    {
+     "t": "iPhone Duo battery life sparks debate",
+     "u": "https://x.com/markgurman/status/2131871487078600944",
+     "d": "x.com",
+     "x": "https://x.com/markgurman/status/2131871487078600944",
+     "h": "markgurman"
+    },
+    {
+     "t": "Chamath: most AI work is turning into a commodity market",
+     "u": "https://x.com/chamath/status/2131820605733556583",
+     "d": "x.com",
+     "x": "https://x.com/chamath/status/2131820605733556583",
+     "h": "chamath"
+    },
+    {
+     "t": "@Jason: billionaire-funded journalism is \"dirty\"",
+     "u": "https://x.com/Jason/status/2131853360135356420",
+     "d": "x.com",
+     "x": "https://x.com/Jason/status/2131853360135356420",
+     "h": "Jason"
+    },
+    {
+     "t": "KOTOR 2 lead designer Chris Avellone warns the KOTOR Remake not to change the original dialogue",
+     "u": "https://x.com/Pirat_Nation/status/2131918525459578892",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2131918525459578892",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Debate: are GPT-6.3 Astra game demos the future or just copies?",
+     "u": "https://x.com/PaulTassi/status/2131781013747450131",
+     "d": "x.com",
+     "x": "https://x.com/PaulTassi/status/2131781013747450131",
+     "h": "PaulTassi"
+    },
+    {
+     "t": "The Witcher 4 will let Ciri be more emotional and impulsive than Geralt",
+     "u": "https://x.com/Pirat_Nation/status/2131977665301098956",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2131977665301098956",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Amazon-sold Samsung 990 PRO SSD arrives as an empty tray",
+     "u": "https://x.com/Pirat_Nation/status/2131827425394966781",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2131827425394966781",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Path of Exile 2 hits a new all-time peak of 600,000+ players on Steam",
+     "u": "https://steamdb.info/app/2694490/charts/",
+     "d": "steamdb.info",
+     "x": "https://x.com/GermanStrands/status/2131842656288567441",
+     "h": "GermanStrands"
+    },
+    {
+     "t": "The Simpsons: Hit & Run skips Xbox Game Pass",
+     "u": "https://x.com/klobrille/status/2131785126065660324",
+     "d": "x.com",
+     "x": "https://x.com/klobrille/status/2131785126065660324",
+     "h": "klobrille"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Update: Microsoft investigates Planner errors across Microsoft 365 (PL1589395)",
+     "u": "https://x.com/MSFT365Status/status/2131922014029963521",
+     "d": "x.com",
+     "x": "https://x.com/MSFT365Status/status/2131922014029963521",
+     "h": "MSFT365Status"
+    },
+    {
+     "t": "Microsoft: the Dec 10 out-of-band IIS update does not include the Dec 8 .NET fix for NemesIIS",
+     "u": "https://x.com/msftsecresponse/status/2131795243645247552",
+     "d": "x.com",
+     "x": "https://x.com/msftsecresponse/status/2131795243645247552",
+     "h": "msftsecresponse"
+    },
+    {
+     "t": "Update: Huntress sees ransomware deployed shortly after NemesIIS exploitation",
+     "u": "https://www.scworld.com/news/critical-microsoft-iis-flaw-disclosed-and-exploited-within-24-hours",
+     "d": "scworld.com",
+     "x": "https://x.com/HuntressLabs/status/2131793895281307841",
+     "h": "HuntressLabs"
+    },
+    {
+     "t": "Update: Second NemesIIS operator planted memory-only loaders on 532 IIS servers in 56 countries",
+     "u": "https://dotnet.microsoft.com/en-us/apps/aspnet",
+     "d": "dotnet.microsoft.com",
+     "x": "https://x.com/DailyDarkWeb/status/2131797232361812143",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "ZeroDayCloud 2026: pre-auth RCEs in Redis, PostgreSQL and LiteLLM, plus a gVisor sandbox escape",
+     "u": "https://www.zeroday.cloud/",
+     "d": "zeroday.cloud",
+     "x": "https://x.com/idanavishai/status/2131091583416279341",
+     "h": "idanavishai"
+    },
+    {
+     "t": "Federal judge rules Tor users have no reasonable expectation of privacy in their IP addresses",
+     "u": "https://x.com/DoingFedTime/status/2131917961652994073",
+     "d": "x.com",
+     "x": "https://x.com/DoingFedTime/status/2131917961652994073",
+     "h": "DoingFedTime"
+    },
+    {
+     "t": "Azur group claims 523 GB from the Government of Alberta",
+     "u": "https://www.alberta.ca/",
+     "d": "alberta.ca",
+     "x": "https://x.com/FalconFeedsio/status/2131816527083307261",
+     "h": "FalconFeedsio"
+    },
+    {
+     "t": "Update: Patching NemesIIS doesn't evict attackers who already stole ASP.NET machine keys",
+     "u": "https://x.com/ellishlomo/status/2131813204837773562",
+     "d": "x.com",
+     "x": "https://x.com/ellishlomo/status/2131813204837773562",
+     "h": "ellishlomo"
+    },
+    {
+     "t": "Researcher claims MediaTek mt_wifi driver bugs allow WPA2 and WPA3 authentication bypass",
+     "u": "https://x.com/blackorbird/status/2131920100911628659",
+     "d": "x.com",
+     "x": "https://x.com/blackorbird/status/2131920100911628659",
+     "h": "blackorbird"
+    },
+    {
+     "t": "Tracebit: video-game lures can stall AI agents running cyberattacks",
+     "u": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2131770603380027663",
+     "h": "BleepinComputer"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Huntington Beach: Uber Passenger Struck, Killed After Exiting Vehicle On Freeway",
+     "u": "https://countynews.tv/huntington-beach-uber-passenger-struck-killed-after-exiting-vehicle-on-freeway/",
+     "d": "countynews.tv"
+    },
+    {
+     "t": "Estancia Girls JV Basketball @ Huntington Beach",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYzJ1ZkVxRjVHRzFsbXZuaUVJUG16SndkVVJUNU9TU2xBRlY3VHNrNmw3V09hU3Z3SDFWbWdKQkRDZXRmVE9kbkxVa3BscEhFZDhkTGVVNUhQcEZwWjMzMGZzTVFvWU54dExkUDBFQ0tDbTJKdm4zTnRoSWNqRTFVN19aZFdGcV93VHpleG02ZEpPbnAxZFRaYTZwc2dYUDE3b0p4UERLUndTRHVZTVZCQWZvOUc3akhmNzdjZEVUR0RZNXhGN2dHdGN1SUxtX0Y0czQ4RUZNTk5UWVk?oc=5",
+     "d": "maxpreps.com"
+    },
+    {
+     "t": "Irvine Boys Varsity Basketball @ Huntington Beach",
+     "u": "https://www.maxpreps.com/ca/basketball/game/huntington-beach-vs-irvine/12-14-2026/?c=ab748c85-d5e9-4875-a771-bc19c7358a1a",
+     "d": "maxpreps.com"
+    }
+   ]
+  }
+ ]
+}
