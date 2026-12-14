@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-14_0505",
+ "stamp": "2026-12-14 05:05",
+ "date": "2026-12-14",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Starship's Super Heavy booster arrives at Cape Canaveral",
+     "u": "https://x.com/elonmusk/status/2132265538122297585",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2132265538122297585",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: Musk says every AI4 Tesla can be a Robotaxi, as the Holiday Update puts Grok Bots in the car",
+     "u": "https://x.com/elonmusk/status/2132279060260642980",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2132279060260642980",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Dario Amodei's 60 Minutes interview: \"We don't know how they work\"",
+     "u": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/?ftag=CNM-00-10aab7d&linkId=1055982227",
+     "d": "cbsnews.com",
+     "x": "https://x.com/60Minutes/status/2132266203859001477",
+     "h": "60Minutes"
+    },
+    {
+     "t": "Update: SemiAnalysis confirms GPT-6.3 Astra's 3x usage boost",
+     "u": "https://x.com/SemiAnalysis_/status/2132309660434571639",
+     "d": "x.com",
+     "x": "https://x.com/SemiAnalysis_/status/2132309660434571639",
+     "h": "SemiAnalysis_"
+    },
+    {
+     "t": "An estimated 27,000 to 40,000 smuggled Nvidia Blackwell GPUs found in China",
+     "u": "https://x.com/GavinSBaker/status/2132194415288660478",
+     "d": "x.com",
+     "x": "https://x.com/GavinSBaker/status/2132194415288660478",
+     "h": "GavinSBaker"
+    },
+    {
+     "t": "Meta's WhatsApp, Instagram, Facebook and Threads go down worldwide",
+     "u": "https://www.ndtv.com/world-news/meta-outage-whatsapp-instagram-facebook-down-for-many-users-12460167",
+     "d": "ndtv.com",
+     "x": "https://x.com/ndtv/status/2132338960076873879",
+     "h": "ndtv"
+    },
+    {
+     "t": "Update: Tesla's Holiday Update starts rolling out to AI4 cars with FSD V15.1.1",
+     "u": "https://x.com/SawyerMerritt/status/2132253126686110085",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2132253126686110085",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "California regulators vote 5\u20130 to open airport pickups to more robotaxi programs",
+     "u": "https://x.com/PeterDiamandis/status/2132189652140413144",
+     "d": "x.com",
+     "x": "https://x.com/PeterDiamandis/status/2132189652140413144",
+     "h": "PeterDiamandis"
+    },
+    {
+     "t": "GPT-6.3 Astra's first weekend: raw machine code, handwriting from pen motion, and a flood of creative builds",
+     "u": "https://x.com/goodside/status/2132004419512549836",
+     "d": "x.com",
+     "x": "https://x.com/goodside/status/2132004419512549836",
+     "h": "goodside"
+    },
+    {
+     "t": "Update: More AI math claims: OpenAI's ERH preprint rests on 300+ pages of other AI-written papers, and a mathematician reports a new Astra proof",
+     "u": "https://x.com/AndrewCurran_/status/2132189610436600182",
+     "d": "x.com",
+     "x": "https://x.com/AndrewCurran_/status/2132189610436600182",
+     "h": "AndrewCurran_"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Judge orders D.C. golf course and park to remain open indefinitely",
+     "u": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Carney Won\u2019t Get a Trade Deal at the G20, but He Will Want to Get Close",
+     "u": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+     "u": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Hawley moves to ban U.S. AI tech exports and diversions to China",
+     "u": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "\u2018Everything Had to Be Montessori\u2019: The Rise of a Hot Toy Trend",
+     "u": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Thieves Are Getting Better at Stealing Cows. The Getaway Still Needs Work.",
+     "u": "https://www.wsj.com/us-news/thieves-are-getting-better-at-stealing-cows-the-getaway-still-needs-work-2891714c?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "What to Know About the G20 Meeting of World Leaders",
+     "u": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "California Supreme Court Weighs Newsom Death Row Commutations",
+     "u": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.",
+     "u": "https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "As G-20 Takes Place in Doral, Residents Fear Increased ICE Presence",
+     "u": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Netanyahu vows to fight the \"government of fraud\" as Likud attacks its plan for a commission of inquiry",
+     "u": "https://x.com/netanyahu/status/2132167526599802905",
+     "d": "x.com",
+     "x": "https://x.com/netanyahu/status/2132167526599802905",
+     "h": "netanyahu"
+    },
+    {
+     "t": "Gunmen open fire on a Nigerian opposition leader's convoy",
+     "u": "https://www.washingtontimes.com/news/2026/dec/13/gunmen-open-fire-nigerian-opposition-leaders-convoy-campaign-says/?utm_medium=SocialFlow&utm_campaign=twtnl_x&utm_source=Twitter",
+     "d": "washingtontimes.com",
+     "x": "https://x.com/WashTimes/status/2132166019791630398",
+     "h": "WashTimes"
+    },
+    {
+     "t": "Trump renews push for Saudi Arabia to join the Abraham Accords; Eisenkot visit to Florida planned",
+     "u": "https://www.timesofisrael.com/liveblog-december-14-2026/",
+     "d": "timesofisrael.com",
+     "x": "https://x.com/CBSNews/status/2132306731338248472",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Update: Xi Jinping arrives in Miami for the G20 summit, setting up a fourth meeting with Trump",
+     "u": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage?utm_medium=Social&utm_source=Twitter#Echobox=1797180198",
+     "d": "scmp.com",
+     "x": "https://x.com/XHNews/status/2132157157365919892",
+     "h": "XHNews"
+    },
+    {
+     "t": "Scotland Yard's anti-corruption chief is arrested on suspicion of corruption",
+     "u": "https://www.dailymail.com/news/article-16363205/met-police-anti-corruption-boss-arrested.html?ns_mchannel=rss&ns_campaign=1490&ito=social-twitter_mailonline",
+     "d": "dailymail.com",
+     "x": "https://x.com/DailyMail/status/2132244485878771916",
+     "h": "DailyMail"
+    },
+    {
+     "t": "The lists filled with reports of a global outage across WhatsApp, Instagram, Facebook and Threads, with Meta giving no cause yet.",
+     "u": "https://www.aljazeera.com/",
+     "d": "aljazeera.com",
+     "x": "https://x.com/AJENews/status/2132350311696404503",
+     "h": "AJENews"
+    },
+    {
+     "t": "Trump floats Melania or Ivanka Trump as UN ambassador",
+     "u": "https://x.com/CBSNews/status/2132294995768127847",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2132294995768127847",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Former Canadian Prime Minister Paul Martin dies at 88",
+     "u": "https://www.reuters.com/world/americas/former-canadian-prime-minister-paul-martin-dies-2026-12-13/?taid=6b1f1c79833b2c0001aff5fc&utm_campaign=trueAnthem:+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+     "d": "reuters.com",
+     "x": "https://x.com/globeandmail/status/2132230289749663999",
+     "h": "globeandmail"
+    },
+    {
+     "t": "ICE memo says the agency will lead investigations of shootings by its own agents",
+     "u": "https://x.com/kylegriffin1/status/2132170008058806550",
+     "d": "x.com",
+     "x": "https://x.com/kylegriffin1/status/2132170008058806550",
+     "h": "kylegriffin1"
+    },
+    {
+     "t": "Update: Northwest China earthquake death toll rises to 39, with dozens still trapped",
+     "u": "https://x.com/WBC24News/status/2132306349836902767",
+     "d": "x.com",
+     "x": "https://x.com/WBC24News/status/2132306349836902767",
+     "h": "WBC24News"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "BytePlus brings ByteDance's Dola assistant to the workplace",
+     "u": "https://x.com/BytePlusGlobal/status/2132335730798260480",
+     "d": "x.com",
+     "x": "https://x.com/BytePlusGlobal/status/2132335730798260480",
+     "h": "BytePlusGlobal"
+    },
+    {
+     "t": "Sundar Pichai meets India's Modi at the G20 to discuss Google AI in India",
+     "u": "https://x.com/sundarpichai/status/2132309904459534502",
+     "d": "x.com",
+     "x": "https://x.com/sundarpichai/status/2132309904459534502",
+     "h": "sundarpichai"
+    },
+    {
+     "t": "Google's Logan Kilpatrick: use AI to raise craft, not to ship more slop",
+     "u": "https://x.com/OfficialLoganK/status/2132190247186489765",
+     "d": "x.com",
+     "x": "https://x.com/OfficialLoganK/status/2132190247186489765",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "Grok Bot adds personal finance views",
+     "u": "https://x.com/bot/status/2132211481181856252",
+     "d": "x.com",
+     "x": "https://x.com/bot/status/2132211481181856252",
+     "h": "bot"
+    },
+    {
+     "t": "Anthropic's Cyber Verification Program bans set off an open-source backlash",
+     "u": "https://x.com/secfathy/status/2132022645541503018",
+     "d": "x.com",
+     "x": "https://x.com/secfathy/status/2132022645541503018",
+     "h": "secfathy"
+    },
+    {
+     "t": "OpenAI asks users for cases where Astra misunderstands them",
+     "u": "https://x.com/gdb/status/2132187122912354581",
+     "d": "x.com",
+     "x": "https://x.com/gdb/status/2132187122912354581",
+     "h": "gdb"
+    },
+    {
+     "t": "Debate: would banning open-source AI cripple the US?",
+     "u": "https://x.com/theallinpod/status/2132301504358785247",
+     "d": "x.com",
+     "x": "https://x.com/theallinpod/status/2132301504358785247",
+     "h": "theallinpod"
+    },
+    {
+     "t": "Terence Tao says humanity is no longer the center of the intellectual universe",
+     "u": "https://x.com/kimmonismus/status/2132068262490095767",
+     "d": "x.com",
+     "x": "https://x.com/kimmonismus/status/2132068262490095767",
+     "h": "kimmonismus"
+    },
+    {
+     "t": "Astrm Labs validates GPS-free drone navigation over 42 km",
+     "u": "https://x.com/astrm_labs/status/2132321107202216103",
+     "d": "x.com",
+     "x": "https://x.com/astrm_labs/status/2132321107202216103",
+     "h": "astrm_labs"
+    },
+    {
+     "t": "GPT-6.3 Astra one-shots a mathematician's whole private benchmark, as others warn many demos are fake",
+     "u": "https://x.com/getjonwithit/status/2132269329932599557",
+     "d": "x.com",
+     "x": "https://x.com/getjonwithit/status/2132269329932599557",
+     "h": "getjonwithit"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Anthropic sentiment sours during Dario Amodei's 60 Minutes interview (bearish, new)",
+     "u": "https://x.com/APompliano/status/2132279168838541640",
+     "d": "x.com",
+     "x": "https://x.com/APompliano/status/2132279168838541640",
+     "h": "APompliano"
+    },
+    {
+     "t": "Founders privately losing faith in software moats (bearish on software startups, continuing)",
+     "u": "https://x.com/i/status/2132194699075072317",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2132194699075072317",
+     "h": "i"
+    },
+    {
+     "t": "Arthur Hayes: time to \"send it\" on crypto risk (bullish on crypto, new)",
+     "u": "https://x.com/i/status/2132231165939695653",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2132231165939695653",
+     "h": "i"
+    },
+    {
+     "t": "OpenAI's new Astra model draws strong builder praise (bullish on OpenAI, a change from this morning)",
+     "u": "https://x.com/i/status/2132182066339151988",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2132182066339151988",
+     "h": "i"
+    },
+    {
+     "t": "Fastest-growing startups on X by 90-day follower growth",
+     "u": "https://x.com/i/status/2132156974728974756",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2132156974728974756",
+     "h": "i"
+    },
+    {
+     "t": "Duolingo's retention metric as a playbook for consumer startups",
+     "u": "https://x.com/omooretweets/status/2132284903240921270",
+     "d": "x.com",
+     "x": "https://x.com/omooretweets/status/2132284903240921270",
+     "h": "omooretweets"
+    },
+    {
+     "t": "a16z: 2025 small-business AI adopters are growing faster than early adopters (bullish, new)",
+     "u": "https://x.com/i/status/2132154083972915507",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2132154083972915507",
+     "h": "i"
+    },
+    {
+     "t": "Frontier models are becoming hard to tell apart for routine work (mixed, new)",
+     "u": "https://x.com/martin_casado/status/2132332930966171740",
+     "d": "x.com",
+     "x": "https://x.com/martin_casado/status/2132332930966171740",
+     "h": "martin_casado"
+    },
+    {
+     "t": "Ex-OpenAI researcher Ruochen Wang returns to China to start a physical-AI company",
+     "u": "https://x.com/himanshustwts/status/2132309620945461719",
+     "d": "x.com",
+     "x": "https://x.com/himanshustwts/status/2132309620945461719",
+     "h": "himanshustwts"
+    },
+    {
+     "t": "Growth stocks' discount to value at financial-crisis levels (bearish on growth, ongoing)",
+     "u": "https://x.com/bespokeinvest/status/2132301637897355615",
+     "d": "x.com",
+     "x": "https://x.com/bespokeinvest/status/2132301637897355615",
+     "h": "bespokeinvest"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "AI digs hidden keys out of monitor firmware to get around HDMI copy protection",
+     "u": "https://x.com/Pirat_Nation/status/2132129416041877865",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2132129416041877865",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "The Boring Company runs two tunnel machines from one control center",
+     "u": "https://x.com/boringcompany/status/2132212022893015459",
+     "d": "x.com",
+     "x": "https://x.com/boringcompany/status/2132212022893015459",
+     "h": "boringcompany"
+    },
+    {
+     "t": "Update: Tesla Holiday Update brings Grok Bots, Santa Mode and a split rearview camera",
+     "u": "https://x.com/SawyerMerritt/status/2132280676263026901",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2132280676263026901",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Starship Super Heavy booster arrives in Florida",
+     "u": "https://x.com/SawyerMerritt/status/2132134818779459814",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2132134818779459814",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Update: NBC 6 corrects its Cybercab crash story",
+     "u": "https://x.com/SawyerMerritt/status/2132332199122805142",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2132332199122805142",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Ashton Kutcher: the divide is opportunity and access, not intelligence",
+     "u": "https://x.com/aplusk/status/2132309391181500824",
+     "d": "x.com",
+     "x": "https://x.com/aplusk/status/2132309391181500824",
+     "h": "aplusk"
+    },
+    {
+     "t": "Ninja calls Epic's use of AI in Fortnite \u201cdisgusting\u201d after layoffs",
+     "u": "https://x.com/Pirat_Nation/status/2132167722263871847",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2132167722263871847",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Sundar Pichai meets German Chancellor at the G20",
+     "u": "https://x.com/sundarpichai/status/2132226913670451636",
+     "d": "x.com",
+     "x": "https://x.com/sundarpichai/status/2132226913670451636",
+     "h": "sundarpichai"
+    },
+    {
+     "t": "Cybercab's Miami launch called Tesla's most successful Robotaxi city launch yet",
+     "u": "https://x.com/SawyerMerritt/status/2132137998720348574",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2132137998720348574",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Streamer ends a 799-day streak of beating the same Armored Core 6 boss",
+     "u": "https://x.com/Pirat_Nation/status/2132188808502272469",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2132188808502272469",
+     "h": "Pirat_Nation"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Outage: Instagram, Facebook, WhatsApp and Threads disrupted; Meta blames routine maintenance",
+     "u": "https://cybersecuritynews.com/meta-outage/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2132343111573729640",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "13-year-old Dropbear bug reportedly lets attackers extract SSH server private keys",
+     "u": "https://x.com/sysxplore/status/2132160986027319408",
+     "d": "x.com",
+     "x": "https://x.com/sysxplore/status/2132160986027319408",
+     "h": "sysxplore"
+    },
+    {
+     "t": "Researcher publicly releases \"hotd0g\" iOS sandbox-escape exploit said to work on iOS 15 through 27.3 (unpatched, per the post)",
+     "u": "https://x.com/i/status/2131707963756736749",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2131707963756736749",
+     "h": "i"
+    },
+    {
+     "t": "Outage: Azure Storage failure takes down VMs and databases across multiple regions; no sign of a cyberattack",
+     "u": "https://cybersecuritynews.com/microsoft-azure-services-outage/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2132308020860481775",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "ttsort: a fast, formally verified constant-time SIMD sort",
+     "u": "https://github.com/sortforge/ttsort",
+     "d": "github.com",
+     "x": "https://x.com/i/status/2132069682702373108",
+     "h": "i"
+    },
+    {
+     "t": "Update: Microsoft's out-of-band IIS fix for exploited CVE-2026-105519 needs a full server restart; CISA's KEV deadline is today",
+     "u": "https://x.com/DailyDarkWeb/status/2132257018123587878",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2132257018123587878",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Phil Venables: \"shift down,\" not just left, as AI floods organizations with new code",
+     "u": "https://x.com/philvenables/status/2132114568562221559",
+     "d": "x.com",
+     "x": "https://x.com/philvenables/status/2132114568562221559",
+     "h": "philvenables"
+    },
+    {
+     "t": "Update: Hacktivists add France's grid operator RTE, CMA CGM and CLUSIF to their DDoS claims",
+     "u": "https://x.com/DailyDarkWeb/status/2132189658918617200",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2132189658918617200",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Azur group claims 523 GB from the Government of Alberta, including wildfire and HR data (unverified)",
+     "u": "https://x.com/DailyDarkWeb/status/2132205337361195077",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2132205337361195077",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Morocco arrests suspected KAZU ransomware operator behind New Zealand's ManageMyHealth attack",
+     "u": "https://x.com/DailyDarkWeb/status/2132349026565496936",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2132349026565496936",
+     "h": "DailyDarkWeb"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Hey, not all meetings are dull",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PYjJnQUhxQXpibkUxUFloZUV1TTc4TWZBUW9GM3pQbVdLVWRMVGJ3NklqSWhzcFJ2QXNjWV94WXRlLWlodjk1UERIcHlyOUFOWW5xNTBBVDNpMWxidHRNLXZhOWpMNE5fcFpMdXlaOUNpUWZhaFg1T9IBfkFVX3lxTE9wRXNMY2FpT2FWaG41bVZEczc1MUg2R0htVTdjQmNuREhtNlFjbGRpZFY0amtXSFZhRWRkcjZ3eVF6c3VETnpaM0RlclQ0eDBKMG1MTHl0QVctNkpRcEtualBUZURGR0M4Z0JXaWY0QjZ0M1lnZURFd0JZZDBFZw?oc=5",
+     "d": "orangecountytribune.com"
+    },
+    {
+     "t": "Man jumps from Uber, killed",
+     "u": "https://orangecountytribune.com/2026/12/13/man-jumps-from-uber-killed/",
+     "d": "orangecountytribune.com"
+    },
+    {
+     "t": "Uber passenger killed in Orange County after allegedly jumping from car on 405 Freeway",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbDV1MDNkNWF0SWp4VGdOeVU5aHh1QlV1ZWZKUXFBeEpMSEF6UW1FSVFDOV9WNGZwTGZDamR5eTJFakdWems0bVc3VzRLd3lXN0hWSlFibEZnWndWYUY3OFVneGxJN2ZkQWdSTkl1S2g4aDVIRWJQSjBjaTJYOHBoS0tZVnlLMm13TlJDY2llSU83Q0NMeUFDcHJwN2d1cjI2bllWLTJjUzZNQjJESkR1U0Q1YnhoZFBieEpmWA?oc=5",
+     "d": "cbsnews.com"
+    }
+   ]
+  }
+ ]
+}
