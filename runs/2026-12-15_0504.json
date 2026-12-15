@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-15_0504",
+ "stamp": "2026-12-15 05:04",
+ "date": "2026-12-15",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Update: New Tornado Watch for South Florida until 3 AM EST as the storm line moves down the coast",
+     "u": "https://x.com/NWSMiami/status/2132687103381107131",
+     "d": "x.com",
+     "x": "https://x.com/NWSMiami/status/2132687103381107131",
+     "h": "NWSMiami"
+    },
+    {
+     "t": "Update: Tornado Warnings sweep Tampa Bay as Florida's Tornado Watch runs overnight and tornadoes hit northern Alabama",
+     "u": "https://x.com/NWSTampaBay/status/2132629282908242164",
+     "d": "x.com",
+     "x": "https://x.com/NWSTampaBay/status/2132629282908242164",
+     "h": "NWSTampaBay"
+    },
+    {
+     "t": "Update: Florida faces a second night of tornado risk as a new Tornado Watch runs until 1 AM EST",
+     "u": "https://x.com/NWStornado/status/2132622613243429102",
+     "d": "x.com",
+     "x": "https://x.com/NWStornado/status/2132622613243429102",
+     "h": "NWStornado"
+    },
+    {
+     "t": "Update: Tornado Warnings sweep across central Florida, from the Nature Coast to Orlando and the Space Coast",
+     "u": "https://x.com/MattDevittWX/status/2132533226749202869",
+     "d": "x.com",
+     "x": "https://x.com/MattDevittWX/status/2132533226749202869",
+     "h": "MattDevittWX"
+    },
+    {
+     "t": "Update: China earthquake death toll rises to 62",
+     "u": "https://x.com/The_Nation/status/2132700212431143103",
+     "d": "x.com",
+     "x": "https://x.com/The_Nation/status/2132700212431143103",
+     "h": "The_Nation"
+    },
+    {
+     "t": "Update: New Tornado Watch for central Florida until 4 PM PT, with rain totals that may top a foot and the Tampa radar down",
+     "u": "https://x.com/NWStornado/status/2132519763989385715",
+     "d": "x.com",
+     "x": "https://x.com/NWStornado/status/2132519763989385715",
+     "h": "NWStornado"
+    },
+    {
+     "t": "Update: Powerful earthquake in northwestern China kills dozens",
+     "u": "https://x.com/ABCWorldNews/status/2132661947300765841",
+     "d": "x.com",
+     "x": "https://x.com/ABCWorldNews/status/2132661947300765841",
+     "h": "ABCWorldNews"
+    },
+    {
+     "t": "Tanker hit by an unknown projectile in the Strait of Hormuz as Iran moves against the US naval blockade",
+     "u": "https://x.com/arabnews/status/2132624739696849313",
+     "d": "x.com",
+     "x": "https://x.com/arabnews/status/2132624739696849313",
+     "h": "arabnews"
+    },
+    {
+     "t": "Nvidia suspends China shipments of AI chips that comply with US export rules",
+     "u": "https://x.com/ReutersBiz/status/2132712133578072462",
+     "d": "x.com",
+     "x": "https://x.com/ReutersBiz/status/2132712133578072462",
+     "h": "ReutersBiz"
+    },
+    {
+     "t": "Update: OpenAI launches Skydive, real-time computer control in ChatGPT and Codex",
+     "u": "https://openai.com/index/meet-skydive/",
+     "d": "openai.com",
+     "x": "https://x.com/OpenAI/status/2132557293476823050",
+     "h": "OpenAI"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Two Planes Collide on Taxiway at JFK Airport",
+     "u": "https://www.wsj.com/us-news/two-planes-collide-on-taxiway-at-jfk-airport-87a6d804?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Raccoon kills baby at Florida daycare; 2 charged, including deputy",
+     "u": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+     "u": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Banned Nvidia chips now powering some Chinese defense projects",
+     "u": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Jensen Huang, Nvidia\u2019s C.E.O., Wasn\u2019t Among the Billionaires at the G20 Dinner Hosted by Trump",
+     "u": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Data Center Wars Coming to the Early States of 2028 Democratic Primary",
+     "u": "https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Why Homeless People in This Twin City Are Going Into Hiding",
+     "u": "https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
+     "u": "https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+     "u": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+     "d": "npr.org"
+    },
+    {
+     "t": "Christa Pike is back in prison. What happens next?",
+     "u": "https://www.npr.org/2026/12/15/nx-s1-6065233/christa-pike-is-back-in-prison-what-happens-next",
+     "d": "npr.org"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Qatari gas tanker Al-Kharsaa damaged by an unidentified object in the Strait of Hormuz",
+     "u": "https://x.com/arabnews/status/2132713629287899417",
+     "d": "x.com",
+     "x": "https://x.com/arabnews/status/2132713629287899417",
+     "h": "arabnews"
+    },
+    {
+     "t": "Federal judge throws out the criminal leak charges against former FBI Director James Comey",
+     "u": "https://x.com/politico/status/2132578048998351222",
+     "d": "x.com",
+     "x": "https://x.com/politico/status/2132578048998351222",
+     "h": "politico"
+    },
+    {
+     "t": "US stocks fall more than 1% as AI-linked shares slide again, and South Korea's market keeps dropping",
+     "u": "https://x.com/ReutersBiz/status/2132655632352174550",
+     "d": "x.com",
+     "x": "https://x.com/ReutersBiz/status/2132655632352174550",
+     "h": "ReutersBiz"
+    },
+    {
+     "t": "Update: India and the US sign their interim trade agreement at the G20 in Miami",
+     "u": "https://x.com/IndianExpress/status/2132606760368415025",
+     "d": "x.com",
+     "x": "https://x.com/IndianExpress/status/2132606760368415025",
+     "h": "IndianExpress"
+    },
+    {
+     "t": "Update: Trump confirms the India-US trade deal, with a signing expected at the G20",
+     "u": "https://x.com/IndiaToday/status/2132575635180818855",
+     "d": "x.com",
+     "x": "https://x.com/IndiaToday/status/2132575635180818855",
+     "h": "IndiaToday"
+    },
+    {
+     "t": "At least 57 miners feared trapped after an explosion at a West Bengal colliery",
+     "u": "https://x.com/PTI_News/status/2132668039472771439",
+     "d": "x.com",
+     "x": "https://x.com/PTI_News/status/2132668039472771439",
+     "h": "PTI_News"
+    },
+    {
+     "t": "Update: About 50 miners still trapped in West Bengal coal mine as toxic gas sickens rescuers",
+     "u": "https://x.com/IndiaToday/status/2132702276078989590",
+     "d": "x.com",
+     "x": "https://x.com/IndiaToday/status/2132702276078989590",
+     "h": "IndiaToday"
+    },
+    {
+     "t": "Update: Trump and Vietnam's T\u00f4 L\u00e2m sign a trade agreement aimed at eliminating Vietnamese tariffs on US goods",
+     "u": "https://x.com/ReutersBiz/status/2132615368157847735",
+     "d": "x.com",
+     "x": "https://x.com/ReutersBiz/status/2132615368157847735",
+     "h": "ReutersBiz"
+    },
+    {
+     "t": "Update: Trump says the India trade deal is worth \"at least $500 billion\"",
+     "u": "https://x.com/ReutersBiz/status/2132659314955346337",
+     "d": "x.com",
+     "x": "https://x.com/ReutersBiz/status/2132659314955346337",
+     "h": "ReutersBiz"
+    },
+    {
+     "t": "Trump tells G20 dinner guests he dislikes some leaders and singles out Germany's Merz",
+     "u": "https://x.com/mexicotimes/status/2132703958762238295",
+     "d": "x.com",
+     "x": "https://x.com/mexicotimes/status/2132703958762238295",
+     "h": "mexicotimes"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Update: DeepSeek says V4.1 Flash 1214 was jointly trained on Nvidia and Huawei Ascend 950DT chips",
+     "u": "https://x.com/SarithaRai/status/2132671980445008241",
+     "d": "x.com",
+     "x": "https://x.com/SarithaRai/status/2132671980445008241",
+     "h": "SarithaRai"
+    },
+    {
+     "t": "Fish Audio's open-weight Realtime-1 Mini speech-to-speech model debuts with launch partners",
+     "u": "https://x.com/speko_ai/status/2132666481066271194",
+     "d": "x.com",
+     "x": "https://x.com/speko_ai/status/2132666481066271194",
+     "h": "speko_ai"
+    },
+    {
+     "t": "Update: OpenAI brings Skydive to the ChatGPT desktop app for macOS",
+     "u": "https://x.com/ChatGPT/status/2132636472658596060",
+     "d": "x.com",
+     "x": "https://x.com/ChatGPT/status/2132636472658596060",
+     "h": "ChatGPT"
+    },
+    {
+     "t": "PixVerse launches PixVerse V7 with up to 60-second single-pass video",
+     "u": "https://x.com/PixVerse/status/2132648926906097676",
+     "d": "x.com",
+     "x": "https://x.com/PixVerse/status/2132648926906097676",
+     "h": "PixVerse"
+    },
+    {
+     "t": "OpenAI publishes its thinking on the limits human understanding should place on AI capabilities",
+     "u": "https://x.com/OpenAI/status/2132612939320553826",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2132612939320553826",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Notion introduces AI Command Center for tracking AI spend and choosing team models",
+     "u": "https://x.com/NotionHQ/status/2132613424874234252",
+     "d": "x.com",
+     "x": "https://x.com/NotionHQ/status/2132613424874234252",
+     "h": "NotionHQ"
+    },
+    {
+     "t": "Update: OpenAI launches Skydive, real-time computer control in ChatGPT and Codex",
+     "u": "https://x.com/OpenAIDevs/status/2132559140262416852",
+     "d": "x.com",
+     "x": "https://x.com/OpenAIDevs/status/2132559140262416852",
+     "h": "OpenAIDevs"
+    },
+    {
+     "t": "Tinker adds KL0 so training and sampling probabilities match exactly",
+     "u": "https://x.com/cHHillee/status/2132702147645198821",
+     "d": "x.com",
+     "x": "https://x.com/cHHillee/status/2132702147645198821",
+     "h": "cHHillee"
+    },
+    {
+     "t": "Update: Kling 4.5 Preview spreads to Krea, WaveSpeed, Higgsfield, Pixel Dojo, Dzine, Magnific and Fotor",
+     "u": "https://x.com/krea_ai/status/2132664459592425922",
+     "d": "x.com",
+     "x": "https://x.com/krea_ai/status/2132664459592425922",
+     "h": "krea_ai"
+    },
+    {
+     "t": "Google launches the new Gemini agent, one continuous conversation for typing or talking",
+     "u": "https://x.com/GeminiApp/status/2132521556450701476",
+     "d": "x.com",
+     "x": "https://x.com/GeminiApp/status/2132521556450701476",
+     "h": "GeminiApp"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Genmo exits, Eastlink Capital's fifth exit this year",
+     "u": "https://x.com/StevenXi07/status/2132674627205992793",
+     "d": "x.com",
+     "x": "https://x.com/StevenXi07/status/2132674627205992793",
+     "h": "StevenXi07"
+    },
+    {
+     "t": "Sequoia raises billions for a Stripe-only continuation vehicle at about a $159B valuation",
+     "u": "https://x.com/jbahrdestefano/status/2132639136368451637",
+     "d": "x.com",
+     "x": "https://x.com/jbahrdestefano/status/2132639136368451637",
+     "h": "jbahrdestefano"
+    },
+    {
+     "t": "Method Security raises a $140M Series B at a $1.4B valuation, led by Thrive Capital and Elad Gil",
+     "u": "https://x.com/MichelleVolz/status/2132595883862884685",
+     "d": "x.com",
+     "x": "https://x.com/MichelleVolz/status/2132595883862884685",
+     "h": "MichelleVolz"
+    },
+    {
+     "t": "Auterion raises a $150M Series C led by Valor Equity Partners",
+     "u": "https://x.com/fundable_ai/status/2132551201778778366",
+     "d": "x.com",
+     "x": "https://x.com/fundable_ai/status/2132551201778778366",
+     "h": "fundable_ai"
+    },
+    {
+     "t": "Agent-infrastructure startups are repricing fast: Exa, Daytona and Conduct",
+     "u": "https://x.com/kadvani/status/2132683314754691570",
+     "d": "x.com",
+     "x": "https://x.com/kadvani/status/2132683314754691570",
+     "h": "kadvani"
+    },
+    {
+     "t": "Westmag raises an $80M Series A co-led by a16z and Lightspeed to build US drone motors and robot actuators",
+     "u": "https://x.com/lightspeedvp/status/2132517785959891218",
+     "d": "x.com",
+     "x": "https://x.com/lightspeedvp/status/2132517785959891218",
+     "h": "lightspeedvp"
+    },
+    {
+     "t": "Menlo Ventures targets a $2B growth fund five months after raising $3B for AI",
+     "u": "https://x.com/thebenbergman/status/2132580825917173843",
+     "d": "x.com",
+     "x": "https://x.com/thebenbergman/status/2132580825917173843",
+     "h": "thebenbergman"
+    },
+    {
+     "t": "Kara Labs raises an $8.2M seed led by Initialized to make chips out of diamond",
+     "u": "https://x.com/Initialized/status/2132579218441765251",
+     "d": "x.com",
+     "x": "https://x.com/Initialized/status/2132579218441765251",
+     "h": "Initialized"
+    },
+    {
+     "t": "Leaked concept of OpenAI's first hardware: a screenless desk device priced around $300\u2013$400",
+     "u": "https://x.com/rubendominguez/status/2132687559880847487",
+     "d": "x.com",
+     "x": "https://x.com/rubendominguez/status/2132687559880847487",
+     "h": "rubendominguez"
+    },
+    {
+     "t": "Overland AI's $360M Series B at a $1.5B valuation includes $60M of venture debt",
+     "u": "https://x.com/ADINonline/status/2132576242813579601",
+     "d": "x.com",
+     "x": "https://x.com/ADINonline/status/2132576242813579601",
+     "h": "ADINonline"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Nintendo cracks down on AI slop and low-quality games in the Switch eShop",
+     "u": "https://x.com/Pirat_Nation/status/2132687593376448960",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2132687593376448960",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Microsoft rebuilds the Xbox PC app in Rust: boots in under two seconds with 70% less memory",
+     "u": "https://x.com/asha_shar/status/2132591019980124628",
+     "d": "x.com",
+     "x": "https://x.com/asha_shar/status/2132591019980124628",
+     "h": "asha_shar"
+    },
+    {
+     "t": "Cloudflare signs an $8.6B+ deal to supply CPU compute to an unnamed U.S. AI company",
+     "u": "https://x.com/Cloudflare/status/2132587293529489645",
+     "d": "x.com",
+     "x": "https://x.com/Cloudflare/status/2132587293529489645",
+     "h": "Cloudflare"
+    },
+    {
+     "t": "Apple's 27.3 software updates land with Siri AI in four new languages, a redesigned Health app and Safari vertical tabs",
+     "u": "https://x.com/gregjoz/status/2132571681898303938",
+     "d": "x.com",
+     "x": "https://x.com/gregjoz/status/2132571681898303938",
+     "h": "gregjoz"
+    },
+    {
+     "t": "Update: Oracle reportedly laid off the entire VirtualBox development team",
+     "u": "https://x.com/LundukeJournal/status/2132701120803786964",
+     "d": "x.com",
+     "x": "https://x.com/LundukeJournal/status/2132701120803786964",
+     "h": "LundukeJournal"
+    },
+    {
+     "t": "Google overhauls its Gemini agent into one continuous, proactive conversation",
+     "u": "https://x.com/Google/status/2132523506436903388",
+     "d": "x.com",
+     "x": "https://x.com/Google/status/2132523506436903388",
+     "h": "Google"
+    },
+    {
+     "t": "UK competition regulator investigates Meta over blocking rival AI agents from WhatsApp",
+     "u": "https://x.com/engadget/status/2132668539530076377",
+     "d": "x.com",
+     "x": "https://x.com/engadget/status/2132668539530076377",
+     "h": "engadget"
+    },
+    {
+     "t": "Oracle's cloud revenue jumps 80% in another earnings beat",
+     "u": "https://x.com/SiliconANGLE/status/2132622269151072279",
+     "d": "x.com",
+     "x": "https://x.com/SiliconANGLE/status/2132622269151072279",
+     "h": "SiliconANGLE"
+    },
+    {
+     "t": "Microsoft 365 \"SoftSeal\" flaw let phishers spoof 101 brands and pass email authentication",
+     "u": "https://x.com/The_Cyber_News/status/2132682718823481799",
+     "d": "x.com",
+     "x": "https://x.com/The_Cyber_News/status/2132682718823481799",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "OpenAI launches Skydive, voice-driven real-time computer control for the Mac",
+     "u": "https://x.com/gdb/status/2132558714838389209",
+     "d": "x.com",
+     "x": "https://x.com/gdb/status/2132558714838389209",
+     "h": "gdb"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Trellix HX Console flaw (CVE-2026-13403, CVSS 10) lets unauthenticated attackers run commands",
+     "u": "https://x.com/DailyDarkWeb/status/2132694436131827825",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2132694436131827825",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Fortinet FortiManager and FortiAnalyzer auth bypass (CVE-2026-147577) exploited, added to CISA KEV",
+     "u": "https://x.com/DailyDarkWeb/status/2132628287985729570",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2132628287985729570",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Update: NemesIIS attackers are now patching the IIS servers they break into",
+     "u": "https://x.com/Sophos/status/2132620411640668270",
+     "d": "x.com",
+     "x": "https://x.com/Sophos/status/2132620411640668270",
+     "h": "Sophos"
+    },
+    {
+     "t": "Update: Vite dev-server implant exploiting CVE-2026-140097 steals AI coding tool logins",
+     "u": "https://x.com/trufflesec/status/2132559260206637463",
+     "d": "x.com",
+     "x": "https://x.com/trufflesec/status/2132559260206637463",
+     "h": "trufflesec"
+    },
+    {
+     "t": "Hotd0g: unpatched iOS 27.3 sandbox escape released with public proof-of-concept code",
+     "u": "https://x.com/Daily_CyberSec/status/2132668633801273436",
+     "d": "x.com",
+     "x": "https://x.com/Daily_CyberSec/status/2132668633801273436",
+     "h": "Daily_CyberSec"
+    },
+    {
+     "t": "Update: Self-spreading \"NemesIIS Autohunt\" worm now exploits Microsoft IIS flaw CVE-2026-142748",
+     "u": "https://x.com/ESETresearch/status/2132531261348487376",
+     "d": "x.com",
+     "x": "https://x.com/ESETresearch/status/2132531261348487376",
+     "h": "ESETresearch"
+    },
+    {
+     "t": "JetBrains TeamCity build-agent takeover flaw (CVE-2026-136858) added to CISA KEV",
+     "u": "https://x.com/DailyDarkWeb/status/2132639375745794455",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2132639375745794455",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Apache CXF JMS transport deserialization RCE (CVE-2026-135912) rated CVSS 9.8",
+     "u": "https://x.com/AndreGironda/status/2132585596833116412",
+     "d": "x.com",
+     "x": "https://x.com/AndreGironda/status/2132585596833116412",
+     "h": "AndreGironda"
+    },
+    {
+     "t": "Update: Microsoft Exchange is also affected by NemesIIS, researcher says",
+     "u": "https://x.com/testanull/status/2132680777137877404",
+     "d": "x.com",
+     "x": "https://x.com/testanull/status/2132680777137877404",
+     "h": "testanull"
+    },
+    {
+     "t": "iOS 27.3 regression: iCloud Private Relay again leaks real IP addresses through WebTransport",
+     "u": "https://x.com/mysk_co/status/2132572645149270119",
+     "d": "x.com",
+     "x": "https://x.com/mysk_co/status/2132572645149270119",
+     "h": "mysk_co"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Marina Boys JV Soccer @ Huntington Beach",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTV82a2xZeHpSa1ZiSlN6QXAtU2laTjkzUEtMNEZfZFlUQWhjY2ZURnlyUjluWFl6WDE3OG1aRHBCRlFJUUhlUDVjb1dlSW01V0ZqdE5pR0N6Y1JPcnVwSzl5WVg1TzhjbWRobVE2Y01VSmtSZGxNNXRYbC02YncxTVVLSUp5V3hORmVSdVdLQUpHOWhBU3NKMGxTQ0w1T0k3d2lGUnBlZ3dJN2dadXI2U2JlMWdycFJtM3ZVNUQ4cWo1eEhYQTVZdnJNTkZ5Ni1aX09ZSQ?oc=5",
+     "d": "maxpreps.com"
+    },
+    {
+     "t": "Huntington Beach Basketball Videos",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS2RObktsUFZRZXNDMWxiNmlwcFVqNjR4R1BOUTdBREFZbnhBby1STk80WUg1U29keHVxamNWQThPWGMtQkZWNVVnWVJYcEJwSmhMVmNwbFdOdU4zTnhmM1E0TDNhNHZoT1Iyb1JWRUo5MzJuNmNFOXJQUUNrQlBLbVB1dWNPYnEwcVN5WG45ZTRTTkVxeEk5XzV3c3VsVlczeFM5NTF5cGVJTmgxNXRzS1BxbHFxVDBTdjlqOWl3T3lsQjZLMGNleUd0WF9Hc2otWWhFdA?oc=5",
+     "d": "maxpreps.com"
+    },
+    {
+     "t": "Huntington St. Surf Report, Surf Forecast and Surf Cam",
+     "u": "https://www.surfline.com/surf-report/huntington-st-/58bdebbc82d034001252e3d2",
+     "d": "surfline.com"
+    }
+   ]
+  }
+ ]
+}
