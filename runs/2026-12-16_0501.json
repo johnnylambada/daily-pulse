@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-16_0501",
+ "stamp": "2026-12-16 05:01",
+ "date": "2026-12-16",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Anthropic, OpenAI and Meta jointly disrupt a Russian recruiting operation",
+     "u": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "d": "anthropic.com",
+     "x": "https://x.com/AnthropicAI/status/2132933588140392879",
+     "h": "AnthropicAI"
+    },
+    {
+     "t": "Google launches Gemini Decision 2, a multimodal scoring model at $0.10 per 1M input tokens",
+     "u": "https://aistudio.google.com/social_preview/page/prompts/new_chat",
+     "d": "aistudio.google.com",
+     "x": "https://x.com/OfficialLoganK/status/2132955991616741488",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "Anthropic Institute: agent hours at Anthropic are up about 500-fold since late 2025",
+     "u": "https://www.anthropic.com/institute/scaling-agents",
+     "d": "anthropic.com",
+     "x": "https://x.com/AnthropicAI/status/2132907661876142081",
+     "h": "AnthropicAI"
+    },
+    {
+     "t": "OpenAI: GPT-6 Cyber adapts exploits to live targets with \"dynamic weird machine programming\"",
+     "u": "https://x.com/OpenAI/status/2132963443158511930",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2132963443158511930",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Neuralink shows a spinal-injury patient building with his thoughts",
+     "u": "https://x.com/neuralink/status/2132920221686169985",
+     "d": "x.com",
+     "x": "https://x.com/neuralink/status/2132920221686169985",
+     "h": "neuralink"
+    },
+    {
+     "t": "Unverified: SemiAnalysis says OpenAI's first in-house Jalape\u00f1o chip posted up to 17x perf per watt vs Vera Rubin NVL72",
+     "u": "https://openai.com/index/jalapeno-first-results/",
+     "d": "openai.com",
+     "x": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+     "h": "SemiAnalysis_"
+    },
+    {
+     "t": "Musk: UK FSD (Supervised) approval \"probably\" by late February or early March",
+     "u": "https://x.com/elonmusk/status/2132903325565964773",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2132903325565964773",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Anthropic Economic Index: AI-exposed industries up 20% in productivity, no visible hit to jobs yet",
+     "u": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+     "d": "anthropic.com",
+     "x": "https://x.com/AnthropicAI/status/2132984863087059173",
+     "h": "AnthropicAI"
+    },
+    {
+     "t": "Update: EU tally is 22 countries for Tesla Assisted Driving, none against",
+     "u": "https://x.com/SawyerMerritt/status/2132889066291294546",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2132889066291294546",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "DeepSeek V4.1 Flash 1214 ties Kimi K3.1 Pro as the top open-weights coding agent",
+     "u": "https://www.together.ai/models/deepseek-v4-1-flash-1214",
+     "d": "together.ai",
+     "x": "https://x.com/ArtificialAnlys/status/2133008110524805444",
+     "h": "ArtificialAnlys"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Soldier who made $400,000 on Maduro bet takes the stand",
+     "u": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Outlet shopping 101: How to tell if you're really getting a deal",
+     "u": "https://www.cbsnews.com/news/holiday-shopping-2026-outlet-deals/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Lutnick\u2019s Biggest Risk: A \u2018Code Red\u2019 Moment in the Senate",
+     "u": "https://www.wsj.com/politics/policy/lutnicks-biggest-risk-a-code-red-moment-in-the-senate-0dd84c67?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
+     "u": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California",
+     "u": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Senate panel seeks years' worth of intel on tech diversion to China",
+     "u": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Will inflation ever drop, and other key economic questions for 2027",
+     "u": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Is Turning Point USA at Its Own Turning Point?",
+     "u": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Border Patrol agent charged with murder in killing of Alex Pretti",
+     "u": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+     "d": "npr.org"
+    },
+    {
+     "t": "China\u2019s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
+     "u": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Cotton blocks permanent daylight saving time in the Senate",
+     "u": "https://thehill.com/homenews/senate/6282922-cotton-blocks-scott-daylight-saving/",
+     "d": "thehill.com",
+     "x": "https://x.com/thehill/status/2132939939775943127",
+     "h": "thehill"
+    },
+    {
+     "t": "Minnesota charges Border Patrol agent Jesus Ochoa with murder in the killing of Alex Pretti",
+     "u": "https://www.cnn.com/2026/12/15/us/alex-pretti-killing-charges-minneapolis?Date=20261215&Profile=CNN&utm_content=1797364247&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2132926401338548623",
+     "h": "CNN"
+    },
+    {
+     "t": "Venezuela releases dozens of prisoners after Delcy Rodr\u00edguez announces the \u201clargest pardon\u201d in its history",
+     "u": "https://www.reuters.com/world/americas/venezuela-national-assembly-approves-2768-billion-budget-2027-2026-12-15/?taid=6b21e9b9547004000105d9ab&utm_campaign=trueAnthem:+Trending+Content&utm_medium=trueAnthem&utm_source=twitter",
+     "d": "reuters.com",
+     "x": "https://x.com/CNN/status/2133023307460964462",
+     "h": "CNN"
+    },
+    {
+     "t": "Six air traffic controllers fired for timecard fraud after the deadly LaGuardia collision",
+     "u": "https://www.cnn.com/2026/12/15/us/us-fires-air-traffic-controllers-time-card-fraud?Date=20261216&Profile=CNN&utm_content=1797387365&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2133026851522011218",
+     "h": "CNN"
+    },
+    {
+     "t": "Trump hosts Xi for a private dinner at Doral, saying AI guardrails may be the most important topic",
+     "u": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit?utm_medium=Social&utm_source=Twitter",
+     "d": "scmp.com",
+     "x": "https://x.com/CBSNews/status/2132982280595354110",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Ukrainian Flamingo cruise missiles reportedly hit the Perm Gunpowder Plant in Russia",
+     "u": "https://x.com/AMK_Mapping_/status/2133077570384195836",
+     "d": "x.com",
+     "x": "https://x.com/AMK_Mapping_/status/2133077570384195836",
+     "h": "AMK_Mapping_"
+    },
+    {
+     "t": "Most Democratic voters say Kamala Harris should not run again in 2028",
+     "u": "https://www.washingtonpost.com/politics/2026/12/15/most-democratic-voters-say-kamala-harris-shouldnt-run-2028-poll-finds/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2132883567755641329",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "FDA approves the first blood test that screens for about 50 types of cancer",
+     "u": "https://x.com/NewsHour/status/2132986676075004396",
+     "d": "x.com",
+     "x": "https://x.com/NewsHour/status/2132986676075004396",
+     "h": "NewsHour"
+    },
+    {
+     "t": "Border Patrol agent charged with murder in the shooting death of Minneapolis nurse Alex Pretti",
+     "u": "https://www.yahoo.com/news/us/articles/us-border-patrol-agent-charged-211959799.html?fr=sycsrp_catchall",
+     "d": "yahoo.com",
+     "x": "https://x.com/ABCWorldNews/status/2133029385683026256",
+     "h": "ABCWorldNews"
+    },
+    {
+     "t": "Thailand holds the royal cremation of the late Queen Mother Sirikit",
+     "u": "https://today.rtl.lu/news/world/thailand-bids-grand-farewell-to-late-queen-mother-sirikit-1144380579",
+     "d": "today.rtl.lu",
+     "x": "https://x.com/AFP/status/2133073031245320258",
+     "h": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "GPT-6.3 Astra's vision raises privacy alarms",
+     "u": "https://x.com/Intelligence_ai/status/2132995321836052915",
+     "d": "x.com",
+     "x": "https://x.com/Intelligence_ai/status/2132995321836052915",
+     "h": "Intelligence_ai"
+    },
+    {
+     "t": "Hyperagent spins out of Airtable with a $60M seed and launches Hyperagent 2.0",
+     "u": "https://x.com/howietl/status/2132883300696105450",
+     "d": "x.com",
+     "x": "https://x.com/howietl/status/2132883300696105450",
+     "h": "howietl"
+    },
+    {
+     "t": "Anthropic adds voice conversations to Claude Code in beta",
+     "u": "https://x.com/ClaudeDevs/status/2132951643415367772",
+     "d": "x.com",
+     "x": "https://x.com/ClaudeDevs/status/2132951643415367772",
+     "h": "ClaudeDevs"
+    },
+    {
+     "t": "Claude desktop adds Broadcast mode in beta",
+     "u": "https://x.com/ClaudeDevs/status/2132911536733602047",
+     "d": "x.com",
+     "x": "https://x.com/ClaudeDevs/status/2132911536733602047",
+     "h": "ClaudeDevs"
+    },
+    {
+     "t": "Google Research proves hash tables need randomness, solving a 35-year-old problem",
+     "u": "https://x.com/GoogleResearch/status/2132923152879759738",
+     "d": "x.com",
+     "x": "https://x.com/GoogleResearch/status/2132923152879759738",
+     "h": "GoogleResearch"
+    },
+    {
+     "t": "ChatGPT Plus users get dotmail, and dots can now email people for you",
+     "u": "https://x.com/ChatGPT/status/2132955232338424057",
+     "d": "x.com",
+     "x": "https://x.com/ChatGPT/status/2132955232338424057",
+     "h": "ChatGPT"
+    },
+    {
+     "t": "Google to require MCP servers or Workspace CLI for AI agents using Gmail, Calendar and Drive",
+     "u": "https://x.com/mark_k/status/2132880201855988126",
+     "d": "x.com",
+     "x": "https://x.com/mark_k/status/2132880201855988126",
+     "h": "mark_k"
+    },
+    {
+     "t": "Claude Max users can now claim usernames and public profiles",
+     "u": "https://x.com/claudeai/status/2132933995763511721",
+     "d": "x.com",
+     "x": "https://x.com/claudeai/status/2132933995763511721",
+     "h": "claudeai"
+    },
+    {
+     "t": "Shopify chart: PR velocity up while incidents per PR fall",
+     "u": "https://x.com/jmwind/status/2133007274528379291",
+     "d": "x.com",
+     "x": "https://x.com/jmwind/status/2133007274528379291",
+     "h": "jmwind"
+    },
+    {
+     "t": "Loyal releases Loyal 6GB, an open-weight 27B assistant model that runs on your own devices",
+     "u": "https://x.com/loyal/status/2133032083480355182",
+     "d": "x.com",
+     "x": "https://x.com/loyal/status/2133032083480355182",
+     "h": "loyal"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Travis Kalanick accuses Toast of cutting off Otter's restaurant customers (bearish on Toast, new)",
+     "u": "https://x.com/travisk/status/2133034005519892752",
+     "d": "x.com",
+     "x": "https://x.com/travisk/status/2133034005519892752",
+     "h": "travisk"
+    },
+    {
+     "t": "Update: VoiceOS gets an acquisition offer and VC interest after OpenAI's Skydive launch",
+     "u": "https://x.com/kai_brokering/status/2132949228255428707",
+     "d": "x.com",
+     "x": "https://x.com/kai_brokering/status/2132949228255428707",
+     "h": "kai_brokering"
+    },
+    {
+     "t": "Todd Combs on running $10B of JPMorganChase capital for defense, energy and frontier tech",
+     "u": "https://x.com/patrick_oshag/status/2132822994288259349",
+     "d": "x.com",
+     "x": "https://x.com/patrick_oshag/status/2132822994288259349",
+     "h": "patrick_oshag"
+    },
+    {
+     "t": "Sabi partners with Qualcomm to put the unreleased Snapdragon AR1+ in its smart cap",
+     "u": "https://x.com/sabi/status/2132975473424826879",
+     "d": "x.com",
+     "x": "https://x.com/sabi/status/2132975473424826879",
+     "h": "sabi"
+    },
+    {
+     "t": "Paper launches agent-native components",
+     "u": "https://x.com/stephenhaney/status/2132886764851462572",
+     "d": "x.com",
+     "x": "https://x.com/stephenhaney/status/2132886764851462572",
+     "h": "stephenhaney"
+    },
+    {
+     "t": "Goodfire raises a $200M Series C for interpretability",
+     "u": "https://x.com/eric_ho/status/2132885129240686971",
+     "d": "x.com",
+     "x": "https://x.com/eric_ho/status/2132885129240686971",
+     "h": "eric_ho"
+    },
+    {
+     "t": "Sail Research makes cache hits free on DeepSeek V4.1 Flash",
+     "u": "https://x.com/sailresearchco/status/2133004405423382535",
+     "d": "x.com",
+     "x": "https://x.com/sailresearchco/status/2133004405423382535",
+     "h": "sailresearchco"
+    },
+    {
+     "t": "VCs crowd into the same hot deals (mixed, not a change)",
+     "u": "https://x.com/lennypruss/status/2133025306294489543",
+     "d": "x.com",
+     "x": "https://x.com/lennypruss/status/2133025306294489543",
+     "h": "lennypruss"
+    },
+    {
+     "t": "Anthropic's internal agent count climbs to about 43,000 (bullish, continuing)",
+     "u": "https://x.com/socialcapital/status/2132961738287161846",
+     "d": "x.com",
+     "x": "https://x.com/socialcapital/status/2132961738287161846",
+     "h": "socialcapital"
+    },
+    {
+     "t": "Jack Clark: 2027 will feel like ten years of this one (bullish on AI pace; no change)",
+     "u": "https://x.com/EvanLuthra/status/2132911726089887796",
+     "d": "x.com",
+     "x": "https://x.com/EvanLuthra/status/2132911726089887796",
+     "h": "EvanLuthra"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Elon Musk: SpaceX shares for kids could start distributing this week",
+     "u": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+     "d": "apps.apple.com",
+     "x": "https://x.com/elonmusk/status/2132973758302548014",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Musk: China's solar growth will overtake coal in 3 or 4 years",
+     "u": "https://x.com/elonmusk/status/2132945397379375451",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2132945397379375451",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Meta's Muse AI assistant arrives on Windows",
+     "u": "https://x.com/finkd/status/2132868314942824880",
+     "d": "x.com",
+     "x": "https://x.com/finkd/status/2132868314942824880",
+     "h": "finkd"
+    },
+    {
+     "t": "Rtings finds LG TV firmware that spots its test patterns",
+     "u": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+     "d": "hackaday.com",
+     "x": "https://x.com/Pirat_Nation/status/2132913834037793169",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Google launches Lyria 4, its newest music model",
+     "u": "https://x.com/GoogleAIStudio/status/2132899664890343450",
+     "d": "x.com",
+     "x": "https://x.com/GoogleAIStudio/status/2132899664890343450",
+     "h": "GoogleAIStudio"
+    },
+    {
+     "t": "Fei-Fei Li: AI must remain an open science",
+     "u": "https://x.com/drfeifei/status/2132898744165392806",
+     "d": "x.com",
+     "x": "https://x.com/drfeifei/status/2132898744165392806",
+     "h": "drfeifei"
+    },
+    {
+     "t": "Tim Sweeney compares a liability proposal to punishing speakers",
+     "u": "https://x.com/TimSweeneyEpic/status/2132970543695491330",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2132970543695491330",
+     "h": "TimSweeneyEpic"
+    },
+    {
+     "t": "Paul Graham: 'You are exactly right' is now burned by AI",
+     "u": "https://x.com/paulg/status/2132920781206114530",
+     "d": "x.com",
+     "x": "https://x.com/paulg/status/2132920781206114530",
+     "h": "paulg"
+    },
+    {
+     "t": "Nvidia releases Nemotron 3.5 Decision, an open 8B model for agent decisions",
+     "u": "https://local.ai",
+     "d": "local.ai",
+     "x": "https://x.com/NVIDIAAI/status/2132869189526512018",
+     "h": "NVIDIAAI"
+    },
+    {
+     "t": "Toys for Bob says Spyro: A Realm Beyond was made entirely without AI",
+     "u": "https://x.com/Pirat_Nation/status/2132973729030209581",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2132973729030209581",
+     "h": "Pirat_Nation"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "OpenAI's Dave Aitel: \"dynamic weird machine programming\" for exploitation",
+     "u": "https://x.com/ryanaraine/status/2132908304255123675",
+     "d": "x.com",
+     "x": "https://x.com/ryanaraine/status/2132908304255123675",
+     "h": "ryanaraine"
+    },
+    {
+     "t": "New SANGUIS group claims KYC and wallet data from Indonesian crypto exchange Pintu",
+     "u": "https://x.com/DailyDarkWeb/status/2132932705994043438",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2132932705994043438",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "SAEnguine: MediaTek mt_wifi router driver flaws let anyone in range join a WPA3 network without the password",
+     "u": "https://subjective.work/blog/saenguine/en.html",
+     "d": "subjective.work",
+     "x": "https://x.com/i/status/2132806436677964198",
+     "h": "i"
+    },
+    {
+     "t": "Update: GPT-6 Cyber got code execution in every trial where a conventional exploit always failed",
+     "u": "https://x.com/nicoleperlroth/status/2132984352476967178",
+     "d": "x.com",
+     "x": "https://x.com/nicoleperlroth/status/2132984352476967178",
+     "h": "nicoleperlroth"
+    },
+    {
+     "t": "One vulnerability found in dozens of S3 implementations, including CoreWeave, Supabase and MinIO",
+     "u": "https://x.com/orenyomtov/status/2132838158865768713",
+     "d": "x.com",
+     "x": "https://x.com/orenyomtov/status/2132838158865768713",
+     "h": "orenyomtov"
+    },
+    {
+     "t": "Update: Trend Micro says NemesIIS attack exposed partner portal logins",
+     "u": "https://cybersecuritynews.com/trend-micro-data-breach/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2132906036646334500",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "Critical ARTEX flaw (CVE-2026-151911) lets a scanned website hijack the attacker's own AI agent",
+     "u": "https://x.com/DailyDarkWeb/status/2132995278001057822",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2132995278001057822",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Unit 42: Inception cluster is using the ARTEX agentic offensive framework",
+     "u": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt?utm_campaign=tti_artex-aof-inception",
+     "d": "github.com",
+     "x": "https://x.com/Unit42_Intel/status/2132908568378519805",
+     "h": "Unit42_Intel"
+    },
+    {
+     "t": "Compromised Redis engineer accounts pushed secret-dumping workflows to at least 9 Redis repos",
+     "u": "https://www.aikido.dev/blog/redis-github-accounts-compromised",
+     "d": "aikido.dev",
+     "x": "https://x.com/AikidoSecurity/status/2133059992106221678",
+     "h": "AikidoSecurity"
+    },
+    {
+     "t": "Hostile Harbor phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+     "u": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2132872990836564086",
+     "h": "BleepinComputer"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Huntington Beach Boys Varsity Basketball @ Newport Harbor",
+     "u": "https://www.maxpreps.com/ca/basketball/game/huntington-beach-vs-newport-harbor-newport-beach/12-18-2026/?c=105f8ec1-64b9-461b-8de8-62fdf1d9dd2a",
+     "d": "maxpreps.com"
+    },
+    {
+     "t": "Huntington Beach, CA \u2013 At Least One Person Injured in Multi-Car Crash on 405 FreewayAccording to the California Highway Patrol, the pileup took place around 10:",
+     "u": "https://www.facebook.com/accidentnews247/photos/huntington-beach-ca-at-least-one-person-injured-in-multi-car-crash-on-405-freewa/1494607299521163/",
+     "d": "facebook.com"
+    },
+    {
+     "t": "At Least 1 Person Injured in Huntington Beach Car Accident on 405 Fwy",
+     "u": "https://www.pacificattorneygroup.com/accident-news/huntington-beach-ca-at-least-one-person-injured-in-multi-car-crash-on-405-freeway/",
+     "d": "pacificattorneygroup.com"
+    }
+   ]
+  }
+ ]
+}
