@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-17_0501",
+ "stamp": "2026-12-17 05:01",
+ "date": "2026-12-17",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Update: Trump vetoes the Epstein files bill minutes before it would have become law; House plans an override vote",
+     "u": "https://x.com/NBCNews/status/2133430877296214160",
+     "d": "x.com",
+     "x": "https://x.com/NBCNews/status/2133430877296214160",
+     "h": "NBCNews"
+    },
+    {
+     "t": "Update: Trump strongly considering a veto of the Epstein files bill hours before it becomes law",
+     "u": "https://x.com/CNNPolitics/status/2133395374232481933",
+     "d": "x.com",
+     "x": "https://x.com/CNNPolitics/status/2133395374232481933",
+     "h": "CNNPolitics"
+    },
+    {
+     "t": "Meta launches Muse Video 2 and Muse Image 2, and Muse Video 2 takes #1 in the Video Arena",
+     "u": "https://x.com/AIatMeta/status/2133323393197887676",
+     "d": "x.com",
+     "x": "https://x.com/AIatMeta/status/2133323393197887676",
+     "h": "AIatMeta"
+    },
+    {
+     "t": "CISA adds 21 actively exploited bugs to KEV, including SAP NetWeaver (CVSS 10.0), FortiWeb, Veeam and F5",
+     "u": "https://x.com/DailyDarkWeb/status/2133295068379275292",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2133295068379275292",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Cisco confirms attackers are exploiting a critical ASA and FTD zero-day",
+     "u": "https://x.com/The_Cyber_News/status/2133425649469800744",
+     "d": "x.com",
+     "x": "https://x.com/The_Cyber_News/status/2133425649469800744",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "Cisco ASA and FTD VPN web server RCE CVE-2026-131524 (CVSS 10.0) is under active exploitation",
+     "u": "https://x.com/Daily_CyberSec/status/2133237704896790558",
+     "d": "x.com",
+     "x": "https://x.com/Daily_CyberSec/status/2133237704896790558",
+     "h": "Daily_CyberSec"
+    },
+    {
+     "t": "Critical Drupal core JSON:API flaw CVE-2026-154269 is under active exploitation",
+     "u": "https://securityonline.info/drupal-core-vulnerability-cve-2026-154269-exploited/",
+     "d": "securityonline.info",
+     "x": "https://x.com/Daily_CyberSec/status/2133349901396304109",
+     "h": "Daily_CyberSec"
+    },
+    {
+     "t": "Update: CISA adds Windows HTTP.sys \"IIS2Bleed\" (CVE-2026-145705) to KEV, bringing Dec. 16 additions to 22",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+     "d": "cisa.gov",
+     "x": "https://x.com/DailyDarkWeb/status/2133333761890623875",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Update: New York attorney general investigates Nvidia after Jensen Huang's disclosure",
+     "u": "https://x.com/TheKoreaHerald/status/2133431898533667139",
+     "d": "x.com",
+     "x": "https://x.com/TheKoreaHerald/status/2133431898533667139",
+     "h": "TheKoreaHerald"
+    },
+    {
+     "t": "GPT-6.3 Astra scores 100% on ARC-AGI-3 and helps build a new elliptic-curve attack",
+     "u": "https://x.com/sherwinwu/status/2133286493053747385",
+     "d": "x.com",
+     "x": "https://x.com/sherwinwu/status/2133286493053747385",
+     "h": "sherwinwu"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "What to Know About Trump\u2019s Epstein Files Veto and a Possible Override",
+     "u": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+     "u": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "How Nvidia\u2019s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+     "u": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Pilot of missing NH plane believed to have left country",
+     "u": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
+     "u": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Senate Report Alleges Billing Abuses by a Big Methadone Clinic Operator",
+     "u": "https://www.wsj.com/us-news/law/senate-report-alleges-billing-abuses-by-a-big-methadone-clinic-operator-a48cc02f?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Howard Lutnick to testify at Senate hearing on Nvidia chip scandal",
+     "u": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+     "u": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "'Walking soccer' keeps athletes on the field into old age",
+     "u": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+     "d": "npr.org"
+    },
+    {
+     "t": "Trump\u2019s Justice Department Is Still Seeking Sensitive Voter Data From States",
+     "u": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Trump tells Reuters he and Xi discussed AI guardrails",
+     "u": "https://x.com/CNBC/status/2133348252523094332",
+     "d": "x.com",
+     "x": "https://x.com/CNBC/status/2133348252523094332",
+     "h": "CNBC"
+    },
+    {
+     "t": "Update: Trump says \"I don't want to preside over a depression\" at his post-G20 press conference",
+     "u": "https://x.com/FortuneMagazine/status/2133302536631173263",
+     "d": "x.com",
+     "x": "https://x.com/FortuneMagazine/status/2133302536631173263",
+     "h": "FortuneMagazine"
+    },
+    {
+     "t": "Israeli strike kills four Nepali UN peacekeepers in Syria",
+     "u": "https://x.com/AlArabiya_Eng/status/2133437267171484093",
+     "d": "x.com",
+     "x": "https://x.com/AlArabiya_Eng/status/2133437267171484093",
+     "h": "AlArabiya_Eng"
+    },
+    {
+     "t": "Update: Trump tells the G20 that Ukraine is the obstacle to peace; Macron calls that \"incorrect and inappropriate\"",
+     "u": "https://x.com/washingtonpost/status/2133249626723553758",
+     "d": "x.com",
+     "x": "https://x.com/washingtonpost/status/2133249626723553758",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "India and the EU formally seal their free trade agreement in Brussels",
+     "u": "https://x.com/IndiaToday/status/2133375211773002216",
+     "d": "x.com",
+     "x": "https://x.com/IndiaToday/status/2133375211773002216",
+     "h": "IndiaToday"
+    },
+    {
+     "t": "Update: Second Epstein files bill set to become law even without Trump's signature",
+     "u": "https://x.com/NBCNews/status/2133346446048956722",
+     "d": "x.com",
+     "x": "https://x.com/NBCNews/status/2133346446048956722",
+     "h": "NBCNews"
+    },
+    {
+     "t": "Tanker struck by an unidentified projectile while leaving the Strait of Hormuz",
+     "u": "https://x.com/AlArabiya_Eng/status/2133437268190745047",
+     "d": "x.com",
+     "x": "https://x.com/AlArabiya_Eng/status/2133437268190745047",
+     "h": "AlArabiya_Eng"
+    },
+    {
+     "t": "China says Trump vowed to \"cooperate\" on chips at his dinner with Xi",
+     "u": "https://finance.yahoo.com/technology/articles/china-says-trump-vowed-cooperate-055940542.html?soc_src=social-sh&soc_trk=tw&tsrc=twtr",
+     "d": "finance.yahoo.com",
+     "x": "https://x.com/TraceyRyniec/status/2133301053026136156",
+     "h": "TraceyRyniec"
+    },
+    {
+     "t": "Nvidia scandal widens as Lutnick heads to the Senate on Thursday",
+     "u": "https://x.com/ABCWorldNews/status/2133391764954489277",
+     "d": "x.com",
+     "x": "https://x.com/ABCWorldNews/status/2133391764954489277",
+     "h": "ABCWorldNews"
+    },
+    {
+     "t": "EU leaders agree to open all remaining membership negotiations with Ukraine",
+     "u": "https://x.com/japantimes/status/2133419983363309664",
+     "d": "x.com",
+     "x": "https://x.com/japantimes/status/2133419983363309664",
+     "h": "japantimes"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Anthropic makes Claude for Outlook generally available",
+     "u": "https://x.com/ReindentAI/status/2133435253750419648",
+     "d": "x.com",
+     "x": "https://x.com/ReindentAI/status/2133435253750419648",
+     "h": "ReindentAI"
+    },
+    {
+     "t": "State Department cable warned of \"industrial-scale\" Nvidia chip diversion to China months ago",
+     "u": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/",
+     "d": "reuters.com",
+     "x": "https://x.com/JoshTBoswell/status/2133324190857998718",
+     "h": "JoshTBoswell"
+    },
+    {
+     "t": "Perplexity releases Hydra 1 Flash, an open-weight research model",
+     "u": "https://x.com/KFoundry/status/2133379312309117074",
+     "d": "x.com",
+     "x": "https://x.com/KFoundry/status/2133379312309117074",
+     "h": "KFoundry"
+    },
+    {
+     "t": "Update: Muse Video 2 tops Artificial Analysis video leaderboards as Muse Image 2 goes live in Meta's API",
+     "u": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+     "d": "x.com",
+     "x": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+     "h": "ArtificialAnlys"
+    },
+    {
+     "t": "Google makes its new Gemini agent free for all eligible users",
+     "u": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "d": "blog.google",
+     "x": "https://x.com/GeminiApp/status/2133298338791645281",
+     "h": "GeminiApp"
+    },
+    {
+     "t": "Google launches Gemini Live Duplex 1 and Gemini Live 1 realtime voice models",
+     "u": "https://x.com/OfficialLoganK/status/2133291819282886742",
+     "d": "x.com",
+     "x": "https://x.com/OfficialLoganK/status/2133291819282886742",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "X Square Robot introduces XRZero-G1 for zero-shot whole-body mobile manipulation",
+     "u": "https://x.com/XSquareRobot/status/2133397168186851384",
+     "d": "x.com",
+     "x": "https://x.com/XSquareRobot/status/2133397168186851384",
+     "h": "XSquareRobot"
+    },
+    {
+     "t": "GPT-6.3 Astra may have found a new moon of Jupiter",
+     "u": "https://x.com/adonis_singh/status/2133413552421585062",
+     "d": "x.com",
+     "x": "https://x.com/adonis_singh/status/2133413552421585062",
+     "h": "adonis_singh"
+    },
+    {
+     "t": "Anthropic makes Claude for Outlook generally available on all paid plans",
+     "u": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+     "d": "claude.com",
+     "x": "https://x.com/claudeai/status/2133249367868092649",
+     "h": "claudeai"
+    },
+    {
+     "t": "Google DeepMind launches Gemini Titanium, a frontier cyber-defense model",
+     "u": "https://x.com/OfficialLoganK/status/2133236655821869218",
+     "d": "x.com",
+     "x": "https://x.com/OfficialLoganK/status/2133236655821869218",
+     "h": "OfficialLoganK"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Fervo lines up $4.8B for 1 GW more of enhanced geothermal at Cape Station",
+     "u": "https://x.com/ionyad/status/2133423574387986905",
+     "d": "x.com",
+     "x": "https://x.com/ionyad/status/2133423574387986905",
+     "h": "ionyad"
+    },
+    {
+     "t": "Sequoia is raising billions for a fund that holds only Stripe",
+     "u": "https://x.com/thisweekinvc/status/2133362987478163480",
+     "d": "x.com",
+     "x": "https://x.com/thisweekinvc/status/2133362987478163480",
+     "h": "thisweekinvc"
+    },
+    {
+     "t": "Atomic Industries gets up to $1.125B in Pentagon loan backing",
+     "u": "https://x.com/aphysicist/status/2133285639822987608",
+     "d": "x.com",
+     "x": "https://x.com/aphysicist/status/2133285639822987608",
+     "h": "aphysicist"
+    },
+    {
+     "t": "Ramp raises $3B at a $78B valuation",
+     "u": "https://x.com/StarterNoise/status/2133261302222954799",
+     "d": "x.com",
+     "x": "https://x.com/StarterNoise/status/2133261302222954799",
+     "h": "StarterNoise"
+    },
+    {
+     "t": "Databricks raises $4B at a $236B valuation",
+     "u": "https://x.com/alighodsi/status/2133240089346195600",
+     "d": "x.com",
+     "x": "https://x.com/alighodsi/status/2133240089346195600",
+     "h": "alighodsi"
+    },
+    {
+     "t": "Ramp raises $3B at a $78B valuation led by Coatue",
+     "u": "https://x.com/jbahrdestefano/status/2133203219304100169",
+     "d": "x.com",
+     "x": "https://x.com/jbahrdestefano/status/2133203219304100169",
+     "h": "jbahrdestefano"
+    },
+    {
+     "t": "Launchpoint raises a $45M Series A co-led by Goodwater and GV",
+     "u": "https://x.com/jbahrdestefano/status/2133333294016241932",
+     "d": "x.com",
+     "x": "https://x.com/jbahrdestefano/status/2133333294016241932",
+     "h": "jbahrdestefano"
+    },
+    {
+     "t": "Aktoria Robotics raises a $6M seed for robot-training infrastructure",
+     "u": "https://x.com/i/status/2133237161172275205",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2133237161172275205",
+     "h": "i"
+    },
+    {
+     "t": "Cyera raises a $1B Series H at a $20B valuation",
+     "u": "https://x.com/Redpoint/status/2133279402557579276",
+     "d": "x.com",
+     "x": "https://x.com/Redpoint/status/2133279402557579276",
+     "h": "Redpoint"
+    },
+    {
+     "t": "Deena Shakir leaves Lux to launch Consequential Ventures, an early-stage AI fund",
+     "u": "https://x.com/deenashakir/status/2133265494559842777",
+     "d": "x.com",
+     "x": "https://x.com/deenashakir/status/2133265494559842777",
+     "h": "deenashakir"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Linux privilege escalation flaw reported on every kernel since v4.20",
+     "u": "https://seclists.org/oss-sec/2026/q4/1214",
+     "d": "seclists.org",
+     "x": "https://x.com/newsycombinator/status/2133374407817167325",
+     "h": "newsycombinator"
+    },
+    {
+     "t": "Redis confirms a breach of its development systems, with backups from 26 customer databases taken",
+     "u": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "d": "redis.io",
+     "x": "https://x.com/newsycombinator/status/2133307034485539259",
+     "h": "newsycombinator"
+    },
+    {
+     "t": "Anna's Archive says it is likely shutting down after losing access to its servers",
+     "u": "https://x.com/Pirat_Nation/status/2133291077054382313",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2133291077054382313",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "PHP will ship critical security fixes for every supported version on Thursday",
+     "u": "https://x.com/The_Cyber_News/status/2133403411999866965",
+     "d": "x.com",
+     "x": "https://x.com/The_Cyber_News/status/2133403411999866965",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "Update: Meta will cap US teens at two hours of daily scrolling under an $18 billion settlement with states",
+     "u": "https://x.com/Pirat_Nation/status/2133214062473253252",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2133214062473253252",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Apple scales back Vision Pro availability as employees say it \"feels like a dead product\"",
+     "u": "https://x.com/slashdot/status/2133352573453132154",
+     "d": "x.com",
+     "x": "https://x.com/slashdot/status/2133352573453132154",
+     "h": "slashdot"
+    },
+    {
+     "t": "Four states sue Google, OpenAI, Anthropic, SpaceX and Meta over AI",
+     "u": "https://x.com/LundukeJournal/status/2133303577913462824",
+     "d": "x.com",
+     "x": "https://x.com/LundukeJournal/status/2133303577913462824",
+     "h": "LundukeJournal"
+    },
+    {
+     "t": "Anthropic is negotiating about $17 billion in loans to buy Nvidia chips",
+     "u": "https://x.com/techsnif/status/2133412746876068239",
+     "d": "x.com",
+     "x": "https://x.com/techsnif/status/2133412746876068239",
+     "h": "techsnif"
+    },
+    {
+     "t": "Apple signs an $8.5 billion deal with Micron to make memory chips in the US",
+     "u": "https://x.com/Pirat_Nation/status/2133261374218207553",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2133261374218207553",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Congress moves on transportation bills, with the Chinese car ban expected to pass nearly unanimously",
+     "u": "https://x.com/davidshepardson/status/2133384082587631750",
+     "d": "x.com",
+     "x": "https://x.com/davidshepardson/status/2133384082587631750",
+     "h": "davidshepardson"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Dirty Wrap: 8-year-old Linux kernel kTLS bug gives local users root in under a second (CVE-2026-145930)",
+     "u": "https://x.com/thecybersecguru/status/2133408652656849266",
+     "d": "x.com",
+     "x": "https://x.com/thecybersecguru/status/2133408652656849266",
+     "h": "thecybersecguru"
+    },
+    {
+     "t": "Barracuda ESG command injection CVE-2026-151754 (CVSS 9.2) is being exploited for root access",
+     "u": "https://securityonline.info/barracuda-esg-command-injection-cve-2026-151754/",
+     "d": "securityonline.info",
+     "x": "https://x.com/Daily_CyberSec/status/2133386639082741842",
+     "h": "Daily_CyberSec"
+    },
+    {
+     "t": "shadow-utils privilege escalation CVE-2026-150246 has a public PoC",
+     "u": "https://x.com/Daily_CyberSec/status/2133406137273750006",
+     "d": "x.com",
+     "x": "https://x.com/Daily_CyberSec/status/2133406137273750006",
+     "h": "Daily_CyberSec"
+    },
+    {
+     "t": "Attackers target CVSS 10.0 SAP NetWeaver authentication bypass CVE-2026-120017",
+     "u": "https://x.com/Daily_CyberSec/status/2133208588604641521",
+     "d": "x.com",
+     "x": "https://x.com/Daily_CyberSec/status/2133208588604641521",
+     "h": "Daily_CyberSec"
+    },
+    {
+     "t": "GreyNoise sees a growing number of threat clusters going after NemesIIS (CVE-2026-142748)",
+     "u": "https://viz.greynoise.io/articles/9a21fe84-83f8-4a15-a4b1-30baa011bce6",
+     "d": "viz.greynoise.io",
+     "x": "https://x.com/ImposeCost/status/2133332599485399346",
+     "h": "ImposeCost"
+    },
+    {
+     "t": "Apple CoreMedia flaw let apps get a live camera feed after users tapped \u201cDon't Allow\u201d (CVE-2026-86990)",
+     "u": "https://x.com/blackorbird/status/2133416262168637634",
+     "d": "x.com",
+     "x": "https://x.com/blackorbird/status/2133416262168637634",
+     "h": "blackorbird"
+    },
+    {
+     "t": "VMware vCenter auth bypass CVE-2026-123903 (CVSS 9.8) exploited in an AI-assisted attack",
+     "u": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+     "d": "securityweek.com",
+     "x": "https://x.com/SecurityWeek/status/2133296354063741084",
+     "h": "SecurityWeek"
+    },
+    {
+     "t": "Researcher finds a reliable way to compromise Claude Duet and Cowork, rated Critical (CVSS 9.9)",
+     "u": "https://x.com/wunderwuzzi23/status/2133386519171957063",
+     "d": "x.com",
+     "x": "https://x.com/wunderwuzzi23/status/2133386519171957063",
+     "h": "wunderwuzzi23"
+    },
+    {
+     "t": "Initia loses about 3.47M USDC to a Move VM type-confusion bug",
+     "u": "https://x.com/SlowMist_Team/status/2133407582056505816",
+     "d": "x.com",
+     "x": "https://x.com/SlowMist_Team/status/2133407582056505816",
+     "h": "SlowMist_Team"
+    },
+    {
+     "t": "Cisco ASA and Firepower remote-access VPN authentication bypass (CVE-2026-131525, -131526, -131527) lets attackers open tunnels",
+     "u": "https://x.com/ArmadinSecurity/status/2133249067148771753",
+     "d": "x.com",
+     "x": "https://x.com/ArmadinSecurity/status/2133249067148771753",
+     "h": "ArmadinSecurity"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Egorov: It\u2019s Time for Irvine to Open Its Books to the Public",
+     "u": "https://voiceofoc.org/2026/12/egorov-its-time-for-irvine-to-open-its-books-to-the-public/",
+     "d": "voiceofoc.org"
+    },
+    {
+     "t": "Dozens Are Vying For a Spot on Santa Ana\u2019s City Council; Who Will Join The Dais?",
+     "u": "https://voiceofoc.org/2026/12/dozens-are-vying-for-a-spot-on-santa-anas-city-council-who-will-join-the-dais/",
+     "d": "voiceofoc.org"
+    },
+    {
+     "t": "Santa Ana Bans ICE on Public Property; OC Supervisors Back Off For Now",
+     "u": "https://voiceofoc.org/2026/12/santa-ana-bans-ice-on-public-property-oc-supervisors-back-off-for-now/",
+     "d": "voiceofoc.org"
+    }
+   ]
+  }
+ ]
+}
