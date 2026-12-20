@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-20_0504",
+ "stamp": "2026-12-20 05:04",
+ "date": "2026-12-20",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Elon Musk says Starship Flight 16 could fly as early as Sunday if weather improves, ahead of Monday window",
+     "u": "https://x.com/elonmusk/status/2134429297074925976",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2134429297074925976",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: Anthropic pretraining-block backlash escalates as NVIDIA AI jabs at research restrictions and 380+ mathematicians sign boycott letter",
+     "u": "https://x.com/NVIDIAAI/status/2134458337437864235",
+     "d": "x.com",
+     "x": "https://x.com/NVIDIAAI/status/2134458337437864235",
+     "h": "NVIDIAAI"
+    },
+    {
+     "t": "OpenAI publishes Lean-formalized proposed proof of the Birch and Swinnerton-Dyer Millennium Prize conjecture",
+     "u": "https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture",
+     "d": "alphaxiv.org",
+     "x": "https://x.com/sama/status/2134459705598894566",
+     "h": "sama"
+    },
+    {
+     "t": "Update: OpenAI adds four manuscripts and 23,659 Lean files to its math repo as community launches agent-assisted BSD proof simplification",
+     "u": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
+     "d": "github.com",
+     "x": "https://x.com/danintheory/status/2134458685774876774",
+     "h": "danintheory"
+    },
+    {
+     "t": "Update: Neuralink co-founder DJ Seo showcases Telepathy UI as participant P7 details fast calibration and smart-home control",
+     "u": "https://x.com/djseo/status/2134345773592760558",
+     "d": "x.com",
+     "x": "https://x.com/djseo/status/2134345773592760558",
+     "h": "djseo"
+    },
+    {
+     "t": "OpenAI brings Skydive desktop agent to Windows with free holiday access as GPT-6.3 Astra quotas reset to 100%",
+     "u": "https://x.com/sama/status/2134404866571399541",
+     "d": "x.com",
+     "x": "https://x.com/sama/status/2134404866571399541",
+     "h": "sama"
+    },
+    {
+     "t": "Update: Anthropic's Opus pretraining-block backlash escalates into #declaude cancellations, chargeback calls, and antitrust scrutiny ahead of Nasdaq-100 debut",
+     "u": "https://x.com/thdxr/status/2134322394785349721",
+     "d": "x.com",
+     "x": "https://x.com/thdxr/status/2134322394785349721",
+     "h": "thdxr"
+    },
+    {
+     "t": "NVIDIA Labs releases Open Computer Agent (NOCA) framework with five out-of-model safety controls",
+     "u": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+     "d": "research.nvidia.com",
+     "x": "https://x.com/NVIDIAAI/status/2134419454968971293",
+     "h": "NVIDIAAI"
+    },
+    {
+     "t": "PlayStation hit by account takeover complaints bypassing 2FA and passkeys",
+     "u": "https://x.com/Pirat_Nation/status/2134480345969885270",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2134480345969885270",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Update: Anthropic pretraining-block backlash widens to GDPR deletion toolkit, Tim Sweeney's rebuke, and ex-researcher rival pitch",
+     "u": "https://github.com/0xSero/anthropic-gdpr-toolkit",
+     "d": "github.com",
+     "x": "https://x.com/0xSero/status/2134408320144601340",
+     "h": "0xSero"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Timoth\u00e9e Chalamet calls for AI guardrails on SNL appearance",
+     "u": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+     "u": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+     "u": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+     "u": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Somerville, Mass., is hosting a 'Seinfeld'-style Festivus celebration",
+     "u": "https://www.npr.org/2026/12/20/nx-s1-6071900/somerville-mass-is-hosting-a-seinfeld-style-festivus-celebration",
+     "d": "npr.org"
+    },
+    {
+     "t": "The Push for Americans to Buy Homes on Israel\u2019s Most Contested Land",
+     "u": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Nevada Has an Abundance of Empty Land\u2014but Nowhere to Build",
+     "u": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+     "u": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Man Faked Stabbing to Avoid Revealing He Wasn\u2019t Graduating College, Police Say",
+     "u": "https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees",
+     "u": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Israel's Likud accuses government ministers of blocking highways and trains ahead of mass protest",
+     "u": "https://x.com/netanyahu/status/2134387449023418864",
+     "d": "x.com",
+     "x": "https://x.com/netanyahu/status/2134387449023418864",
+     "h": "netanyahu"
+    },
+    {
+     "t": "MLB bans special team uniforms and hats for Pride Night celebrations",
+     "u": "https://x.com/CBSNews/status/2134345514854309900",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2134345514854309900",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Melania Trump publicly rebukes Rep. Thomas Massie over Jeffrey Epstein files remarks",
+     "u": "https://x.com/USATODAY/status/2134388922759237648",
+     "d": "x.com",
+     "x": "https://x.com/USATODAY/status/2134388922759237648",
+     "h": "USATODAY"
+    },
+    {
+     "t": "Developers circulated an MIT-style open-source license dubbed MITNC-1.0 ('MIT + NO CLAUDE') that explicitly excludes Anthropic, highlighting mounting pushback f",
+     "u": "https://x.com/0000CCS/status/2134435582491480128",
+     "d": "x.com",
+     "x": "https://x.com/0000CCS/status/2134435582491480128",
+     "h": "0000CCS"
+    },
+    {
+     "t": "ICE prepares nationwide arrests of Somali refugees after Rubio decree as Minneapolis mayor pushes back",
+     "u": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+     "d": "cbsnews.com",
+     "x": "https://x.com/camiloreports/status/2134436300987965612",
+     "h": "camiloreports"
+    },
+    {
+     "t": "Epstein files battle escalates after Congress overrides Trump veto as Melania Trump clashes with Rep. Massie",
+     "u": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+     "d": "thehill.com",
+     "x": "https://x.com/CBSNews/status/2134452828236402882",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Sens. Cynthia Lummis and Rick Scott push bill requiring Senate confirmation of regional Fed presidents",
+     "u": "https://x.com/SenLummis/status/2134389557571277142",
+     "d": "x.com",
+     "x": "https://x.com/SenLummis/status/2134389557571277142",
+     "h": "SenLummis"
+    },
+    {
+     "t": "Thousands clash with police in Tel Aviv in largest anti-government rally against PM Gadi Eisenkot",
+     "u": "https://x.com/CBSNews/status/2134476896964645012",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2134476896964645012",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Singapore to deploy more than 50 robots, including humanoids, in Punggol Digital District",
+     "u": "https://www.nation.com.pk/E-Paper/islamabad/2026-12-20/page-10/detail-5",
+     "d": "nation.com.pk",
+     "x": "https://x.com/CNBC/status/2134499047071162776",
+     "h": "CNBC"
+    },
+    {
+     "t": "Israeli drone missiles explode near Gaza City school gate, forcing girls to flee",
+     "u": "https://x.com/ajplus/status/2134455491988500518",
+     "d": "x.com",
+     "x": "https://x.com/ajplus/status/2134455491988500518",
+     "h": "ajplus"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Update: OpenAI confirms GPT-6.3 Astra usage limits are back to 100% across plans",
+     "u": "https://x.com/thsottiaux/status/2134413765903069224",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2134413765903069224",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "NVIDIA's Aleksa Gordi\u0107 and Google DeepMind's Neel Nanda clash over AI acceleration versus \"AI Chernobyl\" risks",
+     "u": "https://x.com/gordic_aleksa/status/2134324419959140404",
+     "d": "x.com",
+     "x": "https://x.com/gordic_aleksa/status/2134324419959140404",
+     "h": "gordic_aleksa"
+    },
+    {
+     "t": "Higgsfield AI launches Anime Studio for 1080p multi-reference anime production, including Claude MCP support",
+     "u": "https://x.com/higgsfield/status/2134288526623588441",
+     "d": "x.com",
+     "x": "https://x.com/higgsfield/status/2134288526623588441",
+     "h": "higgsfield"
+    },
+    {
+     "t": "Grok Bot launches US referral program offering 2 free weeks and up to $500/month in credits",
+     "u": "https://spacexsi.com/legal/referral-program-terms",
+     "d": "spacexsi.com",
+     "x": "https://x.com/bot/status/2134352582831165901",
+     "h": "bot"
+    },
+    {
+     "t": "Google Antigravity launches prompt-driven custom themes across its app and CLI",
+     "u": "https://antigravity.google/docs/themes/",
+     "d": "antigravity.google",
+     "x": "https://x.com/antigravity/status/2134374159211741691",
+     "h": "antigravity"
+    },
+    {
+     "t": "AI builders predict a programming-language and formal-verification renaissance as agents rewrite software",
+     "u": "https://x.com/poteto/status/2134406964625174690",
+     "d": "x.com",
+     "x": "https://x.com/poteto/status/2134406964625174690",
+     "h": "poteto"
+    },
+    {
+     "t": "Claude Code ships Streamer Mode to obscure sensitive output",
+     "u": "https://x.com/trq212/status/2134383291226787907",
+     "d": "x.com",
+     "x": "https://x.com/trq212/status/2134383291226787907",
+     "h": "trq212"
+    },
+    {
+     "t": "Update: Backlash over Anthropic's Opus pretraining block widens as Nathan Lambert, Thomas Wolf, and Gavin Baker weigh in",
+     "u": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+     "d": "interconnects.ai",
+     "x": "https://x.com/natolambert/status/2134261340361445421",
+     "h": "natolambert"
+    },
+    {
+     "t": "OpenAgents switches to \"MIT No Claude\" license and bans Anthropic models in AGENTS.md",
+     "u": "https://github.com/OpenAgentsInc/openagents/blob/main/LICENSE",
+     "d": "github.com",
+     "x": "https://x.com/OpenAgentsInc/status/2134364325187838167",
+     "h": "OpenAgentsInc"
+    },
+    {
+     "t": "Update: Sara Hooker offers free compute to open-source researchers as Anthropic's #declaude fallout widens",
+     "u": "https://x.com/sarahookr/status/2134376768866045992",
+     "d": "x.com",
+     "x": "https://x.com/sarahookr/status/2134376768866045992",
+     "h": "sarahookr"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Update: Anthropic backlash escalates to credit-card chargeback calls and team cancellations to Codex (Bearish; intensifying negative sentiment shift)",
+     "u": "https://x.com/arlogilbert/status/2134323539524059547",
+     "d": "x.com",
+     "x": "https://x.com/arlogilbert/status/2134323539524059547",
+     "h": "arlogilbert"
+    },
+    {
+     "t": "Update: Nvidia's open-source push and new challenger labs deepen investor backlash against Anthropic (Bearish on closed labs; accelerating shift to open alterna",
+     "u": "https://x.com/APompliano/status/2134447785579528557",
+     "d": "x.com",
+     "x": "https://x.com/APompliano/status/2134447785579528557",
+     "h": "APompliano"
+    },
+    {
+     "t": "Michael Dell calls OpenAI's Skydive and Claude's Quick Write the biggest PC shift since the mouse",
+     "u": "https://x.com/MichaelDell/status/2134273149256560768",
+     "d": "x.com",
+     "x": "https://x.com/MichaelDell/status/2134273149256560768",
+     "h": "MichaelDell"
+    },
+    {
+     "t": "Update: Investor sentiment on Anthropic's model-access crackdown splits between monopoly fears and moat bulls (Mixed; deepening polarization)",
+     "u": "https://x.com/DavidSacks/status/2134363013197209989",
+     "d": "x.com",
+     "x": "https://x.com/DavidSacks/status/2134363013197209989",
+     "h": "DavidSacks"
+    },
+    {
+     "t": "Perplexity's Astra 6.3 passes 2T tokens of usage with an 8-hour Unreal Engine film demo",
+     "u": "https://x.com/AravSrinivas/status/2134261314658726157",
+     "d": "x.com",
+     "x": "https://x.com/AravSrinivas/status/2134261314658726157",
+     "h": "AravSrinivas"
+    },
+    {
+     "t": "Rivian autonomy fast-follower thesis gains traction despite heavy cash burn (Mixed; turning more bullish on Rivian autonomy, bearish on cash burn)",
+     "u": "https://x.com/pitdesi/status/2134323241330348237",
+     "d": "x.com",
+     "x": "https://x.com/pitdesi/status/2134323241330348237",
+     "h": "pitdesi"
+    },
+    {
+     "t": "Martin Casado maps three stages of enterprise AI adoption, ending in agents running the OODA loop",
+     "u": "https://x.com/martin_casado/status/2134328991670800406",
+     "d": "x.com",
+     "x": "https://x.com/martin_casado/status/2134328991670800406",
+     "h": "martin_casado"
+    },
+    {
+     "t": "Investors spotlight fine-tuned model agencies and adversarial fraud-data moats for 2027 startups",
+     "u": "https://ID.me",
+     "d": "id.me",
+     "x": "https://x.com/gregisenberg/status/2134475607366828218",
+     "h": "gregisenberg"
+    },
+    {
+     "t": "Theo previews agent-built T3-OS and floats a $100 USB-C KVM for autonomous Mac control",
+     "u": "https://x.com/theo/status/2134463304408162584",
+     "d": "x.com",
+     "x": "https://x.com/theo/status/2134463304408162584",
+     "h": "theo"
+    },
+    {
+     "t": "Airtable co-founder Howie Liu returns to YC with Hyperagent to build a $1B business with 30 people",
+     "u": "https://x.com/ycombinator/status/2134320733086191777",
+     "d": "x.com",
+     "x": "https://x.com/ycombinator/status/2134320733086191777",
+     "h": "ycombinator"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Elon Musk ties Grok Bot usage limits to break-even revenue or training opt-in",
+     "u": "https://x.com/elonmusk/status/2134430783687499789",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2134430783687499789",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Elon Musk says bandwidth upgrades are coming to Starlink",
+     "u": "https://x.com/elonmusk/status/2134323945314886002",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2134323945314886002",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: Epic Games CEO Tim Sweeney blasts Anthropic's Claude restrictions",
+     "u": "https://x.com/TimSweeneyEpic/status/2134425356446601227",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2134425356446601227",
+     "h": "TimSweeneyEpic"
+    },
+    {
+     "t": "David Sacks, Jason Calacanis, Eric S. Raymond, and Steven Sinofsky push back on Anthropic's model-access limits",
+     "u": "https://x.com/DavidSacks/status/2134348402674766170",
+     "d": "x.com",
+     "x": "https://x.com/DavidSacks/status/2134348402674766170",
+     "h": "DavidSacks"
+    },
+    {
+     "t": "Brian Armstrong contrasts three approaches to generating startup ideas",
+     "u": "https://x.com/brian_armstrong/status/2134411471450779679",
+     "d": "x.com",
+     "x": "https://x.com/brian_armstrong/status/2134411471450779679",
+     "h": "brian_armstrong"
+    },
+    {
+     "t": "Tesla highlights 25,106 Texas employees and more than $25 billion invested in the state",
+     "u": "https://x.com/Tesla/status/2134422369355649485",
+     "d": "x.com",
+     "x": "https://x.com/Tesla/status/2134422369355649485",
+     "h": "Tesla"
+    },
+    {
+     "t": "YouTuber Dani reveals he secretly built 4-million-seller Megabonk",
+     "u": "https://x.com/Pirat_Nation/status/2134347383765119292",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2134347383765119292",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "YouTube streams Xavier vs. Marquette free via Peacock with no subscription required",
+     "u": "https://x.com/YouTube/status/2134348036998386163",
+     "d": "x.com",
+     "x": "https://x.com/YouTube/status/2134348036998386163",
+     "h": "YouTube"
+    },
+    {
+     "t": "Open-source UnhobbleX brings multi-threaded PhysX to AMD and Intel PCs, multiplying frame rates in classic games",
+     "u": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+     "d": "tomshardware.com",
+     "x": "https://x.com/Pirat_Nation/status/2134258192934678554",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Epic Games CEO Tim Sweeney criticizes Apple over Mac personal-data accumulation",
+     "u": "https://x.com/TimSweeneyEpic/status/2134472387387351151",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2134472387387351151",
+     "h": "TimSweeneyEpic"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Cryptographer Matthew Green reports Astra 6.3 now blocks symmetric and public-key cryptanalysis across API and Codex",
+     "u": "https://bitsofwork.org/cryptoscan.html",
+     "d": "bitsofwork.org",
+     "x": "https://x.com/matthew_d_green/status/2134256917065191520",
+     "h": "matthew_d_green"
+    },
+    {
+     "t": "Critical Keycloak authentication bypass (CVE-2026-127227, CVSS 9.6) allows full local account takeover with public PoCs available",
+     "u": "https://x.com/thecybersecguru/status/2134311653655347332",
+     "d": "x.com",
+     "x": "https://x.com/thecybersecguru/status/2134311653655347332",
+     "h": "thecybersecguru"
+    },
+    {
+     "t": "Researchers flag 75\u201380% cuts to Google Chrome VRP bug bounty payouts, including sandbox escapes",
+     "u": "https://x.com/S1r1u5_/status/2134491945842200614",
+     "d": "x.com",
+     "x": "https://x.com/S1r1u5_/status/2134491945842200614",
+     "h": "S1r1u5_"
+    },
+    {
+     "t": "Privacy note: macOS local interaction storage logs Signal and WhatsApp timestamps; researchers point to removemacai",
+     "u": "https://x.com/paulmillr/status/2134503069794644307",
+     "d": "x.com",
+     "x": "https://x.com/paulmillr/status/2134503069794644307",
+     "h": "paulmillr"
+    },
+    {
+     "t": "Anthropic security blueprint warns frontier AI models compress patch-to-exploit windows to hours",
+     "u": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+     "d": "claude.com",
+     "x": "https://x.com/ellishlomo/status/2134399006633554363",
+     "h": "ellishlomo"
+    },
+    {
+     "t": "Australia's Department of Home Affairs confirms cyber incident and takes online portals offline",
+     "u": "https://x.com/DailyDarkWeb/status/2134465627565785164",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2134465627565785164",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Rolex confirms early-December cybersecurity incident and personal data breach",
+     "u": "https://www.letemps.ch/en/cyber/cybersecurity/rolex-the-latest-victim-of-an-unprecedented-wave-of-data-theft-sweeping-switzerland",
+     "d": "letemps.ch",
+     "x": "https://x.com/DailyDarkWeb/status/2134390916714549716",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Citizen Lab details Candiru's in-the-wild zero-click RCE exploit (BADFRIEND) against Android WeChat",
+     "u": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+     "d": "citizenlab.ca",
+     "x": "https://x.com/SymbianSyMoh/status/2134506482620338490",
+     "h": "SymbianSyMoh"
+    },
+    {
+     "t": "Malicious GitHub \"fixes\" in OpenAI Codex and Claude Code bug reports push malware to developers",
+     "u": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2134309479617376616",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "Konami Style online store breach may expose up to 2.24 million customer accounts and 6 million shipping records dating back to 2003",
+     "u": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2134307317537509857",
+     "h": "BleepinComputer"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "The MAGA Bubble On the Beach",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95cUVCN3pCMEVSaVByMmlIOHB1QV8xaThadG8waUo0YXBqanRBV0R2Z214VGo0VFVLMEwxajBrdldsQW5EOEZSbGhsb3l5TUNXXy1paDlzdUVKWGlWeVhJcFd4QnNkaF9JaTF4N25FaktrdTNL?oc=5",
+     "d": "politicalwire.com"
+    },
+    {
+     "t": "\u2018We\u2019re there for a common cause.\u2019 Chris Kluwe went from NFL punter to California lawmaker",
+     "u": "https://www.latimes.com/sports/story/2026-12-20/chris-kluwe-went-from-nfl-punter-to-california-lawmaker",
+     "d": "latimes.com"
+    },
+    {
+     "t": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+     "u": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+     "d": "nytimes.com"
+    }
+   ]
+  }
+ ]
+}
