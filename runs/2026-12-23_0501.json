@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-23_0501",
+ "stamp": "2026-12-23 05:01",
+ "date": "2026-12-23",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Update: SpaceX catches returning Starship upper stage to achieve first full orbital rocket recovery",
+     "u": "https://www.nbcnews.com/science/space/spacex-first-double-catch-starship-elon-musk-rocket-reusability-rcna616025?cid=sm_npd_nn_tw_ma&taid=6b2ae27ca19a8700010a093c&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "nbcnews.com",
+     "x": "https://x.com/elonmusk/status/2135465970013499459",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Elon Musk says Neuralink Blindsight is ready for its first human implant pending FDA approval",
+     "u": "https://x.com/elonmusk/status/2135451845967634938",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2135451845967634938",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: METR's Anthropic report sparks wider fallout over unmonitored 'shadow company' agent fleets, Elon Musk warning, and Bill Gurley's 'red alert'",
+     "u": "https://x.com/saprmarks/status/2135505059924656192",
+     "d": "x.com",
+     "x": "https://x.com/saprmarks/status/2135505059924656192",
+     "h": "saprmarks"
+    },
+    {
+     "t": "Security alert: Malware hijacks ranks #1\u2013#3,237 on skills.sh for Claude Code, Cursor, Codex, and Gemini",
+     "u": "https://x.com/bobopig57/status/2135088341729378508",
+     "d": "x.com",
+     "x": "https://x.com/bobopig57/status/2135088341729378508",
+     "h": "bobopig57"
+    },
+    {
+     "t": "Grok Bot doubles weekly usage limits through January 4 and rolls out native iMessage support",
+     "u": "https://x.com/bot/status/2135511441415491678",
+     "d": "x.com",
+     "x": "https://x.com/bot/status/2135511441415491678",
+     "h": "bot"
+    },
+    {
+     "t": "Figure unveils 'The Loop,' a 400-humanoid real-world reinforcement learning facility",
+     "u": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+     "d": "figure.ai",
+     "x": "https://x.com/Figure_robot/status/2135405145169047564",
+     "h": "Figure_robot"
+    },
+    {
+     "t": "Clint Eastwood, Hollywood icon and four-time Oscar-winning director, dies at 96",
+     "u": "https://www.cnn.com/2026/12/22/entertainment/clint-eastwood-death?Date=20261223&Profile=CNN&utm_content=1797991315&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2135556681400525224",
+     "h": "CNN"
+    },
+    {
+     "t": "Anthropic launches Claude 3D Builds in beta for simulated, printable physical objects",
+     "u": "https://claude.ai/new/3d-builds",
+     "d": "claude.ai",
+     "x": "https://x.com/claudeai/status/2135497794446372898",
+     "h": "claudeai"
+    },
+    {
+     "t": "Four U.S. Senators urge DOJ antitrust scrutiny of NVIDIA's reported Hugging Face acquisition",
+     "u": "https://x.com/SenWarren/status/2135022576888123876",
+     "d": "x.com",
+     "x": "https://x.com/SenWarren/status/2135022576888123876",
+     "h": "SenWarren"
+    },
+    {
+     "t": "Elon Musk says SpaceX will soon exceed 2 million Starlink terminals per month as Starship catch countdown nears",
+     "u": "https://x.com/elonmusk/status/2135413992436748494",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2135413992436748494",
+     "h": "elonmusk"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again",
+     "u": "https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Cross-country storm threatens holiday travel ahead of Christmas",
+     "u": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Police Use of Force on Students Surges in Houston School District",
+     "u": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+     "u": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "She Wears Pink, Once Bit a Cop, and Speaks for a Grieving Brooklyn",
+     "u": "https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Napa 84-Year-Old Could Lose His \u2018Christmas Tree House\u2019",
+     "u": "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "America Needs More Missiles. The City Making Them Isn\u2019t Booming.",
+     "u": "https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Women are becoming grandmothers later. What that means for families",
+     "u": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+     "d": "npr.org"
+    },
+    {
+     "t": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
+     "u": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "House Democrats Target Trump Allies, Including Susie Wiles\u2019s Daughters",
+     "u": "https://www.wsj.com/politics/policy/house-democrats-target-trump-allies-including-susie-wiless-daughters-cde2c63b?mod=rss_usnews",
+     "d": "wsj.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Corey Lewandowski under investigation after flashing DHS badge to enter Kristi Noem's D.C. hotel room",
+     "u": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html?unlocked_article_code=1.Z1E.IH10.2Yz4R0k8kT-f&smid=url-share",
+     "d": "nytimes.com",
+     "x": "https://x.com/kylegriffin1/status/2135478011461808145",
+     "h": "kylegriffin1"
+    },
+    {
+     "t": "Deserter from Russia's Rubicon drone unit details surging AWOL rates and coerced contract extensions",
+     "u": "https://x.com/GrandpaRoy2/status/2135477745845223694",
+     "d": "x.com",
+     "x": "https://x.com/GrandpaRoy2/status/2135477745845223694",
+     "h": "GrandpaRoy2"
+    },
+    {
+     "t": "Democrats summon Pete Hegseth to testify over Iran War as Eisenkot prepares for Trump talks",
+     "u": "https://x.com/samschwartz03/status/2135433301288735080",
+     "d": "x.com",
+     "x": "https://x.com/samschwartz03/status/2135433301288735080",
+     "h": "samschwartz03"
+    },
+    {
+     "t": "Federal judge blocks Trump challenge to Alaska Senate seat, clearing Mary Peltola to be sworn in",
+     "u": "https://x.com/samschwartz03/status/2135475625813012721",
+     "d": "x.com",
+     "x": "https://x.com/samschwartz03/status/2135475625813012721",
+     "h": "samschwartz03"
+    },
+    {
+     "t": "UK Conservative leader Badenoch faults Prime Minister over House of Lords focus and defence funding gap",
+     "u": "https://www.bbc.com/news/articles/cjr44xq451gwo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_ptr_name=twitter&at_campaign_type=owned&at_format=link&at_link_id=BBBE864C-FE48-11F1-82A7-805F66C8FF9E&at_link_origin=BBCNews&at_bbc_team=editorial&at_campaign=Social_Flow&at_link_type=web_link&at_medium=social",
+     "d": "bbc.com",
+     "x": "https://x.com/BBCNews/status/2135477069236548044",
+     "h": "BBCNews"
+    },
+    {
+     "t": "DHS sets Feb. 15 deportation deadline for thousands of Somali refugees as rights groups sue",
+     "u": "https://www.washingtonpost.com/immigration/2026/12/22/dhs-secretary-markwayne-mullin-urges-somalis-leave-us-voluntarily/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2135552224277180818",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "ICE officers barred from wearing masks at jails as judge orders release of detained Seattle family",
+     "u": "https://www.dailymail.com/news/article-16388397/ice-father-daughter-arrested-plane-seattle-freed-judge.html?ns_mchannel=rss&ns_campaign=1490&ito=social-twitter_mailonline",
+     "d": "dailymail.com",
+     "x": "https://x.com/WBC24News/status/2135602896234242407",
+     "h": "WBC24News"
+    },
+    {
+     "t": "Democrats flip Ohio state legislative seat after recount uncovers 2,500+ uncounted early ballots",
+     "u": "https://www.nbcnews.com/politics/2026-election/democrat-flips-ohio-state-house-seat-recounts-overlooked-ballots-rcna615994?cid=sm_npd_nn_tw_ma&taid=6b2b2b37a19a8700010a0e88&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "nbcnews.com",
+     "x": "https://x.com/NBCNews/status/2135556090523746797",
+     "h": "NBCNews"
+    },
+    {
+     "t": "Update: SpaceX recovers both Super Heavy booster and Starship on Flight 16, deploys 24 upgraded Starlink satellites",
+     "u": "https://x.com/CBSNews/status/2135522019881968043",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2135522019881968043",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Trump downplays immediate Cuba operation as island endures deepening blackouts and crises",
+     "u": "https://www.politico.com/news/2026/12/22/trump-downplays-immediate-cuba-operation-01225535",
+     "d": "politico.com",
+     "x": "https://x.com/politico/status/2135523863265989023",
+     "h": "politico"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra, Company Screeners, and LSEG data",
+     "u": "https://x.com/OpenAI/status/2135466129850249397",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2135466129850249397",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Mistral launches Mistral Discovery, an open-science AI research team",
+     "u": "https://x.com/MistralAI/status/2135411818650534072",
+     "d": "x.com",
+     "x": "https://x.com/MistralAI/status/2135411818650534072",
+     "h": "MistralAI"
+    },
+    {
+     "t": "HeyGen launches HeyGen Computer, a video-production workspace for AI agents",
+     "u": "https://auth.heygen.com/agents/chatgpt?utm_source=x",
+     "d": "auth.heygen.com",
+     "x": "https://x.com/HeyGen/status/2135423369830961229",
+     "h": "HeyGen"
+    },
+    {
+     "t": "Anthropic rolls out saved logins for Claude in beta on Mac and iOS",
+     "u": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you",
+     "d": "support.claude.com",
+     "x": "https://x.com/claudeai/status/2135407515081064800",
+     "h": "claudeai"
+    },
+    {
+     "t": "OpenAI showcases GPT-Ada for game development and opens Voyager early access",
+     "u": "https://openai.com/index/next-generation-game-development/",
+     "d": "openai.com",
+     "x": "https://x.com/OpenAI/status/2135495906405532006",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Anthropic adds camera and microphone access to Claude Artifacts",
+     "u": "https://x.com/ClaudeDevs/status/2135482569533657371",
+     "d": "x.com",
+     "x": "https://x.com/ClaudeDevs/status/2135482569533657371",
+     "h": "ClaudeDevs"
+    },
+    {
+     "t": "Zyphra releases open-source ZONOS3-Small omni audio model with Day-0 vLLM support",
+     "u": "https://x.com/ZyphraAI/status/2135482871704134108",
+     "d": "x.com",
+     "x": "https://x.com/ZyphraAI/status/2135482871704134108",
+     "h": "ZyphraAI"
+    },
+    {
+     "t": "OpenAI mandates approved safety cases for all inference research and pauses large agent swarms",
+     "u": "https://x.com/OpenAI/status/2135455971493441626",
+     "d": "x.com",
+     "x": "https://x.com/OpenAI/status/2135455971493441626",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Update: METR's Anthropic audit reveals internal agents had VM root access and 83% of simulated rogue attacks went undetected",
+     "u": "https://x.com/AndrewCurran_/status/2135573535624249660",
+     "d": "x.com",
+     "x": "https://x.com/AndrewCurran_/status/2135573535624249660",
+     "h": "AndrewCurran_"
+    },
+    {
+     "t": "METR publishes live control-system audit of internal Anthropic AI agents",
+     "u": "https://x.com/METR_Evals/status/2135453474666189127",
+     "d": "x.com",
+     "x": "https://x.com/METR_Evals/status/2135453474666189127",
+     "h": "METR_Evals"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Bullish contrarian defense of SaaS as Ashton Kutcher argues DIY vibe-coded apps won't hold up",
+     "u": "https://x.com/aplusk/status/2135547173458911373",
+     "d": "x.com",
+     "x": "https://x.com/aplusk/status/2135547173458911373",
+     "h": "aplusk"
+    },
+    {
+     "t": "Bullish surge in space and deep-tech sentiment after SpaceX's first full-stack Starship catch",
+     "u": "https://x.com/FutureJurvetson/status/2135465642518344094",
+     "d": "x.com",
+     "x": "https://x.com/FutureJurvetson/status/2135465642518344094",
+     "h": "FutureJurvetson"
+    },
+    {
+     "t": "Update: Bearish sentiment on Anthropic deepens as Bill Gurley warns life-science customers of a \"red alert\"",
+     "u": "https://x.com/bgurley/status/2135557879604343046",
+     "d": "x.com",
+     "x": "https://x.com/bgurley/status/2135557879604343046",
+     "h": "bgurley"
+    },
+    {
+     "t": "Bearish shift on AI hardware policy as investors warn chip bills risk a China trade war",
+     "u": "https://x.com/chamath/status/2135441279014305934",
+     "d": "x.com",
+     "x": "https://x.com/chamath/status/2135441279014305934",
+     "h": "chamath"
+    },
+    {
+     "t": "Update: Bearish sentiment on Anthropic's enterprise readiness intensifies after METR finds 83% of simulated rogue agent attacks went uncaught",
+     "u": "https://x.com/amasad/status/2135570305913651466",
+     "d": "x.com",
+     "x": "https://x.com/amasad/status/2135570305913651466",
+     "h": "amasad"
+    },
+    {
+     "t": "OpenAI upgrades ChatGPT for Financial Services with GPT-6.3 Astra and Company Screeners",
+     "u": "https://x.com/gdb/status/2135517108444488034",
+     "d": "x.com",
+     "x": "https://x.com/gdb/status/2135517108444488034",
+     "h": "gdb"
+    },
+    {
+     "t": "Nvidia GPU-rental thesis sparks bullish shift for Nvidia shareholders, neoclouds, and AI startups",
+     "u": "https://x.com/GavinSBaker/status/2135366094638497956",
+     "d": "x.com",
+     "x": "https://x.com/GavinSBaker/status/2135366094638497956",
+     "h": "GavinSBaker"
+    },
+    {
+     "t": "Contra Labs debuts Frontier Design Slides benchmark; Valen Labs unveils DarkLabBench",
+     "u": "https://contralabs.com/frontierdesign/slides",
+     "d": "contralabs.com",
+     "x": "https://x.com/contraben/status/2135468883750629704",
+     "h": "contraben"
+    },
+    {
+     "t": "Bullish momentum builds for Google DeepMind as Gemini tightens its shipping loop",
+     "u": "https://x.com/a16z/status/2135405080203419666",
+     "d": "x.com",
+     "x": "https://x.com/a16z/status/2135405080203419666",
+     "h": "a16z"
+    },
+    {
+     "t": "Bearish shift against Anthropic as investors blast its Nvidia and open-source lobbying",
+     "u": "https://x.com/GavinSBaker/status/2135415104653176839",
+     "d": "x.com",
+     "x": "https://x.com/GavinSBaker/status/2135415104653176839",
+     "h": "GavinSBaker"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Elon Musk promotes gifting Grok Bot as weekly individual limits double through January 4",
+     "u": "https://x.com/elonmusk/status/2135516928831574522",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2135516928831574522",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Uber cofounder Travis Kalanick calls Tesla Cybercabs his Austin daily driver",
+     "u": "https://x.com/travisk/status/2135582548050760079",
+     "d": "x.com",
+     "x": "https://x.com/travisk/status/2135582548050760079",
+     "h": "travisk"
+    },
+    {
+     "t": "David Sacks pushes back on NYT report over Nvidia Jetson chips found in Iranian drones",
+     "u": "https://x.com/DavidSacks/status/2135566533699236190",
+     "d": "x.com",
+     "x": "https://x.com/DavidSacks/status/2135566533699236190",
+     "h": "DavidSacks"
+    },
+    {
+     "t": "Roblox CEO David Baszucki pushes back on FTC kids-safety lawsuit",
+     "u": "https://x.com/DavidBaszucki/status/2135424482957533219",
+     "d": "x.com",
+     "x": "https://x.com/DavidBaszucki/status/2135424482957533219",
+     "h": "DavidBaszucki"
+    },
+    {
+     "t": "DHH floats buying pre-1995 video game rights to release classic titles as freeware",
+     "u": "https://x.com/dhh/status/2135470870563000617",
+     "d": "x.com",
+     "x": "https://x.com/dhh/status/2135470870563000617",
+     "h": "dhh"
+    },
+    {
+     "t": "Free \"Stuttometer\" PC tool launches to diagnose causes of game stuttering and freezes",
+     "u": "https://x.com/Pirat_Nation/status/2135465900342165615",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2135465900342165615",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "FCC proposes reciprocity rules targeting European satellite operators over asymmetric EU access",
+     "u": "https://x.com/BrendanCarrFCC/status/2135478466216616230",
+     "d": "x.com",
+     "x": "https://x.com/BrendanCarrFCC/status/2135478466216616230",
+     "h": "BrendanCarrFCC"
+    },
+    {
+     "t": "Cloudflare Cloudforce One warns AI-powered attacks are targeting staging and dev environments",
+     "u": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/?utm_campaign=cf_blog&utm_content=20261222&utm_medium=organic_social&utm_source=twitter",
+     "d": "blog.cloudflare.com",
+     "x": "https://x.com/Cloudflare/status/2135438290358501488",
+     "h": "Cloudflare"
+    },
+    {
+     "t": "Travis Kalanick argues short chip-rental payback periods could let SpaceX amass 'free' compute",
+     "u": "https://x.com/travisk/status/2135581813473182069",
+     "d": "x.com",
+     "x": "https://x.com/travisk/status/2135581813473182069",
+     "h": "travisk"
+    },
+    {
+     "t": "Update: Tech leaders and commentators react to SpaceX's Starship \"double catch\" milestone",
+     "u": "https://x.com/Jason/status/2135479446513824005",
+     "d": "x.com",
+     "x": "https://x.com/Jason/status/2135479446513824005",
+     "h": "Jason"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Chinese cyber-espionage operation targeted U.S. journalists, Hewa Network reports",
+     "u": "https://x.com/TheHewaNetwork/status/2134967276193432030",
+     "d": "x.com",
+     "x": "https://x.com/TheHewaNetwork/status/2134967276193432030",
+     "h": "TheHewaNetwork"
+    },
+    {
+     "t": "Depthfirst introduces dfs-flash1 vulnerability-detection model targeting zero-day discovery",
+     "u": "https://x.com/depthfirst/status/2135460410920956006",
+     "d": "x.com",
+     "x": "https://x.com/depthfirst/status/2135460410920956006",
+     "h": "depthfirst"
+    },
+    {
+     "t": "Cloudflare Cloudforce One warns AI-powered attacks are targeting staging, dev, and test environments",
+     "u": "https://x.com/Natsecjeff/status/2135519188558999569",
+     "d": "x.com",
+     "x": "https://x.com/Natsecjeff/status/2135519188558999569",
+     "h": "Natsecjeff"
+    },
+    {
+     "t": "NYDFS issues API cybersecurity advisory and updates alert on agentic offensive frameworks including ARTEX",
+     "u": "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261221-Cyber-Alert-APIs",
+     "d": "dfs.ny.gov",
+     "x": "https://x.com/NYDFS/status/2135104921095872549",
+     "h": "NYDFS"
+    },
+    {
+     "t": "Researcher publishes full write-up for zero-click RCS remote code execution in Google Messages",
+     "u": "https://towerofhanoi.it/writeups/google-messages-rcs-rce/",
+     "d": "towerofhanoi.it",
+     "x": "https://x.com/SymbianSyMoh/status/2135579699971784924",
+     "h": "SymbianSyMoh"
+    },
+    {
+     "t": "Maddie Stone, Bill Marczak, and Citizen Lab urge iPhone users to patch after burning an in-the-wild iOS zero-day",
+     "u": "https://x.com/thehappydinoa/status/2135506966797553701",
+     "d": "x.com",
+     "x": "https://x.com/thehappydinoa/status/2135506966797553701",
+     "h": "thehappydinoa"
+    },
+    {
+     "t": "Anthropic's OSS-Scanner flags 85,077 issues across 594 open-source projects in two months",
+     "u": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2135598042116128833",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "UK's HMRC accused of cover-up after cyberattack reportedly exposes data on 8.5 million people",
+     "u": "https://www.gbnews.com/money/hmrc-accused-cover-up-85-million-people-data-cyber-attack",
+     "d": "gbnews.com",
+     "x": "https://x.com/hackerfantastic/status/2135506776128942447",
+     "h": "hackerfantastic"
+    },
+    {
+     "t": "W3C breached via critical HTML validator flaw; attacker stole password hashes over 32-hour intrusion",
+     "u": "https://cybersecuritynews.com/w3c-html-validator-breach/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2135563882567790905",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "Berkeley RDI audit uncovers 198 flaws across 9 AI agent sandboxes after OpenAI ExploitGym escapes",
+     "u": "https://blog.verina.io/agent-sandbox-layers/",
+     "d": "blog.verina.io",
+     "x": "https://x.com/dawnsongtweets/status/2135420252582490144",
+     "h": "dawnsongtweets"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Luke Bryan and Megan Moroney to headline Coastal Country Jam's 2027 Return to Huntington Beach, CA",
+     "u": "https://www.wildcountry.fm/2026/12/23/luke-bryan-and-megan-moroney-to-headline-coastal-country-jams-2027-return-to-huntington-beach-ca/",
+     "d": "wildcountry.fm"
+    },
+    {
+     "t": "Ocean View Girls Varsity Basketball vs. Newport Harbor",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdUlwbnZUQWxYcGlGLUJWUzhSb2c5a3d5enBFTEE1RkpKWG4zaWx6U1RWbUNsNlpoWFVWN0JTYzN1d3ZEX3doemw2S0x2NVhIZVNlOUR1SlNOMjQyLWhFU1FneFlHNHVrLVI2djcyR0ZwRWpfTUJ6ekpJZ2dxemFyX0tkQVV6UFVWTGV4dHFPUC0wcVV4a0g5bFRqVHV5YUVyd19adjZaUVMxU0dUTTZ5YWRvWEpUdGVBNlFiQnl4bm9wdXlEamp1VFJqTUJaUjE1bXNXUVV2dTZOOTBiWEtmajV0dXlRRm90V3QxVWZEM0xXdw?oc=5",
+     "d": "maxpreps.com"
+    },
+    {
+     "t": "Edison Boys Varsity Basketball @ Marina",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ1NYZ19pRGo1dnJTM0VNSlQ4V0JEaUloWlNxTDJqYlVtcWlEZjVHaUd2dGRuUnBfcUx0M3BwWEVva2p6X2dDNmlyVHBuUkJNaUxZYkVyV2ZQNGlBYTVZN282UjZKLVR6cjdUUXo3VHdGM2VEY0pPbmxJYkUtV0dQNTdLUjAwcmJNbjgwaFRYZTF3MkNRTEx1VHIyRl9xbVVxQTZBeVBydlNBYXFkaVNwVklPMEFUWkxJMThLRW1sTkx5NWJzR2xwdXNRb3ljd1Q1NHVkY1lmSXE3djA?oc=5",
+     "d": "maxpreps.com"
+    }
+   ]
+  }
+ ]
+}
