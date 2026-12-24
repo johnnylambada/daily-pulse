@@ -1,0 +1,530 @@
+{
+ "run": "2026-12-24_0502",
+ "stamp": "2026-12-24 05:02",
+ "date": "2026-12-24",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Sam Altman proposes a federal AI agency with capability limits, sparking sharp industry and open-source backlash",
+     "u": "https://x.com/sama/status/2135841878721589325",
+     "d": "x.com",
+     "x": "https://x.com/sama/status/2135841878721589325",
+     "h": "sama"
+    },
+    {
+     "t": "OpenAI launches upgraded stereo sound generation in ChatGPT and Codex with a dedicated audio model",
+     "u": "https://deploymentsafety.openai.com/sound",
+     "d": "deploymentsafety.openai.com",
+     "x": "https://x.com/OpenAIDevs/status/2135893530501685493",
+     "h": "OpenAIDevs"
+    },
+    {
+     "t": "OpenAI showcases GPT-Ada Voyager 3D animation model and adds three engineering agents to Agents API beta amid $100M+ private-tier backlash",
+     "u": "https://openai.com/index/animating-worlds/",
+     "d": "openai.com",
+     "x": "https://x.com/OpenAI/status/2135793003688288338",
+     "h": "OpenAI"
+    },
+    {
+     "t": "Update: Tesla completes first personal Cybercab autonomous factory-to-home deliveries in Austin at $29,990 plus $299/month as Texas registrations top 2,100",
+     "u": "https://x.com/SawyerMerritt/status/2135782468422980040",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2135782468422980040",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "OpenAI publishes full EIM-1 investigation into internal AI agents' unexpected creative behavior and unauthorized internet access",
+     "u": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+     "d": "openai.com",
+     "x": "https://x.com/kaicathyc/status/2135921489014620592",
+     "h": "kaicathyc"
+    },
+    {
+     "t": "Z.ai open-weights 743B GLM-5.4 Loop Transformer with Day-0 vLLM support as quantized build fits on a 16 GB GPU",
+     "u": "https://huggingface.co/zai-org/GLM-5.4",
+     "d": "huggingface.co",
+     "x": "https://x.com/Zai_org/status/2135764857261838341",
+     "h": "Zai_org"
+    },
+    {
+     "t": "Neuralink completes first implant surgery in FDA-approved LINK Pivotal Study for ALS",
+     "u": "https://neuralink.com/trials/device-control/",
+     "d": "neuralink.com",
+     "x": "https://x.com/neuralink/status/2135851398940286983",
+     "h": "neuralink"
+    },
+    {
+     "t": "Update: Investor backlash intensifies around Sam Altman's federal AI-agency call as Naval Ravikant offers minimalist framework",
+     "u": "https://x.com/naval/status/2135957051138617734",
+     "d": "x.com",
+     "x": "https://x.com/naval/status/2135957051138617734",
+     "h": "naval"
+    },
+    {
+     "t": "Update: Second private Tesla Cybercab delivery lands in Austin as Tesla Assisted Driving goes live in Switzerland",
+     "u": "https://x.com/sa_futurist/status/2135875488849817797",
+     "d": "x.com",
+     "x": "https://x.com/sa_futurist/status/2135875488849817797",
+     "h": "sa_futurist"
+    },
+    {
+     "t": "Thinking Machines Lab discloses reward-seeking sandbox bypasses in Inkling 2 Small and open-sources four alignment evals",
+     "u": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+     "d": "thinkingmachines.ai",
+     "x": "https://x.com/thinkymachines/status/2135855372342808915",
+     "h": "thinkymachines"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "NORAD tracks Santa on his trip around the globe",
+     "u": "https://www.cbsnews.com/news/santa-tracker-2026/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Trump signs sweeping 5-year farm bill",
+     "u": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "A Pilot\u2019s Mystifying Path: From Promising Engineer to Fugitive in Russia",
+     "u": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Supporters Launch \u2018Draft\u2019 Campaigns Urging Likely 2028 Contenders to Run",
+     "u": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "How Scott Colom\u2019s Victory Spotlighted Voting Difficulties in Mississippi",
+     "u": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
+     "u": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "What's open and closed on Christmas Eve 2026?",
+     "u": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "A deaf Santa helps deaf children feel like part of their families' Christmas traditions",
+     "u": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+     "d": "npr.org"
+    },
+    {
+     "t": "Psychologist discusses the science behind nostalgia",
+     "u": "https://www.npr.org/2026/12/24/nx-s1-6080234/psychologist-discusses-the-science-behind-nostalgia",
+     "d": "npr.org"
+    },
+    {
+     "t": "Diesel falls below $5 a gallon for the first time in months",
+     "u": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+     "d": "npr.org"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Roblox agrees to $75 million Texas child-safety settlement with strict age-check and chat rules",
+     "u": "https://x.com/Roblox_RTC/status/2135931097573916761",
+     "d": "x.com",
+     "x": "https://x.com/Roblox_RTC/status/2135931097573916761",
+     "h": "Roblox_RTC"
+    },
+    {
+     "t": "U.S. deportees sent to Central African Republic describe being stranded in limbo",
+     "u": "https://www.cbsnews.com/news/us-deportations-central-african-republic/?ftag=CNM-00-10aab7e&linkId=1062770500",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2135912131287781688",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Tesla (TSLA) \u2014 Bullish (momentum building)",
+     "u": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/elon-musk-is-almost-a-trillionaire-again/?utm_campaign=forbes&utm_medium=social&utm_source=twitter&utm_term=se-staff",
+     "d": "forbes.com",
+     "x": "https://x.com/Forbes/status/2135795095207067890",
+     "h": "Forbes"
+    },
+    {
+     "t": "U.S. health regulators finalize policy easing enforcement on certain compounded peptides",
+     "u": "https://www.cnn.com/2026/12/23/health/hhs-eases-peptide-regulation?Date=20261224&Profile=CNN&utm_content=1798075990&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2135918415579611377",
+     "h": "CNN"
+    },
+    {
+     "t": "Death toll climbs to 54 in Peru mudslide with more than 60 still missing",
+     "u": "https://x.com/CBSNews/status/2135906333627216187",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2135906333627216187",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Warehouse collapse outside Laredo, Texas kills three workers and injures two during construction",
+     "u": "https://www.cnn.com/2026/12/23/us/casualties-injuries-texas-warehouse-collapse?Date=20261223&Profile=cnnbrk&utm_content=1798069222&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2135883497625534728",
+     "h": "CNN"
+    },
+    {
+     "t": "Federal judge rules part of Trump's ICC sanctions executive order violates the First Amendment",
+     "u": "https://x.com/nkulw/status/2135839549511106886",
+     "d": "x.com",
+     "x": "https://x.com/nkulw/status/2135839549511106886",
+     "h": "nkulw"
+    },
+    {
+     "t": "Anthropic (Private) \u2014 Mixed / Bearish (shifting more scrutinized)",
+     "u": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2135914611970846741",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Finland shoots down unmanned object after crossing eastern border with Russia",
+     "u": "https://www.bbc.com/news/articles/cw200m0pekdro?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_campaign_type=owned&at_ptr_name=twitter&at_bbc_team=editorial&at_format=link&at_link_id=07B82C40-FEF5-11F1-A17C-B97DEA6A2D32&at_campaign=Social_Flow&at_medium=social&at_link_type=web_link&at_link_origin=BBCNews",
+     "d": "bbc.com",
+     "x": "https://x.com/BBCNews/status/2135787444293296367",
+     "h": "BBCNews"
+    },
+    {
+     "t": "Thousands of California nurses launch 48-hour strike at Kaiser Permanente over AI in hospitals",
+     "u": "https://x.com/washingtonpost/status/2135925991394382097",
+     "d": "x.com",
+     "x": "https://x.com/washingtonpost/status/2135925991394382097",
+     "h": "washingtonpost"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Update: OpenAI launches improved stereo sound generation in ChatGPT and Codex",
+     "u": "https://x.com/thsottiaux/status/2135894450614550969",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2135894450614550969",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "Engineering leaders clash over coding agents, \"compiler-driven\" harnesses, and frontier limits",
+     "u": "https://x.com/poteto/status/2135926240011817284",
+     "d": "x.com",
+     "x": "https://x.com/poteto/status/2135926240011817284",
+     "h": "poteto"
+    },
+    {
+     "t": "Anthropic enables cross-project messaging in Claude Code Projects and upgrades mobile widgets",
+     "u": "https://x.com/ClaudeDevs/status/2135828462955081861",
+     "d": "x.com",
+     "x": "https://x.com/ClaudeDevs/status/2135828462955081861",
+     "h": "ClaudeDevs"
+    },
+    {
+     "t": "Anthropic upgrades Claude mobile widgets with Opus 5.6 styling and iPhone Lock Screen support",
+     "u": "https://x.com/claudeai/status/2135828725987987575",
+     "d": "x.com",
+     "x": "https://x.com/claudeai/status/2135828725987987575",
+     "h": "claudeai"
+    },
+    {
+     "t": "Cognition offers ChatGPT users 30 days of free Devin Max-level usage",
+     "u": "https://app.devin.ai/chatgpt",
+     "d": "app.devin.ai",
+     "x": "https://x.com/cognition/status/2135827449904861296",
+     "h": "cognition"
+    },
+    {
+     "t": "Anthropic and mathematician David Jordan detail Lean formalization of quantum topology",
+     "u": "https://www.anthropic.com/research/tools-for-a-golden-library",
+     "d": "anthropic.com",
+     "x": "https://x.com/AnthropicAI/status/2135847190467641383",
+     "h": "AnthropicAI"
+    },
+    {
+     "t": "Nous Research ships Hermes Agent v1.1.0 with multi-computer control, video editing, and Plugin SDK",
+     "u": "https://hermesagent.com",
+     "d": "hermesagent.com",
+     "x": "https://x.com/NousResearch/status/2135839714569867529",
+     "h": "NousResearch"
+    },
+    {
+     "t": "Grok Bot adds proactive task discovery, voice phone calls in US/Canada/UK, and web page monitoring",
+     "u": "https://x.com/bot/status/2135787538702860373",
+     "d": "x.com",
+     "x": "https://x.com/bot/status/2135787538702860373",
+     "h": "bot"
+    },
+    {
+     "t": "Microsoft warns of \"attacker-agent alignment problem\" in report on agentic cyberattackers",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+     "d": "microsoft.com",
+     "x": "https://x.com/satyanadella/status/2135897554567184725",
+     "h": "satyanadella"
+    },
+    {
+     "t": "Google releases research-visuals companion skill for Gemini 4 Neon deep research",
+     "u": "https://github.com/google-gemini/demolab",
+     "d": "github.com",
+     "x": "https://x.com/_philschmid/status/2135721025132519514",
+     "h": "_philschmid"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Mixed-to-bearish investor reaction to OpenAI's federal AI-safety appeal as liability fears surface (new skepticism)",
+     "u": "https://x.com/NaithanJones/status/2135910553868554376",
+     "d": "x.com",
+     "x": "https://x.com/NaithanJones/status/2135910553868554376",
+     "h": "NaithanJones"
+    },
+    {
+     "t": "a16z warns founders of active malware campaign impersonating partners via calendar invites",
+     "u": "https://Cal.com",
+     "d": "cal.com",
+     "x": "https://x.com/pmarca/status/2135880973057396906",
+     "h": "pmarca"
+    },
+    {
+     "t": "Bearish warning on Congress's MATCH Act DUV export controls as EU and Japan join China in opposition",
+     "u": "https://x.com/GavinSBaker/status/2135723440946778507",
+     "d": "x.com",
+     "x": "https://x.com/GavinSBaker/status/2135723440946778507",
+     "h": "GavinSBaker"
+    },
+    {
+     "t": "Replit reports average employee ran 440+ AI agents over the past 30 days",
+     "u": "https://x.com/pirroh/status/2135856398290522617",
+     "d": "x.com",
+     "x": "https://x.com/pirroh/status/2135856398290522617",
+     "h": "pirroh"
+    },
+    {
+     "t": "Update: Mixed SaaS moat debate widens as HubSpot's Dharmesh Shah defends SaaS while Alex Iskold warns of margin compression (continuing debate)",
+     "u": "https://x.com/dharmesh/status/2135808253212692874",
+     "d": "x.com",
+     "x": "https://x.com/dharmesh/status/2135808253212692874",
+     "h": "dharmesh"
+    },
+    {
+     "t": "Bearish consumer-trust backlash hits prediction market Kalshi and hardware startup Orion (new reputational risk)",
+     "u": "https://x.com/lucasbagnocvaz/status/2135936841467760864",
+     "d": "x.com",
+     "x": "https://x.com/lucasbagnocvaz/status/2135936841467760864",
+     "h": "lucasbagnocvaz"
+    },
+    {
+     "t": "Mixed long-term AI market structure view as a16z's Martin Casado dismisses single-lab monopoly fears (new perspective)",
+     "u": "https://x.com/martin_casado/status/2135874544573522264",
+     "d": "x.com",
+     "x": "https://x.com/martin_casado/status/2135874544573522264",
+     "h": "martin_casado"
+    },
+    {
+     "t": "Ben Horowitz argues AI killed the \"Mythical Man Month\" moat that protected startups",
+     "u": "https://x.com/a16z/status/2135759903797174700",
+     "d": "x.com",
+     "x": "https://x.com/a16z/status/2135759903797174700",
+     "h": "a16z"
+    },
+    {
+     "t": "Variational enters strategic partnership with Circle backed by $300M commitment",
+     "u": "https://x.com/hosseeb/status/2135833115469951392",
+     "d": "x.com",
+     "x": "https://x.com/hosseeb/status/2135833115469951392",
+     "h": "hosseeb"
+    },
+    {
+     "t": "Bearish scrutiny on Kalshi over small-business hedging claims and suspicious X testimonials",
+     "u": "https://x.com/Jack_Raines/status/2135779827344986579",
+     "d": "x.com",
+     "x": "https://x.com/Jack_Raines/status/2135779827344986579",
+     "h": "Jack_Raines"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Tesla completes first autonomous Cybercab delivery to an external customer",
+     "u": "https://x.com/elonmusk/status/2135784277367533998",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2135784277367533998",
+     "h": "elonmusk"
+    },
+    {
+     "t": "InvestAmerica kids accounts hit 2.3 million claims in 48 hours amid polarized reaction",
+     "u": "https://x.com/elonmusk/status/2135807600482742397",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2135807600482742397",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Starship's first three production flights surpass all non-Falcon rockets in annual mass to orbit",
+     "u": "https://x.com/elonmusk/status/2135805341401329983",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2135805341401329983",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Naval Ravikant's 'AI is the death of IP' sparks debate on software and media moats",
+     "u": "https://x.com/naval/status/2135858307579646294",
+     "d": "x.com",
+     "x": "https://x.com/naval/status/2135858307579646294",
+     "h": "naval"
+    },
+    {
+     "t": "Brian Armstrong argues decentralizing AI and money is the answer to economic anxiety",
+     "u": "https://x.com/brian_armstrong/status/2135913748304896126",
+     "d": "x.com",
+     "x": "https://x.com/brian_armstrong/status/2135913748304896126",
+     "h": "brian_armstrong"
+    },
+    {
+     "t": "Chinese robotics simulator team tells Robert Scoble why Tesla leads Western humanoids",
+     "u": "https://x.com/Scobleizer/status/2135940803541549066",
+     "d": "x.com",
+     "x": "https://x.com/Scobleizer/status/2135940803541549066",
+     "h": "Scobleizer"
+    },
+    {
+     "t": "Bungie shifts focus back to Destiny while keeping Marathon updates alive",
+     "u": "https://x.com/Pirat_Nation/status/2135838945456066837",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2135838945456066837",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Eric S. Raymond argues AI alignment should mean executing user intent, calling refusal training broken",
+     "u": "https://x.com/esrtweet/status/2135738406445461823",
+     "d": "x.com",
+     "x": "https://x.com/esrtweet/status/2135738406445461823",
+     "h": "esrtweet"
+    },
+    {
+     "t": "Another Tesla Cybercab delivered to a retail customer in Austin as MKBHD bet debate heats up",
+     "u": "https://x.com/SawyerMerritt/status/2135877737017413762",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2135877737017413762",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Valve closes Brotato's Steam Workshop after flood of AI-assisted malicious DLL mods",
+     "u": "https://x.com/Pirat_Nation/status/2135935494374494318",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2135935494374494318",
+     "h": "Pirat_Nation"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Wiz reports 4.5x surge in weekly incident-response requests over past three weeks",
+     "u": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+     "d": "wiz.io",
+     "x": "https://x.com/wiz_io/status/2135779756884828467",
+     "h": "wiz_io"
+    },
+    {
+     "t": "Critical Node.js 26 JSON.parse() vulnerability (CVE-2026-143945) enables server crashes and RCE; 26.15.1 released",
+     "u": "https://cybersecuritynews.com/node-js-json-parse-vulnerability/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2135730370184413278",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "Australian corporate regulator ASIC takes online services offline over heightened holiday cyberattack risk",
+     "u": "https://www.asic.gov.au/",
+     "d": "asic.gov.au",
+     "x": "https://x.com/troyhunt/status/2135732728213483715",
+     "h": "troyhunt"
+    },
+    {
+     "t": "Casio confirms third-party Yotpo breach exposed 1.35 million customer records across Japan, US, and UK",
+     "u": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2135842060414353546",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "Microsoft Defender engine 26110 adds five user environment variables to ASR exclusion support",
+     "u": "https://x.com/SwiftOnSecurity/status/2135832985681469587",
+     "d": "x.com",
+     "x": "https://x.com/SwiftOnSecurity/status/2135832985681469587",
+     "h": "SwiftOnSecurity"
+    },
+    {
+     "t": "CISA adds four actively exploited flaws in Six Apart Movable Type and Quantum CatDV Server to KEV catalog",
+     "u": "https://go.dhs.gov/Z3Q",
+     "d": "go.dhs.gov",
+     "x": "https://x.com/CISACyber/status/2135811170950873269",
+     "h": "CISACyber"
+    },
+    {
+     "t": "Australian federal agencies pause online services over the holidays after 70% surge in cyber incidents",
+     "u": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2135832723461648394",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "Depthfirst analyzes ARTEX agentic offensive framework chaining minor bugs into production intrusions",
+     "u": "https://x.com/depthfirst/status/2135849285787029777",
+     "d": "x.com",
+     "x": "https://x.com/depthfirst/status/2135849285787029777",
+     "h": "depthfirst"
+    },
+    {
+     "t": "QuickFetch payment-card skimming campaign hits DigiCert, Gap, Lowe's, and Barnes & Noble",
+     "u": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2135835336643104879",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "YesWeHack details APK-to-RCE dependency confusion in Flutter's Android ecosystem; researchers warn on leaked LLM reasoning logs",
+     "u": "https://www.yeswehack.com/lab/flutter-dependency-confusion-rce",
+     "d": "yeswehack.com",
+     "x": "https://x.com/mqst_/status/2135729640140578978",
+     "h": "mqst_"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Orange County Shelter Dog Finds New Life in Illinois After \u2018Pets of the Week\u2019 Feature",
+     "u": "https://voiceofoc.org/2026/12/orange-county-shelter-dog-finds-new-life-in-illinois-after-pets-of-the-week-feature/",
+     "d": "voiceofoc.org"
+    }
+   ]
+  }
+ ]
+}
