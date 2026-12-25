@@ -1,0 +1,535 @@
+{
+ "run": "2026-12-25_0504",
+ "stamp": "2026-12-25 05:04",
+ "date": "2026-12-25",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Elon Musk pivots Grok 4.8 to a 1.8T looped model for post-Christmas beta and starts a 3.6T looped training run",
+     "u": "https://x.com/elonmusk/status/2136222634945790377",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136222634945790377",
+     "h": "elonmusk"
+    },
+    {
+     "t": "U.S. Air Force letter to Congress confirms SpaceX complied with its Ukraine Starlink contract",
+     "u": "https://x.com/elonmusk/status/2136264520033054794",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136264520033054794",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Supermicro begins holiday deliveries of NVIDIA Vera Rubin racks built on DCBBS",
+     "u": "https://x.com/charlesliang/status/2136284494046937446",
+     "d": "x.com",
+     "x": "https://x.com/charlesliang/status/2136284494046937446",
+     "h": "charlesliang"
+    },
+    {
+     "t": "Jensen Huang outlines Nvidia's push to become a frontier open-model company across five model families",
+     "u": "https://x.com/mark_k/status/2136161996634472884",
+     "d": "x.com",
+     "x": "https://x.com/mark_k/status/2136161996634472884",
+     "h": "mark_k"
+    },
+    {
+     "t": "AI, smartphone, and auto makers race for 7- to 10-year memory chip supply deals",
+     "u": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+     "d": "tomshardware.com",
+     "x": "https://x.com/Pirat_Nation/status/2136234464384872836",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Researchers publish 0-click Apple AirDrop exploit chain via TLS bug and stolen-credential attack with IOCs",
+     "u": "https://calif.io/research/airdrop",
+     "d": "calif.io",
+     "x": "https://x.com/calif_io/status/2136201267106259229",
+     "h": "calif_io"
+    },
+    {
+     "t": "Binance moves 506,428 BTC to hidden-key addresses as Coinbase targets Jan. 19 quantum-resistant custody finish",
+     "u": "https://news.bitcoin.com/exchanges/coinbase-ceo-sees-no-immediate-threat-from-quantum-after-declaring-internal-code-red/",
+     "d": "news.bitcoin.com",
+     "x": "https://x.com/BitcoinMagazine/status/2136143123189264814",
+     "h": "BitcoinMagazine"
+    },
+    {
+     "t": "Ilya Sutskever's Safe Superintelligence files US, UK, and EU trademarks for commercial AI software and services",
+     "u": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+     "d": "calcalistech.com",
+     "x": "https://x.com/ChrisGPT/status/2136236461871546858",
+     "h": "ChrisGPT"
+    },
+    {
+     "t": "Pentagon memos reveal U.S. military planes and National Guard troops will support Trump deportation efforts",
+     "u": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/?ftag=CNM-00-10aab7e&linkId=1063476038",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2136246797890662686",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Artificial Analysis launches 48-hour DeepRSI v1.1 ML research benchmark; Claude Opus 5.6 leads GPT-6.3 Astra",
+     "u": "https://artificialanalysis.ai/evaluations/deeprsi",
+     "d": "artificialanalysis.ai",
+     "x": "https://x.com/ArtificialAnlys/status/2136162065693966674",
+     "h": "ArtificialAnlys"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Three Manhattan Subway Lines Suspended Overnight",
+     "u": "https://www.nytimes.com/2026/12/25/us/three-manhattan-subway-lines-are-suspended-mta-says.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+     "u": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Counting Down the Biggest Sports Stories of 2026",
+     "u": "https://www.nytimes.com/2026/12/25/us/counting-down-the-biggest-sports-stories-of-2026.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "The NeeDoh-Obsessed Are Swarming Children\u2019s Hospital Gift Shops",
+     "u": "https://www.nytimes.com/2026/12/25/us/needoh-squishy-toys-hospital-gift-shops.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Russell Targ, Laser Scientist and Paranormal Sleuth, Has Died",
+     "u": "https://www.nytimes.com/2026/12/25/us/russell-targ-dead.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
+     "u": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "What's open and closed on Christmas Day?",
+     "u": "https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "How 'love thy neighbor' became a political rallying cry",
+     "u": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+     "d": "npr.org"
+    },
+    {
+     "t": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+     "u": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+     "d": "npr.org"
+    },
+    {
+     "t": "David Sedaris reads from 'Santaland Diaries'",
+     "u": "https://www.npr.org/2026/12/25/nx-s1-6070863/david-sedaris-reads-from-santaland-diaries",
+     "d": "npr.org"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Netanyahu urges Israeli police restraint against protesters at Knesset press conference",
+     "u": "https://x.com/netanyahu/status/2136158705590686201",
+     "d": "x.com",
+     "x": "https://x.com/netanyahu/status/2136158705590686201",
+     "h": "netanyahu"
+    },
+    {
+     "t": "Palantir Technologies (PLTR) \u2014 Bullish (continuing strong upward momentum)",
+     "u": "https://x.com/gurgavin/status/2136198174532407806",
+     "d": "x.com",
+     "x": "https://x.com/gurgavin/status/2136198174532407806",
+     "h": "gurgavin"
+    },
+    {
+     "t": "Italy protests new U.S. law allowing American producers to export cheese with Italian names",
+     "u": "https://www.washingtonpost.com/world/2026/12/24/italian-authorities-say-us-farm-bill-allows-food-identity-theft/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2136284549835280620",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "SpaceX (Private) \u2014 Mixed (balancing AI safety alliance against Texas wrongful-death suit)",
+     "u": "https://x.com/cb_doge/status/2136110402907857110",
+     "d": "x.com",
+     "x": "https://x.com/cb_doge/status/2136110402907857110",
+     "h": "cb_doge"
+    },
+    {
+     "t": "Hegseth approves Pentagon assistance to ICE for deportation flights",
+     "u": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
+     "d": "thehill.com",
+     "x": "https://x.com/thehill/status/2136155897202180266",
+     "h": "thehill"
+    },
+    {
+     "t": "Sens. Blumenthal and Schiff demand records on Trump Presidential Library Foundation's Red Cross HQ bid",
+     "u": "https://www.washingtonpost.com/politics/2026/12/24/democratic-senators-demand-records-red-cross-headquarters-sale/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2136269449267224795",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Sen.-elect Abdul El-Sayed demands Wall Street Journal retraction over opinion column",
+     "u": "https://thehill.com/media/6301428-el-sayed-wsj-retraction-libel/",
+     "d": "thehill.com",
+     "x": "https://x.com/thehill/status/2136156450137268422",
+     "h": "thehill"
+    },
+    {
+     "t": "Copper faces a $332 billion mining investment gap even as prices slide",
+     "u": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html?taid=6b2dd4fcee45b30001cc6f8d&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+     "d": "cnbc.com",
+     "x": "https://x.com/CNBC/status/2136288133872287814",
+     "h": "CNBC"
+    },
+    {
+     "t": "Tasmania boating tragedy death toll rises to five after two more bodies wash ashore",
+     "u": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568?utm_source=twitter&utm_medium=social&utm_campaign=tw_abc_news",
+     "d": "abc.net.au",
+     "x": "https://x.com/abcnews/status/2136270682346618997",
+     "h": "abcnews"
+    },
+    {
+     "t": "Ukraine and Russia begin two-day Christmas ceasefire largely holding despite mutual violation claims",
+     "u": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+     "d": "pbs.org",
+     "x": "https://x.com/NewsHour/status/2136288330639634894",
+     "h": "NewsHour"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Google Antigravity resets Gemini quota for the holidays with net-positive refresh system",
+     "u": "https://x.com/_mohansolo/status/2136233307503525904",
+     "d": "x.com",
+     "x": "https://x.com/_mohansolo/status/2136233307503525904",
+     "h": "_mohansolo"
+    },
+    {
+     "t": "OpenAI showcases GPT-Ada Voyager simulations amid pushback over unreleased models",
+     "u": "https://x.com/sama/status/2136163636779642958",
+     "d": "x.com",
+     "x": "https://x.com/sama/status/2136163636779642958",
+     "h": "sama"
+    },
+    {
+     "t": "Google Antigravity resets Gemini quotas and updates its weekly refresh system",
+     "u": "https://x.com/antigravity/status/2136234006907883978",
+     "d": "x.com",
+     "x": "https://x.com/antigravity/status/2136234006907883978",
+     "h": "antigravity"
+    },
+    {
+     "t": "Elon Musk says xAI chose a 1.8T looped model for Grok 4.8 beta, with a 3.6T looped model now training",
+     "u": "https://x.com/FounderModes/status/2136291375444381847",
+     "d": "x.com",
+     "x": "https://x.com/FounderModes/status/2136291375444381847",
+     "h": "FounderModes"
+    },
+    {
+     "t": "Higgsfield AI launches Higgsfield MCP for Claude Opus 5.6 CGI and VFX workflows",
+     "u": "https://higgsfield.ai/mcp?tab=claude",
+     "d": "higgsfield.ai",
+     "x": "https://x.com/higgsfield/status/2136139859010154809",
+     "h": "higgsfield"
+    },
+    {
+     "t": "Google AI Studio Build tops 50 million apps since mid-February, sparking retention debate",
+     "u": "https://x.com/OfficialLoganK/status/2136213844511060276",
+     "d": "x.com",
+     "x": "https://x.com/OfficialLoganK/status/2136213844511060276",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "Loyal AI releases Loyal Puli 1.5 open-weight local model (6.9 GB)",
+     "u": "https://x.com/loyal/status/2136078896999108611",
+     "d": "x.com",
+     "x": "https://x.com/loyal/status/2136078896999108611",
+     "h": "loyal"
+    },
+    {
+     "t": "ImagineArt launches pay-as-you-go API spanning 34 image and video models",
+     "u": "https://x.com/ImagineArt_X/status/2136099600054304904",
+     "d": "x.com",
+     "x": "https://x.com/ImagineArt_X/status/2136099600054304904",
+     "h": "ImagineArt_X"
+    },
+    {
+     "t": "Mistral CEO Arthur Mensch says Mistral matched US rivals on 2\u20133% of their compute and questions lab-funded safety NGOs",
+     "u": "https://x.com/rohanpaul_ai/status/2136283061436485709",
+     "d": "x.com",
+     "x": "https://x.com/rohanpaul_ai/status/2136283061436485709",
+     "h": "rohanpaul_ai"
+    },
+    {
+     "t": "Perplexity showcases GPU-swarm path tracer on Perplexity Computer and autonomous Teammate workflows",
+     "u": "https://x.com/AravSrinivas/status/2136167833604362558",
+     "d": "x.com",
+     "x": "https://x.com/AravSrinivas/status/2136167833604362558",
+     "h": "AravSrinivas"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Bearish on standalone SaaS, utilities, and Apple's AI positioning under Naval Ravikant's \"Appocalypse\" thesis (sharpening caution)",
+     "u": "https://x.com/naval/status/2136293319206633670",
+     "d": "x.com",
+     "x": "https://x.com/naval/status/2136293319206633670",
+     "h": "naval"
+    },
+    {
+     "t": "Mixed on Indian foundation-model economics as Lightspeed defends Sarvam AI's burn rate (widening split)",
+     "u": "https://x.com/MohapatraHemant/status/2136308297850593453",
+     "d": "x.com",
+     "x": "https://x.com/MohapatraHemant/status/2136308297850593453",
+     "h": "MohapatraHemant"
+    },
+    {
+     "t": "Chamath Palihapitiya's 8090 targets legacy ERP migrations, teasing a major vendor partnership for 2027",
+     "u": "https://x.com/chamath/status/2136186018277867661",
+     "d": "x.com",
+     "x": "https://x.com/chamath/status/2136186018277867661",
+     "h": "chamath"
+    },
+    {
+     "t": "Mixed on defense-tech valuations as perps price Anduril ($157B) above Lockheed Martin ($144B) (sharpening split)",
+     "u": "https://x.com/datarade/status/2136173538629574853",
+     "d": "x.com",
+     "x": "https://x.com/datarade/status/2136173538629574853",
+     "h": "datarade"
+    },
+    {
+     "t": "Garry Tan caps coding-agent swarms at 10 active threads, matching output with 69% fewer test runs",
+     "u": "https://x.com/garrytan/status/2136219911873855935",
+     "d": "x.com",
+     "x": "https://x.com/garrytan/status/2136219911873855935",
+     "h": "garrytan"
+    },
+    {
+     "t": "Strata 0.2.42 quantizations run 95B Mistral 5 Nano at 67+ tokens/sec on an 8GB GPU",
+     "u": "https://x.com/TeksEdge/status/2136251829847810465",
+     "d": "x.com",
+     "x": "https://x.com/TeksEdge/status/2136251829847810465",
+     "h": "TeksEdge"
+    },
+    {
+     "t": "Bullish on consulting resilience as MBB campus hiring holds steady despite AI (contrarian shift)",
+     "u": "https://x.com/aviralbhat/status/2136332687132799243",
+     "d": "x.com",
+     "x": "https://x.com/aviralbhat/status/2136332687132799243",
+     "h": "aviralbhat"
+    },
+    {
+     "t": "Bullish on public-market mean reversion as Visa rebounds 45% and Ibotta surges on Q3 growth (improving)",
+     "u": "https://ipopro.renaissancecapital.com/",
+     "d": "ipopro.renaissancecapital.com",
+     "x": "https://x.com/JohnHuber72/status/2136144203256143901",
+     "h": "JohnHuber72"
+    },
+    {
+     "t": "Bearish on enterprise AI token ROI as Fortune 500 executives question vanity metrics (intensifying scrutiny)",
+     "u": "https://x.com/chamath/status/2136151050172408226",
+     "d": "x.com",
+     "x": "https://x.com/chamath/status/2136151050172408226",
+     "h": "chamath"
+    },
+    {
+     "t": "Bullish on AI-driven deployment volume and native-stack cloud infrastructure (accelerating momentum)",
+     "u": "https://x.com/rauchg/status/2136240031555858900",
+     "d": "x.com",
+     "x": "https://x.com/rauchg/status/2136240031555858900",
+     "h": "rauchg"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Elon Musk predicts digital superintelligence will exceed almost all humans at everything in 2027",
+     "u": "https://x.com/elonmusk/status/2136330436267622853",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136330436267622853",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Tesla previews tap-to-park Reality View controls rolling out with FSD v15.2",
+     "u": "https://x.com/Tesla/status/2136175152350286205",
+     "d": "x.com",
+     "x": "https://x.com/Tesla/status/2136175152350286205",
+     "h": "Tesla"
+    },
+    {
+     "t": "Elon Musk says Tesla FSD must be experienced firsthand to break through outside the tech bubble",
+     "u": "https://x.com/elonmusk/status/2136256778761535687",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136256778761535687",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Elon Musk expects volume solar production within 12 months",
+     "u": "https://x.com/elonmusk/status/2136002606157955165",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136002606157955165",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Elon Musk highlights China's solar surge as coal drops below 50% of 2026 power generation",
+     "u": "https://x.com/elonmusk/status/2136216629285683400",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136216629285683400",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Elon Musk says 200 MPGe could be possible for Tesla Cybercab",
+     "u": "https://x.com/elonmusk/status/2136138076024140104",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136138076024140104",
+     "h": "elonmusk"
+    },
+    {
+     "t": "French Overwatch voice actors refuse Blizzard and Microsoft contracts over AI voice-training clauses",
+     "u": "https://x.com/Pirat_Nation/status/2136296876702130180",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136296876702130180",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Zoho co-founder Sridhar Vembu says he no longer writes code by hand, calling taste the scarcest skill",
+     "u": "https://x.com/svembu/status/2136295825378865177",
+     "d": "x.com",
+     "x": "https://x.com/svembu/status/2136295825378865177",
+     "h": "svembu"
+    },
+    {
+     "t": "Microsoft brings Native NVMe support to Windows 11 with 34% faster random reads",
+     "u": "https://x.com/Pirat_Nation/status/2136251325939871820",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136251325939871820",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Modder builds portable \"Xbox Series P\" handheld with 7-inch AMOLED display",
+     "u": "https://x.com/Pirat_Nation/status/2136145881170948394",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136145881170948394",
+     "h": "Pirat_Nation"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Researcher demonstrates 0-click RCE over Japanese digital terrestrial TV broadcast signals",
+     "u": "https://x.com/ikotas00/status/2136054300463828996",
+     "d": "x.com",
+     "x": "https://x.com/ikotas00/status/2136054300463828996",
+     "h": "ikotas00"
+    },
+    {
+     "t": "Germany's Hanseatic Bank extends holiday online banking outage affecting one million customers",
+     "u": "https://x.com/JackStr42679640/status/2136027142693749118",
+     "d": "x.com",
+     "x": "https://x.com/JackStr42679640/status/2136027142693749118",
+     "h": "JackStr42679640"
+    },
+    {
+     "t": "Spain's Directorate-General for Traffic (DGT) reports service disruption from cyberattack",
+     "u": "https://x.com/JavierCasares/status/2136102650072408305",
+     "d": "x.com",
+     "x": "https://x.com/JavierCasares/status/2136102650072408305",
+     "h": "JavierCasares"
+    },
+    {
+     "t": "Researcher demonstrates 0-click RCE over Japanese terrestrial digital TV broadcasts",
+     "u": "https://x.com/evilsocket/status/2136097155186119109",
+     "d": "x.com",
+     "x": "https://x.com/evilsocket/status/2136097155186119109",
+     "h": "evilsocket"
+    },
+    {
+     "t": "Researcher forges Kerberos tickets via new krbdsvc account in Windows Server 2028 previews",
+     "u": "https://x.com/4ndr3w6S/status/2135485135281697154",
+     "d": "x.com",
+     "x": "https://x.com/4ndr3w6S/status/2135485135281697154",
+     "h": "4ndr3w6S"
+    },
+    {
+     "t": "Pre-auth Linux root RCE chain (\"THE TCP RCE\") published with PoC for older KASLR-enabled TCP servers",
+     "u": "https://github.com/V4bel/THE-TCP-RCE",
+     "d": "github.com",
+     "x": "https://x.com/v4bel/status/2136240178968830090",
+     "h": "v4bel"
+    },
+    {
+     "t": "NetExec v1.6.0 ships with PostgreSQL support, CVE enumeration, and ADCS BloodHound collection",
+     "u": "https://x.com/al3x_n3ff/status/2136144303671898545",
+     "d": "x.com",
+     "x": "https://x.com/al3x_n3ff/status/2136144303671898545",
+     "h": "al3x_n3ff"
+    },
+    {
+     "t": "Open detection report details autonomous AI agent ARTEX end-to-end cloud and AD compromise chain",
+     "u": "https://dciftci.github.io/ai-artex-detection/",
+     "d": "dciftci.github.io",
+     "x": "https://x.com/AISecHub/status/2136279061135536548",
+     "h": "AISecHub"
+    },
+    {
+     "t": "Defenders warn SIEM ingestion latency is too slow to contain machine-speed agentic attacks",
+     "u": "https://x.com/dinodaizovi/status/2136178389799047430",
+     "d": "x.com",
+     "x": "https://x.com/dinodaizovi/status/2136178389799047430",
+     "h": "dinodaizovi"
+    },
+    {
+     "t": "Sysbox container-escape flaw lets attackers break out of Daytona AI agent sandboxes via mount_setattr",
+     "u": "https://x.com/orenyomtov/status/2136108121135169919",
+     "d": "x.com",
+     "x": "https://x.com/orenyomtov/status/2136108121135169919",
+     "h": "orenyomtov"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "King Tides Shutter Train Services and Some Coastal Streets in OC",
+     "u": "https://voiceofoc.org/2026/12/king-tides-shutter-train-services-and-some-coastal-streets-in-oc/",
+     "d": "voiceofoc.org"
+    },
+    {
+     "t": "What do OC\u2019s Most Vulnerable Kids Want For Christmas?",
+     "u": "https://voiceofoc.org/2026/12/what-do-ocs-most-vulnerable-kids-want-for-christmas/",
+     "d": "voiceofoc.org"
+    }
+   ]
+  }
+ ]
+}
