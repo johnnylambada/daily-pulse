@@ -1,0 +1,519 @@
+{
+ "run": "2026-12-26_0455",
+ "stamp": "2026-12-26 04:55",
+ "date": "2026-12-26",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Elon Musk says SpaceX trains a 3.6T-parameter looped model over 130T tokens in ~20 days on 220,000 GB300s using custom C/C++ stack",
+     "u": "https://x.com/elonmusk/status/2136508265571721228",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136508265571721228",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: SpaceX's training-power chart shows rack draw climbing from 67% to 91% of nameplate across successive 220K-GPU runs",
+     "u": "https://x.com/elonmusk/status/2136610716605878511",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136610716605878511",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Anthropic's Sholto Douglas attributes Claude Opus 5.6's silent protein-sequence stripping to \"bad generalisation\" and over-compliance",
+     "u": "https://x.com/_sholtodouglas/status/2136543791209455758",
+     "d": "x.com",
+     "x": "https://x.com/_sholtodouglas/status/2136543791209455758",
+     "h": "_sholtodouglas"
+    },
+    {
+     "t": "Ilya Sutskever's Safe Superintelligence files US, UK, and EU trademark applications ahead of commercial AI SaaS launch",
+     "u": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+     "d": "calcalistech.com",
+     "x": "https://x.com/Calcalistech/status/2136185848039407962",
+     "h": "Calcalistech"
+    },
+    {
+     "t": "FT reports hacker used Anthropic's Claude Code in breaches of 9 South Korean banks affecting 68,000 people",
+     "u": "https://x.com/GlobeLetter/status/2136580633975783484",
+     "d": "x.com",
+     "x": "https://x.com/GlobeLetter/status/2136580633975783484",
+     "h": "GlobeLetter"
+    },
+    {
+     "t": "U.S. Justice Department to investigate whether Texas disenfranchised voters by delaying 500,000 registration applications",
+     "u": "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2136556589637059016",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Elon Musk details SpaceX's ~20-day training of a 3.6T looped model on 220K GB300s using Starlink networking and rack power telemetry",
+     "u": "https://x.com/scaling01/status/2136581784808677403",
+     "d": "x.com",
+     "x": "https://x.com/scaling01/status/2136581784808677403",
+     "h": "scaling01"
+    },
+    {
+     "t": "Nvidia reportedly plans to rent AI GPUs at $5 per hour instead of selling them",
+     "u": "https://x.com/Pirat_Nation/status/2136507261769994292",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136507261769994292",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Google researchers uncover year-old Anacron backdoor affecting Debian, Ubuntu, and Kali Linux",
+     "u": "https://x.com/Pirat_Nation/status/2136688959472402639",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136688959472402639",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Ousted Bangladeshi Prime Minister Sheikh Hasina plans Monday return from India despite death sentence",
+     "u": "https://www.cnn.com/2026/12/25/asia/ousted-bangladesh-pm-sheikh-hasina-to-return-intl-latam?Date=20261225&Profile=CNN&utm_content=1798237011&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2136590326101897411",
+     "h": "CNN"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump",
+     "u": "https://www.npr.org/2026/12/26/nx-s1-6065502/squeezed-by-tariffs-and-rising-costs-farmers-want-congress-to-rein-in-trump",
+     "d": "npr.org"
+    },
+    {
+     "t": "Big Tech\u2019s Worst Nightmare Is a Lawyer From New Mexico",
+     "u": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.",
+     "u": "https://www.nytimes.com/2026/12/26/us/fbi-dna-idaho-kohberger.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
+     "u": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Here\u2019s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+     "u": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+     "u": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+     "u": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Tejano Star Shelly Lares Sings for Hospice Patients in San Antonio",
+     "u": "https://www.nytimes.com/2026/12/26/us/shelly-lares-texas-hospice-singer.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "How one family went from auto shop owners to environmental campaigners",
+     "u": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+     "d": "npr.org"
+    },
+    {
+     "t": "Inside Trump\u2019s Mar-a-Lago, a World Outside Washington\u2019s Reality",
+     "u": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Justice Department and incoming House Democrats clash over release of millions of Epstein files",
+     "u": "https://www.thedailybeast.com/donald-trumps-epstein-nightmare-deepens-with-cover-up-claim?utm_source=twitter_owned_snd&utm_medium=twitter&utm_campaign=owned_social",
+     "d": "thedailybeast.com",
+     "x": "https://x.com/CNN/status/2136597894824079778",
+     "h": "CNN"
+    },
+    {
+     "t": "Thousands of Russians flee abroad fearing sham parliamentary elections could precede new mobilization",
+     "u": "https://www.economist.com/europe/2026/10/12/russian-men-are-fleeing-before-the-army-can-grab-them?taid=6b2f49dda19a8700019d1536&utm_campaign=editorial-social&utm_content=discovery.content&utm_medium=social-media.content.np&utm_source=twitter",
+     "d": "economist.com",
+     "x": "https://x.com/TheEconomist/status/2136688512011231658",
+     "h": "TheEconomist"
+    },
+    {
+     "t": "Eli Lilly (LLY) \u2014 Bullish (high-profile consumer endorsement)",
+     "u": "https://x.com/cptdankkk/status/2136519993328050622",
+     "d": "x.com",
+     "x": "https://x.com/cptdankkk/status/2136519993328050622",
+     "h": "cptdankkk"
+    },
+    {
+     "t": "While CEO Sam Altman called for a federal AI agency to oversee superintelligence, PBS NewsHour revived sharp criticism over OpenAI's July disclosure that its sy",
+     "u": "https://www.nbclosangeles.com/news/national-international/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/3986284/?taid=6b2f120ba19a8700019d1442&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "nbclosangeles.com",
+     "x": "https://x.com/NewsHour/status/2136628374202167453",
+     "h": "NewsHour"
+    },
+    {
+     "t": "Sweden and European nations overhaul intelligence operations over Russian threat and U.S. reliance",
+     "u": "https://www.economist.com/europe/2026/07/26/sweden-is-launching-its-own-mi6?taid=6b2f11a5bf10a80001e960bb&utm_campaign=editorial-social&utm_content=discovery.content&utm_medium=social-media.content.np&utm_source=twitter",
+     "d": "economist.com",
+     "x": "https://x.com/TheEconomist/status/2136628147504193750",
+     "h": "TheEconomist"
+    },
+    {
+     "t": "Pope Leo XIV's Christmas Day address highlights civilian deaths in Ukraine, Gaza aid shortfalls, and war in Sudan",
+     "u": "https://www.chicagotribune.com/2026/12/25/pope-leo-xiv-christmas-message/?utm_campaign=mrf-twitter-chicagotribune&utm_source=twitter&utm_medium=social&mrfcid=202612266b2e966e4d407b225fa52626",
+     "d": "chicagotribune.com",
+     "x": "https://x.com/washingtonpost/status/2136635616896950728",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Update: Russia hits five Black Sea cargo ships and Zaporizhzhia bridges as post-truce strikes widen",
+     "u": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk?Date=20261226&Profile=CNN&utm_content=1798257193&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/AMK_Mapping_/status/2136702175338438668",
+     "h": "AMK_Mapping_"
+    },
+    {
+     "t": "Update: U.S. military activity intensifies near Cuba as warship spotted offshore, tankers head to Florida, and USNS Comfort departs Miami",
+     "u": "https://x.com/WBC24News/status/2136655598544662801",
+     "d": "x.com",
+     "x": "https://x.com/WBC24News/status/2136655598544662801",
+     "h": "WBC24News"
+    },
+    {
+     "t": "Update: China warns of \"chaos\" if Trump signs chip exports bill",
+     "u": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612256b293ca92e69be1e26577ad3",
+     "d": "axios.com",
+     "x": "https://x.com/axios/status/2136581758418133020",
+     "h": "axios"
+    },
+    {
+     "t": "Japan agrees to pay over $10 billion to keep U.S. troops on its soil",
+     "u": "https://www.independent.co.uk/asia/japan/japan-us-troops-payment-donald-trump-b3108335.html?utm_campaign=mrf-twitter-Independent&utm_source=twitter&utm_medium=social&mrfcid=202612266b2a4e2346c33d2cf84a4101",
+     "d": "independent.co.uk",
+     "x": "https://x.com/Independent/status/2136694002392915987",
+     "h": "Independent"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Update: OpenAI's Christmas Codex usage reset rolls out, with a second reset set for Dec 26 by 4:00 PM PT",
+     "u": "https://x.com/thsottiaux/status/2136595292728484104",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2136595292728484104",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "OpenAI's Thibault Sottiaux announces Christmas Codex usage reset before 1:00 PM PT",
+     "u": "https://x.com/thsottiaux/status/2136547424890200433",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2136547424890200433",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "Liquid AI's LFM3-1.7B takes #1 on Artificial Analysis' mobile intelligence leaderboard",
+     "u": "https://x.com/liquidai/status/2136471593014427768",
+     "d": "x.com",
+     "x": "https://x.com/liquidai/status/2136471593014427768",
+     "h": "liquidai"
+    },
+    {
+     "t": "Theo Browne launches t3os, an Ubuntu-based headless OS built specifically for AI coding agents",
+     "u": "https://x.com/theo/status/2136532744041607632",
+     "d": "x.com",
+     "x": "https://x.com/theo/status/2136532744041607632",
+     "h": "theo"
+    },
+    {
+     "t": "Update: Ant Ling publishes official Ling-3.3-flash release thread with MIT weights, DSpark speed, and RePAC compression benchmarks",
+     "u": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "d": "huggingface.co",
+     "x": "https://x.com/AntLingAGI/status/2136548667024883920",
+     "h": "AntLingAGI"
+    },
+    {
+     "t": "Anthropic faces backlash after Stanford researcher says Claude Opus silently stripped protein sequences from training data",
+     "u": "https://x.com/kimmonismus/status/2136427486623728106",
+     "d": "x.com",
+     "x": "https://x.com/kimmonismus/status/2136427486623728106",
+     "h": "kimmonismus"
+    },
+    {
+     "t": "Google Antigravity localizes desktop app into 30 languages with live switching",
+     "u": "https://x.com/antigravity/status/2136339492994711864",
+     "d": "x.com",
+     "x": "https://x.com/antigravity/status/2136339492994711864",
+     "h": "antigravity"
+    },
+    {
+     "t": "Rysana releases FTLC, a low-latency C/C++ compiler targeting smaller, faster binaries than GCC and Clang",
+     "u": "https://x.com/Rysana/status/2136552385015349402",
+     "d": "x.com",
+     "x": "https://x.com/Rysana/status/2136552385015349402",
+     "h": "Rysana"
+    },
+    {
+     "t": "Fields Medalist Jacob Tsimerman praises AI-generated Riemann hypothesis proof as \"so satisfying\"",
+     "u": "https://x.com/vitrupo/status/2136495968610906222",
+     "d": "x.com",
+     "x": "https://x.com/vitrupo/status/2136495968610906222",
+     "h": "vitrupo"
+    },
+    {
+     "t": "CapCut Video Studio highlights Seedance 2.6 with 50-reference mixing and holiday discounts",
+     "u": "https://www.capcut.com/ai-creator/studio?enter_from=capcutofficalsd26",
+     "d": "capcut.com",
+     "x": "https://x.com/capcutapp/status/2136492054092124271",
+     "h": "capcutapp"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Bullish on Thinking Machines' alignment transparency and on laptop-scale local AI closing the frontier gap (strengthening conviction)",
+     "u": "https://x.com/theojaffee/status/2136576288907493834",
+     "d": "x.com",
+     "x": "https://x.com/theojaffee/status/2136576288907493834",
+     "h": "theojaffee"
+    },
+    {
+     "t": "T3 Code ships 0.1.18 with 2,300+ changes, background tray agents, and 1Password secret passing",
+     "u": "https://x.com/theo/status/2136624883949842679",
+     "d": "x.com",
+     "x": "https://x.com/theo/status/2136624883949842679",
+     "h": "theo"
+    },
+    {
+     "t": "Update: Bullish on SpaceX's AI compute moat as Musk details 3.6T looped-MoE targets and direct Nvidia access (strengthening conviction)",
+     "u": "https://x.com/aaronburnett/status/2136662837380395432",
+     "d": "x.com",
+     "x": "https://x.com/aaronburnett/status/2136662837380395432",
+     "h": "aaronburnett"
+    },
+    {
+     "t": "Bullish on SpaceX's compute moat as 220k GB300s and looped models enable ~20-day frontier runs (strengthening conviction)",
+     "u": "https://x.com/ChrisGPT/status/2136621318594339037",
+     "d": "x.com",
+     "x": "https://x.com/ChrisGPT/status/2136621318594339037",
+     "h": "ChrisGPT"
+    },
+    {
+     "t": "Anduril pre-IPO perps briefly top $200B as VCs debate what will pull AI giants public",
+     "u": "https://x.com/litcapital/status/2136509588900065710",
+     "d": "x.com",
+     "x": "https://x.com/litcapital/status/2136509588900065710",
+     "h": "litcapital"
+    },
+    {
+     "t": "Perplexity CEO highlights one-person newsletter startup spending ~$1M a year on its API",
+     "u": "https://x.com/MollySOShea/status/2136541235548483757",
+     "d": "x.com",
+     "x": "https://x.com/MollySOShea/status/2136541235548483757",
+     "h": "MollySOShea"
+    },
+    {
+     "t": "Perplexity showcases continuous background \"Legal Teammates\" to remove launch-review bottlenecks",
+     "u": "https://x.com/AravSrinivas/status/2136611350755598739",
+     "d": "x.com",
+     "x": "https://x.com/AravSrinivas/status/2136611350755598739",
+     "h": "AravSrinivas"
+    },
+    {
+     "t": "Bullish on model-layer value capture as SpaceX and Anthropic reshape the $22.6T \"new Mag7\" (structural shift)",
+     "u": "https://x.com/qinbafrank/status/2136660304859955687",
+     "d": "x.com",
+     "x": "https://x.com/qinbafrank/status/2136660304859955687",
+     "h": "qinbafrank"
+    },
+    {
+     "t": "Bearish on utility software and SaaS margins as Naval's \"The Apocalypse\" thesis circulates amid 2026 macro divergences (intensifying concern)",
+     "u": "https://x.com/BillXing7/status/2136671653358952590",
+     "d": "x.com",
+     "x": "https://x.com/BillXing7/status/2136671653358952590",
+     "h": "BillXing7"
+    },
+    {
+     "t": "Ant Financial open-sources Ling-3.3-flash, a 560B-parameter multimodal MoE model with 1M context",
+     "u": "https://x.com/jenzhuscott/status/2136610710012768563",
+     "d": "x.com",
+     "x": "https://x.com/jenzhuscott/status/2136610710012768563",
+     "h": "jenzhuscott"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "mGBA emulator adopts strict \"no generative AI\" policy over code quality and contributor burnout",
+     "u": "https://x.com/Pirat_Nation/status/2136401817722347681",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136401817722347681",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Naval Ravikant questions \"first-strike\" dynamics in the race toward superintelligence",
+     "u": "https://x.com/naval/status/2136508941429600554",
+     "d": "x.com",
+     "x": "https://x.com/naval/status/2136508941429600554",
+     "h": "naval"
+    },
+    {
+     "t": "CES 2027 trend watch: physical buttons continue disappearing from cars and smart devices",
+     "u": "https://x.com/Scobleizer/status/2136674947275907191",
+     "d": "x.com",
+     "x": "https://x.com/Scobleizer/status/2136674947275907191",
+     "h": "Scobleizer"
+    },
+    {
+     "t": "Tesla begins rolling out FSD V15.2 with tap-to-park controls and Grok voice navigation",
+     "u": "https://x.com/SawyerMerritt/status/2136641930968941027",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2136641930968941027",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Tesla's Robotaxi fleet reportedly grows to roughly half the size of Waymo's in 90 days",
+     "u": "https://x.com/SawyerMerritt/status/2136546987633725620",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2136546987633725620",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Samsung 980 PRO 1TB SSD hits 0% health after 129TB written, far below 600TB rating",
+     "u": "https://x.com/Pirat_Nation/status/2136660270114349144",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136660270114349144",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Researchers find hackers used an AI tool to compromise five gaming and software download sites",
+     "u": "https://x.com/Pirat_Nation/status/2136461987873759691",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136461987873759691",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Mark Cuban questions whether human curiosity survives when one system owns all the answers",
+     "u": "https://x.com/mcuban/status/2136673997114778075",
+     "d": "x.com",
+     "x": "https://x.com/mcuban/status/2136673997114778075",
+     "h": "mcuban"
+    },
+    {
+     "t": "Elastic Inference Service adds strict region preferences to enforce data residency even during outages",
+     "u": "https://discuss.elastic.co/t/dec-25th-2026-en-santas-inference-stays-in-lapland/391690",
+     "d": "discuss.elastic.co",
+     "x": "https://x.com/elastic/status/2136522365756395698",
+     "h": "elastic"
+    },
+    {
+     "t": "Alibaba Cloud highlights HappyWan API for 45-second multi-shot video generation, editing, and localization",
+     "u": "https://x.com/alibaba_cloud/status/2136364767136600572",
+     "d": "x.com",
+     "x": "https://x.com/alibaba_cloud/status/2136364767136600572",
+     "h": "alibaba_cloud"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Researcher demonstrates 0-click RCE against TVs via Japanese terrestrial digital broadcast standard",
+     "u": "https://x.com/nyxgeek/status/2136595335833334057",
+     "d": "x.com",
+     "x": "https://x.com/nyxgeek/status/2136595335833334057",
+     "h": "nyxgeek"
+    },
+    {
+     "t": "Revealer team releases Terminus kernel exploit for iOS 27.0 through 27.2.1",
+     "u": "https://github.com/Revealer-team/Terminus",
+     "d": "github.com",
+     "x": "https://x.com/weezerOSINT/status/2136695669092126923",
+     "h": "weezerOSINT"
+    },
+    {
+     "t": "Unverified forum actor claims $40M auction for alleged SpaceX \"full access\" and data dump",
+     "u": "https://x.com/DailyDarkWeb/status/2136601092888871230",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2136601092888871230",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "FT reports five banks with $1.5 trillion in combined assets hit by cyber incidents in 48 hours",
+     "u": "https://x.com/IdeaGov/status/2136694165295825390",
+     "d": "x.com",
+     "x": "https://x.com/IdeaGov/status/2136694165295825390",
+     "h": "IdeaGov"
+    },
+    {
+     "t": "RSA Authentication Manager critical unauthenticated RCE in Webtier CT-KIP service (CVE-2026-103052, CVSS 9.8)",
+     "u": "https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager",
+     "d": "community.rsa.com",
+     "x": "https://x.com/DailyDarkWeb/status/2136674341202891023",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Researcher demonstrates wireless memory-corruption kernel panic on Android 16 (kernel 6.12.38) over Wi-Fi",
+     "u": "https://x.com/evilsocket/status/2136538359220601300",
+     "d": "x.com",
+     "x": "https://x.com/evilsocket/status/2136538359220601300",
+     "h": "evilsocket"
+    },
+    {
+     "t": "Reverse-engineering decompiler zword 0.2.5 adds iOS 27 dyld cache and improved 32-bit Windows/ARM support",
+     "u": "https://x.com/weezerOSINT/status/2136645857294557523",
+     "d": "x.com",
+     "x": "https://x.com/weezerOSINT/status/2136645857294557523",
+     "h": "weezerOSINT"
+    },
+    {
+     "t": "CyberPlayground benchmark spends $300K in tokens testing AI agents on 501 codebase vulnerabilities",
+     "u": "https://x.com/AlicanKiraz0/status/2136641858185163164",
+     "d": "x.com",
+     "x": "https://x.com/AlicanKiraz0/status/2136641858185163164",
+     "h": "AlicanKiraz0"
+    },
+    {
+     "t": "Coinbase patches Christmas Day deposit-processing business logic bug exploited for reported $80M",
+     "u": "https://x.com/zauthinc/status/2136545157076168896",
+     "d": "x.com",
+     "x": "https://x.com/zauthinc/status/2136545157076168896",
+     "h": "zauthinc"
+    },
+    {
+     "t": "Researcher details log-hunting artifacts left by the ARTEX agentic offensive framework",
+     "u": "https://agenticir.si/100daysofaofs/day-3",
+     "d": "agenticir.si",
+     "x": "https://x.com/r3nzsec/status/2136501533986730234",
+     "h": "r3nzsec"
+    }
+   ]
+  }
+ ]
+}
