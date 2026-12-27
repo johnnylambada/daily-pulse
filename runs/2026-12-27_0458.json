@@ -1,0 +1,519 @@
+{
+ "run": "2026-12-27_0458",
+ "stamp": "2026-12-27 04:58",
+ "date": "2026-12-27",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Musk says Grok 4.8 beats Gemini Neon on several benchmarks, as the viral \"Neon 2\" leak charts are flagged as likely AI-generated",
+     "u": "https://x.com/elonmusk/status/2137043760143814680",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2137043760143814680",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: Anthropic vs. open-source AI safety debate escalates as Nous Research's Teknium warns against monopolized scientific discovery",
+     "u": "https://x.com/Teknium/status/2136746020113731966",
+     "d": "x.com",
+     "x": "https://x.com/Teknium/status/2136746020113731966",
+     "h": "Teknium"
+    },
+    {
+     "t": "Update: Tesla FSD v15.2 lets drivers start a trip with a Grok voice request",
+     "u": "https://x.com/Tesla/status/2136958956878938359",
+     "d": "x.com",
+     "x": "https://x.com/Tesla/status/2136958956878938359",
+     "h": "Tesla"
+    },
+    {
+     "t": "Update: Google Antigravity opens deployment from remote agents on Google Cloud to all users",
+     "u": "https://x.com/_mohansolo/status/2136898716070227969",
+     "d": "x.com",
+     "x": "https://x.com/_mohansolo/status/2136898716070227969",
+     "h": "_mohansolo"
+    },
+    {
+     "t": "Update: Tesla FSD v15.2 rolls out with one-command Grok voice driving and sharper Reality View",
+     "u": "https://x.com/SawyerMerritt/status/2136872022420373681",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2136872022420373681",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Update: Tesla FSD V15.2 adds voice-only Grok navigation and Reality View parking selection",
+     "u": "https://x.com/SawyerMerritt/status/2136759466611589575",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2136759466611589575",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Update: Finland says a downed Russian missile was headed for an ammunition depot, and a suspected Russian drone crashes in southeastern Poland",
+     "u": "https://x.com/washingtonpost/status/2136967805144596567",
+     "d": "x.com",
+     "x": "https://x.com/washingtonpost/status/2136967805144596567",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "EZTV torrent site hacked, with nearly all downloads swapped for Windows malware",
+     "u": "https://x.com/Pirat_Nation/status/2136987672191152535",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136987672191152535",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Thousands of commercial flights sent false GPS locations in suspected Russian hacking, Telegraph reports",
+     "u": "https://www.telegraph.co.uk/news/2026/12/26/russia-hacked-gps-2000-flights-british-airways-ryanair/?WT.mc_id=tmgoff_fb_firstcomment_2000-flights-british-airways-ryanair/",
+     "d": "telegraph.co.uk",
+     "x": "https://x.com/Telegraph/status/2136922557391495193",
+     "h": "Telegraph"
+    },
+    {
+     "t": "Update: Russian missile and drone strikes leave much of Kyiv without water and power, killing four",
+     "u": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk?Date=20261226&Profile=CNN&utm_content=1798291353&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2136814982738383195",
+     "h": "CNN"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
+     "u": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "The Bitter Breakup That Uprooted Idaho\u2019s Annual Potato Drop",
+     "u": "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Wildfire Fighters, Long Exposed to Toxic Smoke, Get New Protections",
+     "u": "https://www.nytimes.com/2026/12/27/us/wildfires-toxic-smoke.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "How Mike Johnson Elevated a Christian Worldview",
+     "u": "https://www.nytimes.com/2026/12/27/us/politics/how-mike-johnson-elevated-a-christian-worldview.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+     "u": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Trump Officials Advance Effort to Disempower Inspectors General",
+     "u": "https://www.nytimes.com/2026/12/27/us/politics/inspectors-general-trump-mason.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "\u2018No End in Sight.\u2019 Nancy Guthrie\u2019s Family Grieves Under a Withering Spotlight.",
+     "u": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+     "u": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "U.S. lawmakers warn Trump against military action in Cuba",
+     "u": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Pending closure of New York City's Plaza Hotel raises questions",
+     "u": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/",
+     "d": "cbsnews.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Dominican Republic seizes 70,000 gallons of diesel from a ship headed to Cuba",
+     "u": "https://www.politico.com/news/2026/12/26/dominican-republic-seizes-70-000-gallons-of-diesel-from-ship-headed-to-cuba-01228111",
+     "d": "politico.com",
+     "x": "https://x.com/politico/status/2136969373474509012",
+     "h": "politico"
+    },
+    {
+     "t": "Update: Lawmakers from both parties warn the Trump administration against military intervention in Cuba",
+     "u": "https://www.politico.com/news/2026/12/26/lawmakers-warn-trump-cuba-01228109",
+     "d": "politico.com",
+     "x": "https://x.com/politico/status/2136964161141649569",
+     "h": "politico"
+    },
+    {
+     "t": "Houthi cruise missile intercepted over Riyadh kills two women and injures 24 with falling debris",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?update=5278734",
+     "d": "aljazeera.com",
+     "x": "https://x.com/AJENews/status/2136835043611828437",
+     "h": "AJENews"
+    },
+    {
+     "t": "Leak reportedly uncovers the true identities of Vladimir Putin's two sons",
+     "u": "https://www.thedailybeast.com/putin-busted-trying-to-shield-secret-sons-with-fake-identities?utm_source=twitter_owned_snd&utm_medium=twitter&utm_campaign=owned_social",
+     "d": "thedailybeast.com",
+     "x": "https://x.com/thedailybeast/status/2136924924786721113",
+     "h": "thedailybeast"
+    },
+    {
+     "t": "Finland accuses Russia of new airspace violation days after shooting down suspected cruise missile",
+     "u": "https://www.bbc.com/news/articles/cmq55l7xl5qpo?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_bbc_team=editorial&at_link_origin=BBCNews&at_link_id=A15A1FBA-0130-11F2-A7B8-985AC8AFC0CF&at_ptr_name=twitter&at_format=link&at_link_type=web_link&at_campaign_type=owned&at_campaign=Social_Flow&at_medium=social",
+     "d": "bbc.com",
+     "x": "https://x.com/BBCNews/status/2136817146868941187",
+     "h": "BBCNews"
+    },
+    {
+     "t": "Hamas and other Palestinian factions meet in Cairo and press mediators to stop Israeli strikes in Gaza",
+     "u": "https://x.com/DropSiteNews/status/2136972949731017105",
+     "d": "x.com",
+     "x": "https://x.com/DropSiteNews/status/2136972949731017105",
+     "h": "DropSiteNews"
+    },
+    {
+     "t": "Berkshire Hathaway (BRK.B) \u2014 Mixed (governance overhang)",
+     "u": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html?taid=6b2fc75bee45b30001cc7959&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+     "d": "cnbc.com",
+     "x": "https://x.com/CNBC/status/2136823257516933606",
+     "h": "CNBC"
+    },
+    {
+     "t": "Update: Bipartisan U.S. lawmakers oppose Cuba military action as Havana warns against invasion",
+     "u": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
+     "d": "thehill.com",
+     "x": "https://x.com/thehill/status/2136825861211066675",
+     "h": "thehill"
+    },
+    {
+     "t": "Moldova's \"Plan B\" union with Romania gains credibility if EU accession stalls, analyst tells The Economist",
+     "u": "https://www.economist.com/europe/2026/08/13/might-moldova-merge-with-romania?taid=6b2ffbf5ee45b30001cc7abc&utm_campaign=editorial-social&utm_content=discovery.content&utm_medium=social-media.content.np&utm_source=twitter",
+     "d": "economist.com",
+     "x": "https://x.com/TheEconomist/status/2136879738643685685",
+     "h": "TheEconomist"
+    },
+    {
+     "t": "Update: Pro-Netanyahu protest in Tel Aviv turns into riots, with 67 wounded including 16 police officers",
+     "u": "https://www.france24.com/en/live-news/20261226-thousands-rally-in-tel-aviv-against-israel-s-new-govt",
+     "d": "france24.com",
+     "x": "https://x.com/AFP/status/2136971587660255653",
+     "h": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Codex users get another round of holiday usage resets",
+     "u": "https://x.com/thsottiaux/status/2136950463580999714",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2136950463580999714",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "Update: ChatGPT Plus usage reset finally lands, and another is due tomorrow",
+     "u": "https://x.com/thsottiaux/status/2136995950824673692",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2136995950824673692",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "@trq212's anti-slop prompt: have the agent log its unprompted design decisions",
+     "u": "https://x.com/trq212/status/2136923689232855137",
+     "d": "x.com",
+     "x": "https://x.com/trq212/status/2136923689232855137",
+     "h": "trq212"
+    },
+    {
+     "t": "Update: Anthropic vs. open-source AI safety debate escalates as Nous Research's Teknium warns against monopolized scientific discovery",
+     "u": "https://x.com/kimmonismus/status/2136842518025154693",
+     "d": "x.com",
+     "x": "https://x.com/kimmonismus/status/2136842518025154693",
+     "h": "kimmonismus"
+    },
+    {
+     "t": "Google Antigravity lets developers ship full-stack apps straight to Google Cloud Run",
+     "u": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+     "d": "antigravity.google",
+     "x": "https://x.com/antigravity/status/2136872647807922298",
+     "h": "antigravity"
+    },
+    {
+     "t": "Update: OpenCode team reveals weekly token usage for launching Blood, running nearly everything on Gemini and DeepSeek",
+     "u": "https://x.com/thdxr/status/2136859417899352356",
+     "d": "x.com",
+     "x": "https://x.com/thdxr/status/2136859417899352356",
+     "h": "thdxr"
+    },
+    {
+     "t": "AI-first game studios predicted for 2027 as Western game dev faces a reckoning",
+     "u": "https://x.com/kimmonismus/status/2136925838838997299",
+     "d": "x.com",
+     "x": "https://x.com/kimmonismus/status/2136925838838997299",
+     "h": "kimmonismus"
+    },
+    {
+     "t": "Frontier-lab versus open-lab feud flares over safety and talent",
+     "u": "https://x.com/martin_casado/status/2136983986463482015",
+     "d": "x.com",
+     "x": "https://x.com/martin_casado/status/2136983986463482015",
+     "h": "martin_casado"
+    },
+    {
+     "t": "@willdepue: X has shifted from bubble talk to singularity consensus",
+     "u": "https://x.com/willdepue/status/2136958402370691351",
+     "d": "x.com",
+     "x": "https://x.com/willdepue/status/2136958402370691351",
+     "h": "willdepue"
+    },
+    {
+     "t": "HorizonKV open-sources constant-VRAM attention for frozen 1M-token Transformers and MoEs under MIT",
+     "u": "https://x.com/ashxhart/status/2136782187806560262",
+     "d": "x.com",
+     "x": "https://x.com/ashxhart/status/2136782187806560262",
+     "h": "ashxhart"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Naval warns of a two-tier world split by access to frontier AI models (bearish on lab concentration, a new thread)",
+     "u": "https://x.com/naval/status/2136910182018117852",
+     "d": "x.com",
+     "x": "https://x.com/naval/status/2136910182018117852",
+     "h": "naval"
+    },
+    {
+     "t": "Nvidia now has $227B in buybacks authorized through FY28 (bullish on public AI hardware)",
+     "u": "https://x.com/Beth_Kindig/status/2136945722750840917",
+     "d": "x.com",
+     "x": "https://x.com/Beth_Kindig/status/2136945722750840917",
+     "h": "Beth_Kindig"
+    },
+    {
+     "t": "BBVA makes customers liable for AI agents using their passwords, opening a gap for agent-safe banking",
+     "u": "https://x.com/martinvars/status/2136943484649050508",
+     "d": "x.com",
+     "x": "https://x.com/martinvars/status/2136943484649050508",
+     "h": "martinvars"
+    },
+    {
+     "t": "RouterPlus launches $5/month DeepSeek pass offering $125 in inference usage with no five-hour caps",
+     "u": "https://x.com/alokbishoyi97/status/2136863190113976604",
+     "d": "x.com",
+     "x": "https://x.com/alokbishoyi97/status/2136863190113976604",
+     "h": "alokbishoyi97"
+    },
+    {
+     "t": "Bullish on Nvidia's vertical integration as investors debate a $10T thesis around Nvidia frontier models (new catalyst)",
+     "u": "https://www.hankyung.com/article/202612240535i",
+     "d": "hankyung.com",
+     "x": "https://x.com/danielkoss/status/2136766297912267147",
+     "h": "danielkoss"
+    },
+    {
+     "t": "Mixed on frontier model releases as Opus 5.6 draws sharp developer backlash alongside SSI January launch rumors (shifting sentiment)",
+     "u": "https://x.com/ivanfioravanti/status/2136756737839398991",
+     "d": "x.com",
+     "x": "https://x.com/ivanfioravanti/status/2136756737839398991",
+     "h": "ivanfioravanti"
+    },
+    {
+     "t": "Mistral CEO Arthur Mensch tells a16z true AI economic growth must bridge from virtual to physical production",
+     "u": "https://x.com/a16z/status/2136872122962374941",
+     "d": "x.com",
+     "x": "https://x.com/a16z/status/2136872122962374941",
+     "h": "a16z"
+    },
+    {
+     "t": "Haseeb Qureshi grades his 2026 crypto predictions: micro right, macro wrong (mixed)",
+     "u": "https://x.com/hosseeb/status/2136989995714109455",
+     "d": "x.com",
+     "x": "https://x.com/hosseeb/status/2136989995714109455",
+     "h": "hosseeb"
+    },
+    {
+     "t": "Bullish on Nvidia and Meta AI revenue trajectories as analysts cite $250B SpaceX chip demand and $27B Muse upside (reinforcing optimism)",
+     "u": "https://x.com/Beth_Kindig/status/2136879967463993495",
+     "d": "x.com",
+     "x": "https://x.com/Beth_Kindig/status/2136879967463993495",
+     "h": "Beth_Kindig"
+    },
+    {
+     "t": "Cursor's $60B exit on $1B revenue is not a SaaS comp, investors warn (bullish on AI-native, bearish on SaaS playbooks)",
+     "u": "https://x.com/kwharrison13/status/2136961253524529185",
+     "d": "x.com",
+     "x": "https://x.com/kwharrison13/status/2136961253524529185",
+     "h": "kwharrison13"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Musk: SpaceX will give 2 shares to every US child whose account was claimed after the first transfer",
+     "u": "https://x.com/elonmusk/status/2137009519335182585",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2137009519335182585",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Elon Musk recruits for a SpaceX superintelligence team, including exceptional junior engineers",
+     "u": "https://x.com/elonmusk/status/2136883838664200474",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2136883838664200474",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Valve moves to overturn two Steam users' arbitration wins over an arbitrator's Microsoft ties",
+     "u": "https://x.com/Pirat_Nation/status/2136884750631788877",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136884750631788877",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Jailbroken PS5 running Windows 11 matches a desktop RTX 4060 in Geekbench",
+     "u": "https://x.com/Pirat_Nation/status/2136976101612417035",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136976101612417035",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Update: Tesla FSD V15.2 adds Tap to Go parking, parking-orientation choice and voice route changes",
+     "u": "https://x.com/SawyerMerritt/status/2136888371507306681",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2136888371507306681",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Emergency doctors urge Rockstar to remove hospital violence from GTA 6",
+     "u": "https://x.com/Pirat_Nation/status/2136864868162519084",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136864868162519084",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "NIKKE PC launcher found phoning home to a domain registered on Christmas Eve by an unknown owner",
+     "u": "https://x.com/Pirat_Nation/status/2136942665984045072",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136942665984045072",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "AWS completes six-month migration of NBA App, League Pass, and AI features",
+     "u": "https://x.com/awscloud/status/2136808789676367921",
+     "d": "x.com",
+     "x": "https://x.com/awscloud/status/2136808789676367921",
+     "h": "awscloud"
+    },
+    {
+     "t": "Valve cuts Steam developer identity verification from weeks to five minutes via Sumsub",
+     "u": "https://x.com/Pirat_Nation/status/2136747537511919755",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2136747537511919755",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Nvidia engineers reject open-source GeForce GPU-sharing driver for the Linux kernel",
+     "u": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+     "d": "tomshardware.com",
+     "x": "https://x.com/Pirat_Nation/status/2136825107045904518",
+     "h": "Pirat_Nation"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Actor claims Ecuador Civil Registry breach with 16.7 million facial images and 166.7 million fingerprints",
+     "u": "https://x.com/DailyDarkWeb/status/2136978353202577429",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2136978353202577429",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Algiers land registry data with 1 million rows and 7,900 scanned documents allegedly dumped for free",
+     "u": "https://x.com/DailyDarkWeb/status/2136986773830213754",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2136986773830213754",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Over $2M stolen in Dec 26 crypto service hack as investigators place blocks and offer white-hat bounty",
+     "u": "https://x.com/officer_secret/status/2136801211051372820",
+     "d": "x.com",
+     "x": "https://x.com/officer_secret/status/2136801211051372820",
+     "h": "officer_secret"
+    },
+    {
+     "t": "Thailand's state bank BAAC: 112 million account records allegedly offered for sale",
+     "u": "https://x.com/DailyDarkWeb/status/2136934799835324560",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2136934799835324560",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "HackingDave: the first month of autonomous attack frameworks like ARTEX exposed enterprise tech debt",
+     "u": "https://x.com/HackingDave/status/2136954780396528084",
+     "d": "x.com",
+     "x": "https://x.com/HackingDave/status/2136954780396528084",
+     "h": "HackingDave"
+    },
+    {
+     "t": "Orlando Health confirms AI-powered ARTEX cyberattack",
+     "u": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2136867105567817989",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "Peru: 1.6 million records allegedly taken from Jun\u00edn regional government",
+     "u": "https://x.com/DailyDarkWeb/status/2136983524356014323",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2136983524356014323",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Italian payments group Nexi confirms card data and CVVs stolen in breach affecting 42,000 transactions",
+     "u": "https://cybersecuritynews.com/nexi-data-breach/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2136817390466052476",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "Bumrungrad International Hospital online shop data (29,664 orders) allegedly offered for sale",
+     "u": "https://x.com/DailyDarkWeb/status/2136902159882936775",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2136902159882936775",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Kali Linux 2026.4 released with five new security tools, GNOME 51, and NetHunter updates",
+     "u": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2136832709276094733",
+     "h": "BleepinComputer"
+    }
+   ]
+  }
+ ]
+}
