@@ -1,0 +1,519 @@
+{
+ "run": "2026-12-28_0500",
+ "stamp": "2026-12-28 05:00",
+ "date": "2026-12-28",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Anthropic accused of hiding an encrypted device scanner, \"Umber Finch,\" in Claude Desktop",
+     "u": "https://x.com/LuminaBench/status/2137338478006243753",
+     "d": "x.com",
+     "x": "https://x.com/LuminaBench/status/2137338478006243753",
+     "h": "LuminaBench"
+    },
+    {
+     "t": "David Sacks calls Anthropic the riskiest superintelligence company",
+     "u": "https://x.com/DavidSacks/status/2137275693809676505",
+     "d": "x.com",
+     "x": "https://x.com/DavidSacks/status/2137275693809676505",
+     "h": "DavidSacks"
+    },
+    {
+     "t": "White House warns lawmakers that the chip export bill makes a Chinese attack on Taiwan \"inevitable\"",
+     "u": "https://x.com/AndrewCurran_/status/2137268334597132351",
+     "d": "x.com",
+     "x": "https://x.com/AndrewCurran_/status/2137268334597132351",
+     "h": "AndrewCurran_"
+    },
+    {
+     "t": "Two sanctioned Russian shadow-fleet tankers loiter over the Shefa-2 cable linking the Faroes to the UK",
+     "u": "https://x.com/Richard_AHolmes/status/2137231814112448785",
+     "d": "x.com",
+     "x": "https://x.com/Richard_AHolmes/status/2137231814112448785",
+     "h": "Richard_AHolmes"
+    },
+    {
+     "t": "Cuba's deputy foreign minister answers the strikes with \"Homeland or death\"",
+     "u": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk?t=1798447463678&Date=20261228&Profile=CNN&utm_content=1798448120&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2137472569406087219",
+     "h": "CNN"
+    },
+    {
+     "t": "Google Cloud projected to pass Azure next quarter and AWS by end of 2027",
+     "u": "https://x.com/deedydas/status/2137359308333756543",
+     "d": "x.com",
+     "x": "https://x.com/deedydas/status/2137359308333756543",
+     "h": "deedydas"
+    },
+    {
+     "t": "Mt. Gox moves 34,358 Bitcoin (about $1.66 billion) after six months of inactivity",
+     "u": "https://arkm.com/explorer/entity/mt-gox",
+     "d": "arkm.com",
+     "x": "https://x.com/lookonchain/status/2137418372161946020",
+     "h": "lookonchain"
+    },
+    {
+     "t": "Update: AI chip export bill becomes law without Trump's signature, banning Nvidia Blackwell sales to China from Jan 1",
+     "u": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142?cid=sm_npd_nn_tw_ma&taid=6b31905aa19a8700019d2051&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+     "d": "nbcnews.com",
+     "x": "https://x.com/NBCNews/status/2137313953000665578",
+     "h": "NBCNews"
+    },
+    {
+     "t": "Update: Anthropic admits testing device-monitoring software inside Claude Desktop as the \"Umber Finch\" backlash continues",
+     "u": "https://x.com/Pirat_Nation/status/2137443778507973113",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2137443778507973113",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Update: Trump says he won't sign the chip export bill but will let it become law",
+     "u": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+     "d": "axios.com",
+     "x": "https://x.com/AndrewCurran_/status/2137301643721076824",
+     "h": "AndrewCurran_"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "U.S. launches strikes against Cuba, Trump announces",
+     "u": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "Vance and Bessent Sent Letter to Iran\u2019s Leaders Seeking Direct Talks",
+     "u": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Americans Are Commuting Longer for Far-Flung Houses They Can Afford",
+     "u": "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "The Animals That Took the Spotlight in 2026",
+     "u": "https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "$25 Minimum Wage Emerges as Target for Potential 2028 Democrat Candidates",
+     "u": "https://www.nytimes.com/2026/12/28/us/politics/minimum-wage-democrats-2028-election.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Rubio \u201928 Speculation Highlights a More Political Era at the State Department",
+     "u": "https://www.nytimes.com/2026/12/28/us/politics/rubio-28-speculation-highlights-a-more-political-era-at-the-state-department.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Life on These U.S. Islands Was Already Hard. Then Came the Blackouts.",
+     "u": "https://www.nytimes.com/2026/12/28/us/life-on-these-us-islands-was-already-hard-then-came-the-blackouts.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
+     "u": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "The Killer in the Family Might Help Save Her Life",
+     "u": "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Crime keeps falling. Researchers are studying ways to keep it that way",
+     "u": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
+     "d": "npr.org"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Trump says he plans to ban money transfers to Somalia",
+     "u": "https://www.cnn.com/2026/12/27/politics/trump-ban-wire-transfers-somalia?Date=20261227&Profile=CNN&utm_content=1798398160&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2137262931293122934",
+     "h": "CNN"
+    },
+    {
+     "t": "Update: Cuba's president says a U.S. attack would be illegitimate as China urges Washington to drop its threats",
+     "u": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2137288756155552061",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Update: SBI and Bank of India among Indian banks hit by cyber attacks",
+     "u": "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432",
+     "d": "ndtv.com",
+     "x": "https://x.com/ndtv/status/2137359756922880178",
+     "h": "ndtv"
+    },
+    {
+     "t": "At least 34 Christians reported beheaded in a church attack in northern Mozambique",
+     "u": "https://x.com/WBC24News/status/2137355367222857931",
+     "d": "x.com",
+     "x": "https://x.com/WBC24News/status/2137355367222857931",
+     "h": "WBC24News"
+    },
+    {
+     "t": "Rubio calls the strikes successful and says he is speaking with Cuban leadership",
+     "u": "https://www.chinadaily.com.cn/a/202612/28/WS6b32204ce4b03ebf851a4c9a.html",
+     "d": "chinadaily.com.cn",
+     "x": "https://x.com/cnni/status/2137466735259164816",
+     "h": "cnni"
+    },
+    {
+     "t": "Sheikh Hasina lands in Kolkata and heads for the Bangladesh border as deadly clashes erupt at home",
+     "u": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-hasina-in-kolkata-awami-league-leaders-plans-to-cross-petrapole-benapole-border-on-foot-12519485",
+     "d": "ndtv.com",
+     "x": "https://x.com/republic/status/2137359644003807681",
+     "h": "republic"
+    },
+    {
+     "t": "Trump says U.S. forces carried out precision strikes on Cuba to destroy its drone and missile program",
+     "u": "https://x.com/AFP/status/2137469001223536886",
+     "d": "x.com",
+     "x": "https://x.com/AFP/status/2137469001223536886",
+     "h": "AFP"
+    },
+    {
+     "t": "Two people killed when a jet ski hits swimmers at Melbourne's Altona Beach",
+     "u": "https://www.abc.net.au/news/2026-12-28/two-people-dead-after-jetski-incident-altona-beach-melbourne/107541472?utm_source=twitter&utm_medium=social&utm_campaign=tw_abc_news",
+     "d": "abc.net.au",
+     "x": "https://x.com/abcnews/status/2137464572194017504",
+     "h": "abcnews"
+    },
+    {
+     "t": "Trump calls the Federal Reserve the \"most dangerous enemy\" of the U.S.",
+     "u": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html?taid=6b31ca83ee45b30001cc84c0&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter",
+     "d": "cnbc.com",
+     "x": "https://x.com/CNBC/status/2137376402924019890",
+     "h": "CNBC"
+    },
+    {
+     "t": "New York needs 700,000 homes. Can Mamdani get builders to deliver?",
+     "u": "https://www.politico.com/news/2026/12/27/new-york-needs-700-000-homes-can-mamdani-get-builders-to-deliver-01220957",
+     "d": "politico.com",
+     "x": "https://x.com/politico/status/2137262840830382233",
+     "h": "politico"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Launch teasers point to new releases tonight or tomorrow",
+     "u": "https://x.com/thsottiaux/status/2137338978378641753",
+     "d": "x.com",
+     "x": "https://x.com/thsottiaux/status/2137338978378641753",
+     "h": "thsottiaux"
+    },
+    {
+     "t": "Satya Nadella's \"A Golden Age for the Living\" essay gets wide praise",
+     "u": "https://x.com/satyanadella/status/2137211713187713495",
+     "d": "x.com",
+     "x": "https://x.com/satyanadella/status/2137211713187713495",
+     "h": "satyanadella"
+    },
+    {
+     "t": "Google AI Studio will let developers deploy from any coding agent, for free",
+     "u": "https://x.com/OfficialLoganK/status/2137237622418530322",
+     "d": "x.com",
+     "x": "https://x.com/OfficialLoganK/status/2137237622418530322",
+     "h": "OfficialLoganK"
+    },
+    {
+     "t": "Flova releases the Flova Koda desktop app for AI video editing",
+     "u": "https://x.com/Flovaai_Japan/status/2137385450784674145",
+     "d": "x.com",
+     "x": "https://x.com/Flovaai_Japan/status/2137385450784674145",
+     "h": "Flovaai_Japan"
+    },
+    {
+     "t": "Teknium recruits for a \"resistance\" to closed-access superintelligence",
+     "u": "https://nousresearch.com/careers",
+     "d": "nousresearch.com",
+     "x": "https://x.com/Teknium/status/2137321958891212931",
+     "h": "Teknium"
+    },
+    {
+     "t": "Opus 5.6 helps push glass effects past 30 FPS on an ESP32",
+     "u": "https://x.com/localghost/status/2137408538947580364",
+     "d": "x.com",
+     "x": "https://x.com/localghost/status/2137408538947580364",
+     "h": "localghost"
+    },
+    {
+     "t": "Greg Brockman points to how more compute buys more detail",
+     "u": "https://x.com/gdb/status/2137395205393526786",
+     "d": "x.com",
+     "x": "https://x.com/gdb/status/2137395205393526786",
+     "h": "gdb"
+    },
+    {
+     "t": "Mistral 5 Nano preview draws praise as a small model for local AI",
+     "u": "https://x.com/i/status/2137111277562478987",
+     "d": "x.com",
+     "x": "https://x.com/i/status/2137111277562478987",
+     "h": "i"
+    },
+    {
+     "t": "Google Antigravity ships its mobile app for Android and iOS",
+     "u": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity",
+     "d": "play.google.com",
+     "x": "https://x.com/antigravity/status/2137356588222460088",
+     "h": "antigravity"
+    },
+    {
+     "t": "Update: Blood's creator ports its website to a new all-Blood web framework",
+     "u": "https://x.com/thdxr/status/2137296405991436303",
+     "d": "x.com",
+     "x": "https://x.com/thdxr/status/2137296405991436303",
+     "h": "thdxr"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Nikhil Kamath bets that trust, not convenience, will be commerce's next moat",
+     "u": "https://x.com/nikhilkamathcio/status/2137404765994885478",
+     "d": "x.com",
+     "x": "https://x.com/nikhilkamathcio/status/2137404765994885478",
+     "h": "nikhilkamathcio"
+    },
+    {
+     "t": "Greg Isenberg thinks Claude 3D builds could create \"1000+ millionaires\"",
+     "u": "https://x.com/gregisenberg/status/2137236965057830913",
+     "d": "x.com",
+     "x": "https://x.com/gregisenberg/status/2137236965057830913",
+     "h": "gregisenberg"
+    },
+    {
+     "t": "Skydive for iOS now runs fully on-device, and Anthropic is said to be building its own version",
+     "u": "https://x.com/pallavmac/status/2136847001367265398",
+     "d": "x.com",
+     "x": "https://x.com/pallavmac/status/2136847001367265398",
+     "h": "pallavmac"
+    },
+    {
+     "t": "Thoma Bravo's Orlando Bravo says AI valuations are in a bubble",
+     "u": "https://x.com/0xSubarru/status/2137267147587875124",
+     "d": "x.com",
+     "x": "https://x.com/0xSubarru/status/2137267147587875124",
+     "h": "0xSubarru"
+    },
+    {
+     "t": "Peter Thiel in 2014: \"The steeper the up-round, the cheaper it was.\"",
+     "u": "https://x.com/typesfaster/status/2137212078775501248",
+     "d": "x.com",
+     "x": "https://x.com/typesfaster/status/2137212078775501248",
+     "h": "typesfaster"
+    },
+    {
+     "t": "How Jack Dorsey ended up with a large SpaceX position",
+     "u": "https://x.com/shawnchauhan1/status/2137111295942177026",
+     "d": "x.com",
+     "x": "https://x.com/shawnchauhan1/status/2137111295942177026",
+     "h": "shawnchauhan1"
+    },
+    {
+     "t": "Databricks' Ali Ghodsi: enterprise AI agents have a context problem, not an intelligence problem",
+     "u": "https://x.com/kazuraixbt/status/2137269833985105939",
+     "d": "x.com",
+     "x": "https://x.com/kazuraixbt/status/2137269833985105939",
+     "h": "kazuraixbt"
+    },
+    {
+     "t": "Bay Area dominated venture fundraising in 2026, even without OpenAI and Anthropic",
+     "u": "https://x.com/PeterJ_Walker/status/2137278853097910756",
+     "d": "x.com",
+     "x": "https://x.com/PeterJ_Walker/status/2137278853097910756",
+     "h": "PeterJ_Walker"
+    },
+    {
+     "t": "Coatue's Philippe Laffont on why a $10 trillion AI giant is coming",
+     "u": "https://x.com/0xSubarru/status/2136878919135461458",
+     "d": "x.com",
+     "x": "https://x.com/0xSubarru/status/2136878919135461458",
+     "h": "0xSubarru"
+    },
+    {
+     "t": "The Bay Area dominated venture fundraising this year, even without OpenAI and Anthropic",
+     "u": "https://x.com/pitdesi/status/2137392219963208115",
+     "d": "x.com",
+     "x": "https://x.com/pitdesi/status/2137392219963208115",
+     "h": "pitdesi"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Elon Musk: treat Grok like \"a super smart employee, not a mere chatbot\"",
+     "u": "https://x.com/elonmusk/status/2137416651914317937",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2137416651914317937",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Windows 3.1's source code leaks online, 34 years after release",
+     "u": "https://bxfoundry.com/sneswin/",
+     "d": "bxfoundry.com",
+     "x": "https://x.com/Pirat_Nation/status/2137353085538402686",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Naval: \"ASI is a singleton - the One Ring - but there is no Mt. Doom\"",
+     "u": "https://x.com/naval/status/2137379906271252804",
+     "d": "x.com",
+     "x": "https://x.com/naval/status/2137379906271252804",
+     "h": "naval"
+    },
+    {
+     "t": "A modder used ChatGPT and Codex to unlock hidden features in an MSI QD-OLED monitor's firmware",
+     "u": "https://x.com/Pirat_Nation/status/2137384292950901095",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2137384292950901095",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Ashok Elluswamy: Tesla's Reality View exists mainly so riders can see and direct the destination",
+     "u": "https://x.com/aelluswamy/status/2137039262038020337",
+     "d": "x.com",
+     "x": "https://x.com/aelluswamy/status/2137039262038020337",
+     "h": "aelluswamy"
+    },
+    {
+     "t": "Dolphin emulator faces backlash for shipping AI-assisted code",
+     "u": "https://x.com/Pirat_Nation/status/2137277839829266633",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2137277839829266633",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Paul Graham on learning Elizabeth Holmes's husband wrote many of her tweets",
+     "u": "https://x.com/paulg/status/2137348547515502600",
+     "d": "x.com",
+     "x": "https://x.com/paulg/status/2137348547515502600",
+     "h": "paulg"
+    },
+    {
+     "t": "Tata marks Ratan Tata's 89th birth anniversary",
+     "u": "https://x.com/TataCompanies/status/2137384862621549038",
+     "d": "x.com",
+     "x": "https://x.com/TataCompanies/status/2137384862621549038",
+     "h": "TataCompanies"
+    },
+    {
+     "t": "OPPO teases the Reno17 series ahead of a December 30 reveal",
+     "u": "https://x.com/oppo/status/2137367937413488986",
+     "d": "x.com",
+     "x": "https://x.com/oppo/status/2137367937413488986",
+     "h": "oppo"
+    },
+    {
+     "t": "Tim Sweeney: \"A win for Team Jensen, Team Open Models, Team Free Trade, and Team America\"",
+     "u": "https://x.com/TimSweeneyEpic/status/2137394020754047250",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2137394020754047250",
+     "h": "TimSweeneyEpic"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "LeakedCX forum database copied; full 3.45 GB SQL dump circulating",
+     "u": "https://leaked.cx",
+     "d": "leaked.cx",
+     "x": "https://x.com/akaclandestine/status/2137331612144500754",
+     "h": "akaclandestine"
+    },
+    {
+     "t": "New KVM guest-to-host escape announced, with full details held until the fix lands in stable",
+     "u": "https://x.com/vn_lazyming/status/2137192981505655096",
+     "d": "x.com",
+     "x": "https://x.com/vn_lazyming/status/2137192981505655096",
+     "h": "vn_lazyming"
+    },
+    {
+     "t": "Maybank Singapore hit by a cyberattack, with unauthorized fund transfers totaling $227,000",
+     "u": "https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
+     "d": "straitstimes.com",
+     "x": "https://x.com/Natsecjeff/status/2137223865285963812",
+     "h": "Natsecjeff"
+    },
+    {
+     "t": "Axis Bank confirms a cybersecurity incident but says digital banking and payments were unaffected",
+     "u": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2137372735873675481",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "Halo2Shell: public unauthenticated exploit chain for HaloPSA rated 9.8, Halo says the zero-day is patched",
+     "u": "https://securityonline.info/halopsa-remote-code-execution-halo2shell/",
+     "d": "securityonline.info",
+     "x": "https://x.com/HuntressLabs/status/2137346092534579378",
+     "h": "HuntressLabs"
+    },
+    {
+     "t": "Claude Desktop's hidden 'Umber Finch' device-check module draws privacy backlash; Anthropic says the test is disabled",
+     "u": "https://x.com/thecybersecguru/status/2137398132396994960",
+     "d": "x.com",
+     "x": "https://x.com/thecybersecguru/status/2137398132396994960",
+     "h": "thecybersecguru"
+    },
+    {
+     "t": "Vodafone data breach exposes banking details of some UK customers",
+     "u": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2137227316795150417",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "Hunting tip: an exposed CyberStrikeAI server's conversations.db holds the attacker's chats and the AI's reasoning",
+     "u": "https://x.com/r3nzsec/status/2137079243418808509",
+     "d": "x.com",
+     "x": "https://x.com/r3nzsec/status/2137079243418808509",
+     "h": "r3nzsec"
+    },
+    {
+     "t": "Kimi K3.2 Flash ties DeepSeek V4.1 Flash 1214 on an AI hacking race",
+     "u": "https://enclave.ai/hackingrace?v=2",
+     "d": "enclave.ai",
+     "x": "https://x.com/EnclaveAI/status/2137227255830938048",
+     "h": "EnclaveAI"
+    },
+    {
+     "t": "SQL injection in a third-party security tool leaked a GitHub session cookie, tied to a $13.58 million hot-wallet breach",
+     "u": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+     "d": "shiftdelete.net",
+     "x": "https://x.com/dinodaizovi/status/2137222399989019079",
+     "h": "dinodaizovi"
+    }
+   ]
+  }
+ ]
+}
