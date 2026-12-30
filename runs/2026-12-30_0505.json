@@ -1,0 +1,540 @@
+{
+ "run": "2026-12-30_0505",
+ "stamp": "2026-12-30 05:05",
+ "date": "2026-12-30",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Meta's Alexandr Wang apologizes after a NYT report on his remarks at a private retreat",
+     "u": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.iVAH.LeXHa93VvrAP&smid=nytcore-ios-share",
+     "d": "nytimes.com",
+     "x": "https://x.com/alexandr_wang/status/2138041488231879045",
+     "h": "alexandr_wang"
+    },
+    {
+     "t": "Cyberattack on South Korea's immigration systems exposes passport data of 398,000 foreign nationals",
+     "u": "https://x.com/GlobeLetter/status/2137924620489785507",
+     "d": "x.com",
+     "x": "https://x.com/GlobeLetter/status/2137924620489785507",
+     "h": "GlobeLetter"
+    },
+    {
+     "t": "OpenBMB open-sources MiniCPM-o 5.5, a full-duplex model that listens, watches and speaks while acting",
+     "u": "https://modelscope.cn/models/OpenBMB/MiniCPM-o-5_5",
+     "d": "modelscope.cn",
+     "x": "https://x.com/OpenBMB/status/2137930266375340216",
+     "h": "OpenBMB"
+    },
+    {
+     "t": "Netanyahu refuses to leave the prime minister's residence, leaving Prime Minister Eisenkot in a hotel",
+     "u": "https://x.com/CBSNews/status/2137963699952353735",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2137963699952353735",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Roblox players on Windows warned that joining certain games could get them hacked",
+     "u": "https://x.com/Pirat_Nation/status/2137860428344537460",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2137860428344537460",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Update: Backlash over Claude's fingerprinting check grows after the apology",
+     "u": "https://x.com/Teknium/status/2137901087164379480",
+     "d": "x.com",
+     "x": "https://x.com/Teknium/status/2137901087164379480",
+     "h": "Teknium"
+    },
+    {
+     "t": "ASUS tells owners to stop using 239 older laptop models over a touchpad driver flaw",
+     "u": "https://x.com/Pirat_Nation/status/2137941723833901199",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2137941723833901199",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Update: Anonymous Langlands Lean proofs now pass 5 of 8 independent checks",
+     "u": "https://math.mit.edu/~drew/gln/",
+     "d": "math.mit.edu",
+     "x": "https://x.com/AndrewCurran_/status/2137961740851900485",
+     "h": "AndrewCurran_"
+    },
+    {
+     "t": "Anonymous 18-million-line Lean drop claims to solve major parts of the Langlands program",
+     "u": "https://x.com/kimmonismus/status/2137906589948416310",
+     "d": "x.com",
+     "x": "https://x.com/kimmonismus/status/2137906589948416310",
+     "h": "kimmonismus"
+    },
+    {
+     "t": "Tesla's own analyst consensus: 481,871 Q4 deliveries and 16.8 GWh of storage",
+     "u": "https://x.com/SawyerMerritt/status/2138038746713080271",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2138038746713080271",
+     "h": "SawyerMerritt"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Hospitals Expect \u2018Chaos and Confusion\u2019 With New Medicaid Mandate",
+     "u": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Jaguar spotted in Arizona, 3rd endangered cat seen there in 18 months",
+     "u": "https://www.cbsnews.com/news/jaguar-spotted-arizona-3rd-endangered-cat-last-18-months/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+     "u": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
+     "u": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "What Just Happened? Wrapping Up a Pivotal Election Year.",
+     "u": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+     "u": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+     "d": "npr.org"
+    },
+    {
+     "t": "How the social safety net has shrunk under Trump",
+     "u": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+     "d": "npr.org"
+    },
+    {
+     "t": "How to set achievable New Years' resolutions",
+     "u": "https://www.npr.org/2026/12/30/nx-s1-6085437/how-to-set-achievable-new-years-resolutions",
+     "d": "npr.org"
+    },
+    {
+     "t": "Kona Brush Fire Prompts Evacuations on Hawaii\u2019s Big Island",
+     "u": "https://www.nytimes.com/2026/12/29/us/hawaii-brush-fire-evacuations-kona.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+     "u": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+     "d": "npr.org"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "Jared Kushner denies a report that his firm looked at Cuban investments",
+     "u": "https://x.com/jaredkushner/status/2138044232837329049",
+     "d": "x.com",
+     "x": "https://x.com/jaredkushner/status/2138044232837329049",
+     "h": "jaredkushner"
+    },
+    {
+     "t": "Update: Rubio says the U.S. \"ultimately\" wants democracy in Cuba, not just the removal of its weapons",
+     "u": "https://x.com/CNN/status/2138091340827156698",
+     "d": "x.com",
+     "x": "https://x.com/CNN/status/2138091340827156698",
+     "h": "CNN"
+    },
+    {
+     "t": "CBS News reports a federal judge said Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving post",
+     "u": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/?ftag=CNM-00-10aab7e&linkId=1066886902",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2138053662941360538",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Asian automakers outsell Detroit's Big Three in the U.S. for the first time",
+     "u": "https://x.com/washingtonpost/status/2138032353876365535",
+     "d": "x.com",
+     "x": "https://x.com/washingtonpost/status/2138032353876365535",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Argentina's Milei backs Trump's strikes on Cuba",
+     "u": "https://x.com/CBSNews/status/2138077878973522349",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2138077878973522349",
+     "h": "CBSNews"
+    },
+    {
+     "t": "India's Shashi Tharoor breaks with his Congress party to back New Delhi's stand on the Cuba strikes",
+     "u": "https://timesofindia.indiatimes.com/india/good-thing-shashi-tharoor-breaks-ranks-with-congress-backs-centres-stand-on-cuba-strikes/articleshow/137133789.cms",
+     "d": "timesofindia.indiatimes.com",
+     "x": "https://x.com/timesofindia/status/2138070062799974886",
+     "h": "timesofindia"
+    },
+    {
+     "t": "Netanyahu refuses to leave the prime minister's official residence",
+     "u": "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/?utm_campaign=wp_main&utm_source=twitter&utm_medium=social",
+     "d": "washingtonpost.com",
+     "x": "https://x.com/washingtonpost/status/2138066295979393146",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Panama's Mulino tells Trump the canal \"will continue to be Panamanian\" as Bukele praises U.S. military action",
+     "u": "https://x.com/CBSNews/status/2138100904188326097",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2138100904188326097",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Trinidad and Tobago's prime minister backs removing Cuba's government",
+     "u": "https://x.com/CBSNews/status/2138126024894202333",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2138126024894202333",
+     "h": "CBSNews"
+    },
+    {
+     "t": "U.S. Embassy tells Americans in Cuba to shelter in place",
+     "u": "https://wbc24.com/2026/12/29/u-s-embassy-tells-americans-in-cuba-to-shelter-in-place/",
+     "d": "wbc24.com",
+     "x": "https://x.com/WBC24News/status/2138119984207610182",
+     "h": "WBC24News"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Victor Taelin says Anthropic refused to refund $100k after Claude began refusing his AI research prompts",
+     "u": "https://x.com/VictorTaelin/status/2138069426578805175",
+     "d": "x.com",
+     "x": "https://x.com/VictorTaelin/status/2138069426578805175",
+     "h": "VictorTaelin"
+    },
+    {
+     "t": "Sperid Labs introduces Mundus, an open-source 3D world model for one consumer GPU",
+     "u": "https://x.com/speridlabs/status/2137957621554364627",
+     "d": "x.com",
+     "x": "https://x.com/speridlabs/status/2137957621554364627",
+     "h": "speridlabs"
+    },
+    {
+     "t": "Google DeepMind says an attacker stole code from Gemini 4 Carbon and Hydrogen",
+     "u": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "d": "blog.google",
+     "x": "https://x.com/synthwavedd/status/2137919339248472220",
+     "h": "synthwavedd"
+    },
+    {
+     "t": "Lee Robinson says he is \"extremely impressed\" with Grok 4.8 in internal testing",
+     "u": "https://x.com/leerob/status/2138091427443749220",
+     "d": "x.com",
+     "x": "https://x.com/leerob/status/2138091427443749220",
+     "h": "leerob"
+    },
+    {
+     "t": "Cloudflare launches a stateless web browser built for AI agents",
+     "u": "https://kitesurf.dev",
+     "d": "kitesurf.dev",
+     "x": "https://x.com/CloudflareDev/status/2138024122987020325",
+     "h": "CloudflareDev"
+    },
+    {
+     "t": "Jeff Dean launches a new personal home page, built with Gemini's help, after leaving Google in August",
+     "u": "https://jeffdean.info",
+     "d": "jeffdean.info",
+     "x": "https://x.com/JeffDean/status/2138070510382821494",
+     "h": "JeffDean"
+    },
+    {
+     "t": "Google Antigravity ships four updates across web and desktop, including forkable remote sessions and interactive MCP Apps",
+     "u": "https://x.com/antigravity/status/2138005673271075090",
+     "d": "x.com",
+     "x": "https://x.com/antigravity/status/2138005673271075090",
+     "h": "antigravity"
+    },
+    {
+     "t": "Update: Helen Toner presses Google to say clearly whether Gemini weights were stolen",
+     "u": "https://x.com/hlntnr/status/2138042531569188966",
+     "d": "x.com",
+     "x": "https://x.com/hlntnr/status/2138042531569188966",
+     "h": "hlntnr"
+    },
+    {
+     "t": "OpenAI shows Codex and GPT-6.3 Astra building game soundscapes with sound generation",
+     "u": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+     "d": "developers.openai.com",
+     "x": "https://x.com/OpenAIDevs/status/2137989116163707147",
+     "h": "OpenAIDevs"
+    },
+    {
+     "t": "Adobe's net new ARR keeps shrinking, with FY27 guidance at about $0.8B",
+     "u": "https://x.com/tanayj/status/2138110576383676644",
+     "d": "x.com",
+     "x": "https://x.com/tanayj/status/2138110576383676644",
+     "h": "tanayj"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "T3 Code says agents now send most of its prompts and it processed 1.5 quadrillion tokens in December",
+     "u": "https://x.com/theo/status/2138081478995300518",
+     "d": "x.com",
+     "x": "https://x.com/theo/status/2138081478995300518",
+     "h": "theo"
+    },
+    {
+     "t": "Anduril buys 5,000 acres in Arizona",
+     "u": "https://x.com/sthenc/status/2138087371984060653",
+     "d": "x.com",
+     "x": "https://x.com/sthenc/status/2138087371984060653",
+     "h": "sthenc"
+    },
+    {
+     "t": "Garry Tan: AI doing company-building work means many more founders",
+     "u": "https://x.com/garrytan/status/2138039505995419876",
+     "d": "x.com",
+     "x": "https://x.com/garrytan/status/2138039505995419876",
+     "h": "garrytan"
+    },
+    {
+     "t": "Max Levchin: the most talented people may soon run several companies at once",
+     "u": "https://x.com/patrick_oshag/status/2137896437010612563",
+     "d": "x.com",
+     "x": "https://x.com/patrick_oshag/status/2137896437010612563",
+     "h": "patrick_oshag"
+    },
+    {
+     "t": "Palo Alto Networks bought about a dozen companies in 2026, led by CyberArk at $25 billion",
+     "u": "https://x.com/tanayj/status/2137974681059705224",
+     "d": "x.com",
+     "x": "https://x.com/tanayj/status/2137974681059705224",
+     "h": "tanayj"
+    },
+    {
+     "t": "Perplexity says most of its tokens now come from agents",
+     "u": "https://x.com/AravSrinivas/status/2138040222042685441",
+     "d": "x.com",
+     "x": "https://x.com/AravSrinivas/status/2138040222042685441",
+     "h": "AravSrinivas"
+    },
+    {
+     "t": "Thesis: the bigger opportunity is a \"TSMC of pharma,\" not AI drug discovery",
+     "u": "https://x.com/tjparker/status/2138114979106836855",
+     "d": "x.com",
+     "x": "https://x.com/tjparker/status/2138114979106836855",
+     "h": "tjparker"
+    },
+    {
+     "t": "Cybersecurity as a top AI compute buyer meets a cheap open-model challenge",
+     "u": "https://x.com/sundeep/status/2138067545655779767",
+     "d": "x.com",
+     "x": "https://x.com/sundeep/status/2138067545655779767",
+     "h": "sundeep"
+    },
+    {
+     "t": "Future Ventures closes Fund V",
+     "u": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+     "d": "techcrunch.com",
+     "x": "https://x.com/FutureJurvetson/status/2138038309217603635",
+     "h": "FutureJurvetson"
+    },
+    {
+     "t": "A new wave of owners and re-founders aims to take over private equity",
+     "u": "https://x.com/saranormous/status/2138087151288168543",
+     "d": "x.com",
+     "x": "https://x.com/saranormous/status/2138087151288168543",
+     "h": "saranormous"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Elon Musk: the Moon civilization needs internet and GPS",
+     "u": "https://x.com/elonmusk/status/2138061014746997185",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2138061014746997185",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Update: Dataminer details GTA 6 relationship changes Rockstar left out of the patch notes",
+     "u": "https://x.com/videotech/status/2138069818951545040",
+     "d": "x.com",
+     "x": "https://x.com/videotech/status/2138069818951545040",
+     "h": "videotech"
+    },
+    {
+     "t": "A Microsoft support technician activated a customer's Windows with a pirate tool",
+     "u": "https://x.com/Pirat_Nation/status/2138078364695183476",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2138078364695183476",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Tesla FSD (Supervised) approved in Sweden, Thailand, Malaysia and Saudi Arabia within 48 hours",
+     "u": "https://x.com/SawyerMerritt/status/2138132681636598196",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2138132681636598196",
+     "h": "SawyerMerritt"
+    },
+    {
+     "t": "Tim Sweeney: turning off history made Astra 6.3 \"super smart again\"",
+     "u": "https://x.com/TimSweeneyEpic/status/2138110514895196273",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2138110514895196273",
+     "h": "TimSweeneyEpic"
+    },
+    {
+     "t": "Samsung 980 PRO SSD fails after 856 TB of writes, and Samsung refuses a replacement",
+     "u": "https://x.com/Pirat_Nation/status/2138123411260162433",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2138123411260162433",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Simon Willison: voice-controlling a 3D printer with OpenAI's Skydive feels like Jarvis",
+     "u": "https://x.com/simonw/status/2138085313545457866",
+     "d": "x.com",
+     "x": "https://x.com/simonw/status/2138085313545457866",
+     "h": "simonw"
+    },
+    {
+     "t": "Palworld's publishing lead says players, not Steam, should decide which AI games succeed",
+     "u": "https://x.com/Pirat_Nation/status/2138063013483581861",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2138063013483581861",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "OPPO launches the Reno17 Series with K-pop group BABYMONSTER",
+     "u": "https://x.com/oppo/status/2138092717435469875",
+     "d": "x.com",
+     "x": "https://x.com/oppo/status/2138092717435469875",
+     "h": "oppo"
+    },
+    {
+     "t": "Demonschool developer: GTA 6 could teach young men to respect women",
+     "u": "https://x.com/Pirat_Nation/status/2138138016581611565",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2138138016581611565",
+     "h": "Pirat_Nation"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Freemason data leaks: Grand Lodge of France confirms 37,000 files stolen; hacker claims data on 280,000 US Freemasons",
+     "u": "https://x.com/RT_on_X/status/2137849887735808366",
+     "d": "x.com",
+     "x": "https://x.com/RT_on_X/status/2137849887735808366",
+     "h": "RT_on_X"
+    },
+    {
+     "t": "arXiv suspends new account registration after a security incident",
+     "u": "https://blog.arxiv.org/2026/12/29/account-security-incident",
+     "d": "blog.arxiv.org",
+     "x": "https://x.com/arxiv/status/2137993918608232513",
+     "h": "arxiv"
+    },
+    {
+     "t": "Update: Roblox patches the Windows client remote code execution flaw, after players report hijacked games",
+     "u": "https://x.com/thecybersecguru/status/2137963738028474382",
+     "d": "x.com",
+     "x": "https://x.com/thecybersecguru/status/2137963738028474382",
+     "h": "thecybersecguru"
+    },
+    {
+     "t": "Seller claims Indonesia Stock Exchange shareholder data",
+     "u": "https://x.com/DailyDarkWeb/status/2138063307902775770",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2138063307902775770",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Group-IB: AI hacking agents broke into 37 organizations in Uzbekistan in 16 hours",
+     "u": "https://x.com/sysxplore/status/2137805924177731855",
+     "d": "x.com",
+     "x": "https://x.com/sysxplore/status/2137805924177731855",
+     "h": "sysxplore"
+    },
+    {
+     "t": "CISA adds four actively exploited flaws to its KEV catalog, including two in GLPI",
+     "u": "https://go.dhs.gov/Z3Q",
+     "d": "go.dhs.gov",
+     "x": "https://x.com/CISACyber/status/2137986171179307397",
+     "h": "CISACyber"
+    },
+    {
+     "t": "Red Hat takes Ansible Galaxy offline after a breach that began with a zero-day on Dec 7",
+     "u": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+     "d": "bleepingcomputer.com",
+     "x": "https://x.com/BleepinComputer/status/2137888599525720507",
+     "h": "BleepinComputer"
+    },
+    {
+     "t": "Jamf Threat Labs details RPG Stealer, a signed macOS infostealer and remote-access tool posing as a Chrome updater",
+     "u": "https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/",
+     "d": "jamf.com",
+     "x": "https://x.com/JamfThreatLabs/status/2137954552154366365",
+     "h": "JamfThreatLabs"
+    },
+    {
+     "t": "Update: Anthropic ends Claude Desktop fraud-prevention test and deletes collected device data",
+     "u": "https://x.com/DailyDarkWeb/status/2138084766515638714",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2138084766515638714",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Ransomware disrupts Indonesia's civil registration services; most local offices restored",
+     "u": "https://x.com/DailyDarkWeb/status/2137959200273633750",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2137959200273633750",
+     "h": "DailyDarkWeb"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Shemtoub: When a Kid on an E-moto Hits You, Who Pays the Hospital?",
+     "u": "https://voiceofoc.org/2026/12/shemtoub-when-a-kid-on-an-e-moto-hits-you-who-pays-the-hospital/",
+     "d": "voiceofoc.org"
+    },
+    {
+     "t": "Nearly 2 Million Orange County Residents Expected to be Under Flood Watch",
+     "u": "https://voiceofoc.org/2026/12/nearly-2-million-orange-county-residents-expected-to-be-under-flood-watch/",
+     "d": "voiceofoc.org"
+    },
+    {
+     "t": "What Special Elections Are Coming to Orange County Next Year?",
+     "u": "https://voiceofoc.org/2026/12/what-special-elections-are-coming-to-orange-county-next-year/",
+     "d": "voiceofoc.org"
+    }
+   ]
+  }
+ ]
+}
