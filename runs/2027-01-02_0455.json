@@ -1,0 +1,540 @@
+{
+ "run": "2027-01-02_0455",
+ "stamp": "2027-01-02 04:55",
+ "date": "2027-01-02",
+ "sections": [
+  {
+   "id": "top",
+   "title": "Top Stories",
+   "items": [
+    {
+     "t": "Update: RAM prices are finally falling, with DDR5 down 17.4% in a month",
+     "u": "https://x.com/Pirat_Nation/status/2139059580122370477",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2139059580122370477",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "U.S. and Israel launch major strikes against Iran",
+     "u": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+     "d": "axios.com",
+     "x": "https://x.com/axios/status/2139130603874496830",
+     "h": "axios"
+    },
+    {
+     "t": "Two-year-old killed and four children critical after U.S.-Israeli attacks on Iran",
+     "u": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?update=5298001",
+     "d": "aljazeera.com",
+     "x": "https://x.com/AJENews/status/2139157352376860856",
+     "h": "AJENews"
+    },
+    {
+     "t": "37signals says a leaked billing key exposed 75,868 customers' billing details",
+     "u": "https://37signals.com/notice/2026-12-30/post-mortem",
+     "d": "37signals.com",
+     "x": "https://x.com/dhh/status/2139015616312861131",
+     "h": "dhh"
+    },
+    {
+     "t": "U.S. spy agencies expect Iran to hit Gulf allies' oil facilities",
+     "u": "https://www.politico.com/news/2027/01/01/trump-iran-attacks-oil-prices-higher-01147270",
+     "d": "politico.com",
+     "x": "https://x.com/washingtonpost/status/2139165962385383482",
+     "h": "washingtonpost"
+    },
+    {
+     "t": "Andrew Curran: agents are \"off the leash,\" and lab research is probably now done autonomously",
+     "u": "https://x.com/AndrewCurran_/status/2139130298822717747",
+     "d": "x.com",
+     "x": "https://x.com/AndrewCurran_/status/2139130298822717747",
+     "h": "AndrewCurran_"
+    },
+    {
+     "t": "Epic announces major Unreal Engine EULA changes for AI",
+     "u": "https://x.com/TimSweeneyEpic/status/2139166433007526184",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2139166433007526184",
+     "h": "TimSweeneyEpic"
+    },
+    {
+     "t": "Update: Gavin Baker says Grok 5 looks strong in external evals from Databricks, SemiAnalysis, Mercor, Harvey and FrontierRSI",
+     "u": "https://x.com/GavinSBaker/status/2138999850565767522",
+     "d": "x.com",
+     "x": "https://x.com/GavinSBaker/status/2138999850565767522",
+     "h": "GavinSBaker"
+    },
+    {
+     "t": "JetBlue jet lands without nose gear at Fort Lauderdale, closing the airport",
+     "u": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale?Date=20270101&Profile=CNN&utm_content=1798844582&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2139135638829994069",
+     "h": "CNN"
+    },
+    {
+     "t": "Israeli strikes kill 13 Palestinians in Gaza on New Year's Day, rescuers say",
+     "u": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o?xtor=AL-71-%5Bpartner%5D-%5Bbbc.news.twitter%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D&at_link_id=02B2397A-05D5-11F2-850C-8650F2DFE702&at_link_origin=BBCNews&at_format=link&at_campaign=Social_Flow&at_campaign_type=owned&at_bbc_team=editorial&at_link_type=web_link&at_medium=social&at_ptr_name=twitter",
+     "d": "bbc.com",
+     "x": "https://x.com/BBCNews/status/2138957943965970821",
+     "h": "BBCNews"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "US News",
+   "items": [
+    {
+     "t": "Storm batters California with flash floods, tornadoes and a blizzard",
+     "u": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+     "d": "cbsnews.com"
+    },
+    {
+     "t": "This Oregon County Is Taking On Its Sheriff Over Power, Money\u2014and a Jet Ski",
+     "u": "https://www.wsj.com/us-news/this-oregon-county-is-taking-on-its-sheriff-over-power-moneyand-a-jet-ski-d9a93e09?mod=rss_usnews",
+     "d": "wsj.com"
+    },
+    {
+     "t": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+     "u": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+     "u": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Key Democrats of the New Congress: Chuck Schumer, Elizabeth Warren and More",
+     "u": "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Among ICE\u2019s New Hires, Dozens With Red Flags, Including Agent in N.Y. Shooting",
+     "u": "https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "u": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Massive Strikes in Iran and Trump\u2019s Unclear End Game",
+     "u": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Stewart Brand, Creator of the \u2018Whole Earth Catalog,\u2019 Has Died",
+     "u": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+     "d": "nytimes.com"
+    },
+    {
+     "t": "Trump Declassifies Sensitive Intelligence on Iran",
+     "u": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+     "d": "nytimes.com"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World News",
+   "items": [
+    {
+     "t": "U.S. intelligence says Iran is developing chemical weapons to use against U.S. and Israeli targets",
+     "u": "https://x.com/CNN/status/2139219645068398814",
+     "d": "x.com",
+     "x": "https://x.com/CNN/status/2139219645068398814",
+     "h": "CNN"
+    },
+    {
+     "t": "House Democrats unveil their week-one agenda for the new Congress",
+     "u": "https://x.com/ReallyAmerican1/status/2139138161267605622",
+     "d": "x.com",
+     "x": "https://x.com/ReallyAmerican1/status/2139138161267605622",
+     "h": "ReallyAmerican1"
+    },
+    {
+     "t": "Update: U.S. intelligence says Cuba is rapidly building drone capabilities with help from China",
+     "u": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/?ftag=CNM-00-10aab7e&linkId=1068652126",
+     "d": "cbsnews.com",
+     "x": "https://x.com/axios/status/2139021617363632151",
+     "h": "axios"
+    },
+    {
+     "t": "UK starts 2027 with a law to create its first \"smoke-free generation\"",
+     "u": "https://www.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl?Date=20270101&Profile=CNN&utm_content=1798812248&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2139029142293155931",
+     "h": "CNN"
+    },
+    {
+     "t": "\"Making a Murderer\" subject Brendan Dassey has his life sentence commuted",
+     "u": "https://www.cbsnews.com/news/making-a-murderer-brendan-dassey-life-prison-sentence-commuted/?ftag=CNM-00-10aab7e&linkId=1068784006",
+     "d": "cbsnews.com",
+     "x": "https://x.com/CBSNews/status/2139089835168002102",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Update: Israel tells the U.S. it believes Supreme Leader Mojtaba Khamenei was killed",
+     "u": "https://x.com/XHNews/status/2139201272792392052",
+     "d": "x.com",
+     "x": "https://x.com/XHNews/status/2139201272792392052",
+     "h": "XHNews"
+    },
+    {
+     "t": "Jocelyn Benson sworn in as Michigan governor",
+     "u": "https://x.com/ReallyAmerican1/status/2139059498954236208",
+     "d": "x.com",
+     "x": "https://x.com/ReallyAmerican1/status/2139059498954236208",
+     "h": "ReallyAmerican1"
+    },
+    {
+     "t": "Update: Cuba's military acknowledges drones were being built at the bombed Havana shipyard",
+     "u": "https://x.com/CBSNews/status/2139068162859508047",
+     "d": "x.com",
+     "x": "https://x.com/CBSNews/status/2139068162859508047",
+     "h": "CBSNews"
+    },
+    {
+     "t": "Democrat to introduce articles of impeachment against Trump on January 3, Khanna says",
+     "u": "https://x.com/WBC24News/status/2139154974051336695",
+     "d": "x.com",
+     "x": "https://x.com/WBC24News/status/2139154974051336695",
+     "h": "WBC24News"
+    },
+    {
+     "t": "Colombia bombs \"narco-terrorist\" targets after deadly attacks by armed groups",
+     "u": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?Date=20270101&Profile=CNN&utm_content=1798840910&utm_medium=social&utm_source=twitter",
+     "d": "cnn.com",
+     "x": "https://x.com/CNN/status/2139120140016828538",
+     "h": "CNN"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "items": [
+    {
+     "t": "Grok 5 beta users share early wins: performance prompts, one-shot builds and photorealistic images rendered from code",
+     "u": "https://x.com/poteto/status/2139142978375463208",
+     "d": "x.com",
+     "x": "https://x.com/poteto/status/2139142978375463208",
+     "h": "poteto"
+    },
+    {
+     "t": "Varun Mohan resets all Gemini quota on Google's Antigravity to start 2027",
+     "u": "https://x.com/_mohansolo/status/2139131737057951781",
+     "d": "x.com",
+     "x": "https://x.com/_mohansolo/status/2139131737057951781",
+     "h": "_mohansolo"
+    },
+    {
+     "t": "Max Tegmark: Anthropic co-founder Tom Brown said \"the quiet part out loud\" about a \"handoff\" from humanity",
+     "u": "https://x.com/tegmark/status/2139098563137483227",
+     "d": "x.com",
+     "x": "https://x.com/tegmark/status/2139098563137483227",
+     "h": "tegmark"
+    },
+    {
+     "t": "Guillermo Rauch's 2027 predictions: a lot of software will be rewritten, and \"perfect software\" becomes feasible",
+     "u": "https://x.com/rauchg/status/2138949567148433826",
+     "d": "x.com",
+     "x": "https://x.com/rauchg/status/2138949567148433826",
+     "h": "rauchg"
+    },
+    {
+     "t": "Artificial Analysis benchmarks Grok 5 across effort levels",
+     "u": "https://x.com/ArtificialAnlys/status/2139211257718976925",
+     "d": "x.com",
+     "x": "https://x.com/ArtificialAnlys/status/2139211257718976925",
+     "h": "ArtificialAnlys"
+    },
+    {
+     "t": "Nous Research adds an Agent Catalog to Hermes Marketplace",
+     "u": "https://hermesagent.com/marketplace?kind=agents",
+     "d": "hermesagent.com",
+     "x": "https://x.com/NousResearch/status/2139091116498759937",
+     "h": "NousResearch"
+    },
+    {
+     "t": "More Grok 5 hands-on: an architectural sketch turned into a 3D render, reviews and 3D model head-to-heads",
+     "u": "https://x.com/venturetwins/status/2139177056726548780",
+     "d": "x.com",
+     "x": "https://x.com/venturetwins/status/2139177056726548780",
+     "h": "venturetwins"
+    },
+    {
+     "t": "Grok Bot can now unfollow inactive X accounts",
+     "u": "https://x.com/Scobleizer/status/2139158877208002889",
+     "d": "x.com",
+     "x": "https://x.com/Scobleizer/status/2139158877208002889",
+     "h": "Scobleizer"
+    },
+    {
+     "t": "Neuralink publishes its internal 2026 year-in-review video",
+     "u": "https://x.com/neuralink/status/2139063365633036634",
+     "d": "x.com",
+     "x": "https://x.com/neuralink/status/2139063365633036634",
+     "h": "neuralink"
+    },
+    {
+     "t": "James Wang: Grok 5 is the first US frontier model since 2020 to disclose its size, data, GPUs and training time",
+     "u": "https://x.com/draecomino/status/2139052941717946457",
+     "d": "x.com",
+     "x": "https://x.com/draecomino/status/2139052941717946457",
+     "h": "draecomino"
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Investing & Markets",
+   "items": [
+    {
+     "t": "Bullish on X: daily user active seconds hit a record, up 55% from 2025",
+     "u": "https://x.com/elonmusk/status/2139087627894603983",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2139087627894603983",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Theo's T3 Code grew from zero to over 1 million users in 2026",
+     "u": "https://x.com/theo/status/2139125131234660503",
+     "d": "x.com",
+     "x": "https://x.com/theo/status/2139125131234660503",
+     "h": "theo"
+    },
+    {
+     "t": "Tim Draper's 2027 predictions: $250K Bitcoin and a private Moon landing",
+     "u": "https://x.com/TimDraper/status/2139044009020620972",
+     "d": "x.com",
+     "x": "https://x.com/TimDraper/status/2139044009020620972",
+     "h": "TimDraper"
+    },
+    {
+     "t": "Update: Early testers call Grok 5 top 3, possibly #1",
+     "u": "https://x.com/mattshumer_/status/2139042819691958735",
+     "d": "x.com",
+     "x": "https://x.com/mattshumer_/status/2139042819691958735",
+     "h": "mattshumer_"
+    },
+    {
+     "t": "Bullish on vertical AI: Harvey grew 3.4x in 2026 to $650M ARR",
+     "u": "https://x.com/gabepereyra/status/2139063419961815085",
+     "d": "x.com",
+     "x": "https://x.com/gabepereyra/status/2139063419961815085",
+     "h": "gabepereyra"
+    },
+    {
+     "t": "Arcee releases Neo, its second generation of open-weight base models",
+     "u": "https://x.com/latkins/status/2139049497670168687",
+     "d": "x.com",
+     "x": "https://x.com/latkins/status/2139049497670168687",
+     "h": "latkins"
+    },
+    {
+     "t": "Martin Casado launches Terminus, a browser city that AI agents build",
+     "u": "https://terminus-world.ai/",
+     "d": "terminus-world.ai",
+     "x": "https://x.com/martin_casado/status/2139205129010364624",
+     "h": "martin_casado"
+    },
+    {
+     "t": "Opendoor launches Rails, AI infrastructure for title and escrow",
+     "u": "https://x.com/nejatian/status/2139014460337471797",
+     "d": "x.com",
+     "x": "https://x.com/nejatian/status/2139014460337471797",
+     "h": "nejatian"
+    },
+    {
+     "t": "Mixed on memory: DRAM contract prices fall for the first time in 24 months",
+     "u": "https://x.com/zephyr_z9/status/2139035348256842113",
+     "d": "x.com",
+     "x": "https://x.com/zephyr_z9/status/2139035348256842113",
+     "h": "zephyr_z9"
+    },
+    {
+     "t": "Idea: Hemant Mohapatra's 2027 startup wish list starts with RL environments and compute routers",
+     "u": "https://x.com/MohapatraHemant/status/2139052852878418237",
+     "d": "x.com",
+     "x": "https://x.com/MohapatraHemant/status/2139052852878418237",
+     "h": "MohapatraHemant"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "General Tech",
+   "items": [
+    {
+     "t": "Grok 5 Beta expands from 1,000 to 10,000 users",
+     "u": "https://x.com/elonmusk/status/2139127433043341772",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2139127433043341772",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Tesla's Ashok Elluswamy laughs off claims the Optimus soccer video was faked",
+     "u": "https://x.com/aelluswamy/status/2138922253752602709",
+     "d": "x.com",
+     "x": "https://x.com/aelluswamy/status/2138922253752602709",
+     "h": "aelluswamy"
+    },
+    {
+     "t": "Update: Musk credits convolutional blocks for efficient video compression in robot AI",
+     "u": "https://x.com/elonmusk/status/2139054172116840614",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2139054172116840614",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Elon Musk: the hard problem in robot AI is semantic compression, not model size",
+     "u": "https://x.com/elonmusk/status/2139032942047318245",
+     "d": "x.com",
+     "x": "https://x.com/elonmusk/status/2139032942047318245",
+     "h": "elonmusk"
+    },
+    {
+     "t": "Neuralink's DJ Seo: the company's once-strange premise doesn't sound strange anymore",
+     "u": "https://x.com/djseo/status/2139012168167096805",
+     "d": "x.com",
+     "x": "https://x.com/djseo/status/2139012168167096805",
+     "h": "djseo"
+    },
+    {
+     "t": "Tim Sweeney: AI labs waste huge amounts of their customers' time",
+     "u": "https://x.com/TimSweeneyEpic/status/2139090374425710646",
+     "d": "x.com",
+     "x": "https://x.com/TimSweeneyEpic/status/2139090374425710646",
+     "h": "TimSweeneyEpic"
+    },
+    {
+     "t": "PS5 jailbreak uncovers a hidden option to back up saves to USB",
+     "u": "https://x.com/Pirat_Nation/status/2138983831021756749",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2138983831021756749",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Children's toy phone sold on Amazon found with hidden spyware",
+     "u": "https://x.com/Pirat_Nation/status/2139150176975511926",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2139150176975511926",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "AMD plans to keep its AM4 platform alive in 2027",
+     "u": "https://x.com/Pirat_Nation/status/2139211078169211201",
+     "d": "x.com",
+     "x": "https://x.com/Pirat_Nation/status/2139211078169211201",
+     "h": "Pirat_Nation"
+    },
+    {
+     "t": "Tesla Model Y was France's best-selling car in December",
+     "u": "https://x.com/SawyerMerritt/status/2139022399509008493",
+     "d": "x.com",
+     "x": "https://x.com/SawyerMerritt/status/2139022399509008493",
+     "h": "SawyerMerritt"
+    }
+   ]
+  },
+  {
+   "id": "cyber",
+   "title": "Cybersecurity",
+   "items": [
+    {
+     "t": "Nuclei templates ship a credential stealer; ProjectDiscovery says its own red team test went out of scope",
+     "u": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates",
+     "d": "safedep.io",
+     "x": "https://x.com/galnagli/status/2138909333769650623",
+     "h": "galnagli"
+    },
+    {
+     "t": "Update: Michelin confirms the incident was detected Dec 27 and it isolated IT systems",
+     "u": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
+     "d": "cybersecuritynews.com",
+     "x": "https://x.com/The_Cyber_News/status/2139206273589813249",
+     "h": "The_Cyber_News"
+    },
+    {
+     "t": "WASP ransomware claims AXA Insurance in Turkey",
+     "u": "https://axasigorta.com.tr",
+     "d": "axasigorta.com.tr",
+     "x": "https://x.com/FalconFeedsio/status/2139071508471480654",
+     "h": "FalconFeedsio"
+    },
+    {
+     "t": "Chrome zero-day CSP bypass using iframes released",
+     "u": "https://lab.ctbb.show/research/csp-bypass-0day",
+     "d": "lab.ctbb.show",
+     "x": "https://x.com/ctbbpodcast/status/2138998848777265444",
+     "h": "ctbbpodcast"
+    },
+    {
+     "t": "Preprint finds post-quantum badges on 18 password managers may miss the part that matters",
+     "u": "https://x.com/DailyDarkWeb/status/2139002315948400692",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2139002315948400692",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Time-domain reflectometry can fingerprint PCBs built from the same design",
+     "u": "https://media.ccc.de/v/40c3-2858-monitoring-security-meshes-with-time-domain-reflectometry",
+     "d": "media.ccc.de",
+     "x": "https://x.com/MehdiHacks/status/2139049682294759692",
+     "h": "MehdiHacks"
+    },
+    {
+     "t": "Actor claims 76 million Mexican RENAPO population-registry records",
+     "u": "https://x.com/DailyDarkWeb/status/2139184604133073005",
+     "d": "x.com",
+     "x": "https://x.com/DailyDarkWeb/status/2139184604133073005",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Italian utility A2A admits its Christmas Eve cyberattack stole customer data",
+     "u": "https://www.dday.it/redazione/60082/a2a-ora-e-ufficiale-rubati-i-dati-dei-clienti-e-per-gli-eredi-dei-defunti-ci-sono-anche-gli-iban",
+     "d": "dday.it",
+     "x": "https://x.com/DailyDarkWeb/status/2139204655213056296",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "New Linux/VC2 IoT botnet rents out infected devices as proxies",
+     "u": "https://blog.malwaremustdie.org/2026/12/mmd-074-2026-linuxvc2-yet-another-elf.html",
+     "d": "blog.malwaremustdie.org",
+     "x": "https://x.com/DailyDarkWeb/status/2139151218857447614",
+     "h": "DailyDarkWeb"
+    },
+    {
+     "t": "Attackers take data on 2.9 million users of Lithuania's e-government gateway",
+     "u": "https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/",
+     "d": "vssa.lrv.lt",
+     "x": "https://x.com/DailyDarkWeb/status/2139101416329486486",
+     "h": "DailyDarkWeb"
+    }
+   ]
+  },
+  {
+   "id": "hb",
+   "title": "Huntington Beach / OC",
+   "items": [
+    {
+     "t": "Ocean View High School (Huntington Beach, CA) Basketball",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZkxNR2NiT2V0dXdvX0VYYjV3WkdDbEZoN25CSDJsRG1jMUlDX0pCT0JMeGNaWncwVVRUdGxIa1dhVGRZRU5vVGZ4eGo2dURrMXVEWnlPM3QxMHdJQ0ZVd3RlaHBuaUxnWmJYbDZ2eTNzclowVkF6dFlvMTlkTUtBMXV3?oc=5",
+     "d": "maxpreps.com"
+    },
+    {
+     "t": "Annual Progress Report for Floodplain Management Plan Released",
+     "u": "https://voiceofoc.org/2027/01/annual-progress-report-for-floodplain-management-plan-released/",
+     "d": "voiceofoc.org"
+    },
+    {
+     "t": "Kennedy Boys JV Soccer @ Ocean View",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMUcyemNkRjFUYUUzV01VdlRhc0hxVVpXRUJaTC1BNzR3MG9DWlp1OVNocVEtMDBwZ3k2R1QxeHhPUEpWZU1jQkNyTWp5clJEQU1qMlFoTWlYTXN0MXNIUElWQmJ2RjZNWEhKanJMUERIbE9oX1dOS2pocG1JcEwzLWNsNGxRSWZqdmZtbk5uMUU3Y1o1UTJqTm44d3hNMzJQTE5vYmxteFlNLTMwdHRNUVZLMmlidVp1aVI0V05tQWdDMmwyR1YydE1YcnE1ZnJzWnFjdWZfdw?oc=5",
+     "d": "maxpreps.com"
+    }
+   ]
+  }
+ ]
+}
